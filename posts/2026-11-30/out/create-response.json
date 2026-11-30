@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 446986725,
+    "uuid": "4750967872528534842",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-11-30T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-11-30T08:07:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "南亞（1303）上週外資每個交易日都是賣超，股價的週 K 線卻收紅，11/27 收盤 241 元。看到「外資賣超」就以為股價一定往下，這一檔剛好是反例。\n\n原因其實很單純：每一筆成交都同時有買方和賣方。外資淨賣超的那些張數，成交時都有人接手，可能是投信、自營商，也可能是一般投資人。外資買賣超只說明外資這一群人的淨方向，股價則是所有參與者一起成交出來的，只看其中一方的數字，判斷不了漲跌。這裡只說明數字怎麼讀，不代表對南亞的看法。\n\n想知道是誰在接手，把外資、投信、自營商三欄放在一起看，比只看外資一欄完整。南亞每天的法人買賣超在這一頁，手上是別檔，換成自己的代號就能查：\nhttps://www.wantgoo.com/stock/1303/institutional-investors/trend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261130",
+    "media": [
+      "https://static.metricool.com/planner/202611/6948585-file-7294103490181660282.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
