@@ -1,0 +1,53 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-11-30",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-11-30T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "南亞（1303）上週外資每個交易日都是賣超，股價的週 K 線卻收紅，11/27 收盤 241 元。看到「外資賣超」就以為股價一定往下，這一檔剛好是反例。\n\n原因其實很單純：每一筆成交都同時有買方和賣方。外資淨賣超的那些張數，成交時都有人接手，可能是投信、自營商，也可能是一般投資人。外資買賣超只說明外資這一群人的淨方向，股價則是所有參與者一起成交出來的，只看其中一方的數字，判斷不了漲跌。這裡只說明數字怎麼讀，不代表對南亞的看法。\n\n想知道是誰在接手，把外資、投信、自營商三欄放在一起看，比只看外資一欄完整。南亞每天的法人買賣超在這一頁，手上是別檔，換成自己的代號就能查：\nhttps://www.wantgoo.com/stock/1303/institutional-investors/trend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261130",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/stock/1303/technical-chart",
+   "role": "primary",
+   "data_as_of": "2026-11-27"
+  },
+  {
+   "url": "https://news.cnyes.com/news/id/6674923",
+   "role": "supporting",
+   "title": "〈熱門股〉南亞搭上國安列車起飛 外資連5賣仍周漲17%",
+   "published_at": "2026-11-29T21:58:00+08:00"
+  },
+  {
+   "url": "https://www.wantgoo.com/stock/1303/institutional-investors/trend",
+   "role": "supporting",
+   "title": "南亞(1303) - 法人買賣超 - 台股 | 玩股網"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "南亞上週外資每個交易日都是賣超",
+   "source": "https://news.cnyes.com/news/id/6674923",
+   "quote": "外資連5賣近2萬張"
+  },
+  {
+   "claim": "南亞上週週 K 線收紅",
+   "source": "https://news.cnyes.com/news/id/6674923",
+   "quote": "周K也收紅"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/stock/1303/technical-chart",
+  "https://news.cnyes.com/news/id/6674923",
+  "https://www.wantgoo.com/stock/1303/institutional-investors/trend"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.stock.technical.phone",
+  "params": {
+   "code": "1303"
+  },
+  "selection_reason": "南亞手機版技術分析頁報價列顯示 11/27 開高低收與收盤 241 元，對應文中的週收盤；外資連賣與週漲幅引用新聞原文"
+ }
+}
