@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-11-30",
+  "blogId": "6948585",
+  "date": "2026-11-30T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/14d7a09278fe5e5b42e84cab1c70cb7492052a55/posts/2026-11-30/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/11/27\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-11-30T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"南亞（1303）上週外資每個交易日都是賣超，股價的週 K 線卻收紅，11/27 收盤 241 元。看到「外資賣超」就以為股價一定往下，這一檔剛好是反例。\\n\\n原因其實很單純：每一筆成交都同時有買方和賣方。外資淨賣超的那些張數，成交時都有人接手，可能是投信、自營商，也可能是一般投資人。外資買賣超只說明外資這一群人的淨方向，股價則是所有參與者一起成交出來的，只看其中一方的數字，判斷不了漲跌。這裡只說明數字怎麼讀，不代表對南亞的看法。\\n\\n想知道是誰在接手，把外資、投信、自營商三欄放在一起看，比只看外資一欄完整。南亞每天的法人買賣超在這一頁，手上是別檔，換成自己的代號就能查：\\nhttps://www.wantgoo.com/stock/1303/institutional-investors/trend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261130\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/14d7a09278fe5e5b42e84cab1c70cb7492052a55/posts/2026-11-30/out/evidence.png",
+  "image_sha256": "4df0d54c541c953fc34a8022c7712f4b29bcf04307e57ef41f985a820e838249",
+  "plan_sha256": "1038e28874452427b628d62dbf163bf111835c3b7dcc15fb3441d8636ae89220",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-11-30T00:07:00.394Z"
+}
