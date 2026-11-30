@@ -91,3 +91,4 @@
 {"event":"PROPOSAL_REPLIED","thread_ts":"1796018869.608299","job_id":"exp_20261130_140750_321","turn":1,"decision":"同意","option":"A","reply_ts":"1796019340.940629","at":"2026-11-30T06:15:40.993Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1796018869.608299","message_ts":"1796019289.795429","outcome":"HANDLED","reason":"第 1 輪提案已回覆：同意 A（00981A 成份股，第 2 張用權重欄）","at":"2026-11-30T06:15:47.398Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1796018869.608299","message_ts":"1796019543.539889","outcome":"SKIPPED","reason":"App 文委託單交件，由 App 文 Routine 處理","at":"2026-11-30T06:19:47.501Z"}
+{"event":"NOTE_POSTED","thread_ts":"1796018869.608299","reply_ts":"1796019751.918269","key":"result:exp_20261130_140750_321","at":"2026-11-30T06:22:31.975Z"}
