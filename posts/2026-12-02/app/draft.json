@@ -1,0 +1,19 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_app:2026-12-02:post",
+  "lane": "fb_app",
+  "test_only": false,
+  "scheduled_at": "2026-12-02T09:30:00+08:00",
+  "content_type": "TOOL_FEATURE",
+  "publication_risk": "GREEN",
+  "evidence": [],
+  "visual": {
+    "source": "APP_EXPLORER_CAPTURE",
+    "thread_ts": "1796018869.608299",
+    "job_id": "exp_20261130_140750_321",
+    "screenshot": "02-00981A持股明細-權重.png",
+    "selection_reason": "持股明細表同時有 2026/11/27 資料日期、前十大每檔的權重(%)與股數增減，直接支持「看名單不如看權重」這個判讀",
+    "account_check": "NO_ACCOUNT_DETAILS"
+  },
+  "text": "看一檔主動式 ETF，很多人只記得「前幾大持股是誰」，沒去看每一檔實際占多少。以 2026/11/27 的資料為例，在玩股網 App 打開「主動統一台股增長」的股票持股明細，權重最高的台積電遙遙領先，第二名聯發科的權重還不到台積電的一半，排到第十名的台達電更不到台積電的四分之一。\n\n同樣擠進前十大，份量可以差一大截。看到 ETF「有」某檔股票，不等於它對淨值的影響一樣大；這檔 ETF 跟著誰動得比較多，要看的是權重那一欄，不是名單。\n\n同一張表還有「股數增減」欄位，可以看經理人有沒有調整各檔的持股股數，這一天前十大都沒有變動。欄位上方的箭頭可以切換排序，想找權重最低或股數有變動的持股都很快。權重會隨股價與持股調整而變動，這裡只說明欄位怎麼讀，不代表對任何 ETF 或個股的看法。\n\nApp 裡的位置：搜尋 ETF 代號 › ETF 詳細頁 › 往下滑到「股票持股明細」，點標題看完整表格。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261202_post"
+}
