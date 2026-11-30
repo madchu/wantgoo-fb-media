@@ -1,0 +1,13 @@
+{
+  "work_item_id": "fb_promo:2026-11-30:radar",
+  "blogId": "6948585",
+  "date": "2026-11-30T19:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/6aaa2708ec25ba47a39c73d009817a267aa76ccf/posts/2026-11-30/promo-radar/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/11/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-11-30T19:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"看分點買超，很多人第一眼只看張數。主力券商雷達更在意的，是旁邊那一欄「買超比」。\\n\\n拿 11/20 的觀察股來說：大量（3167），分點是美林證券，買超 1,018 張，買超比 39.58%。\\n\\n買超比是這個分點當天的買超，占當天成交量的比例。同樣看到一個張數，股票平常交易熱不熱絡，意思差很多；買超比把這件事一起算進去，直接告訴你：那一天的成交裡，有多大一部分是被這一個分點淨買走的。所以雷達挑觀察股，看的是比例，不是單看張數。\\n\\n名單的規則也是這樣訂的。雷達先用過去 6 個月的飆股歷史回測，找出在起漲前後反覆買超的分點，每個交易日盤後盯著它們。單日買超達到 25% 的監控門檻，就列進觀察名單。\\n\\n那從這一筆資料能判斷到哪裡？它說明的是那一天發生的事：美林證券在大量（3167）的淨買進，在當天成交裡占了很重的份量。只有一天的資料，看不出這個分點的意圖，也看不出它之後會怎麼做。\\n\\n想往下查，可以看兩件事：\\n▸ 之後幾天，美林證券在大量（3167）是繼續淨買進、停手，還是轉為淨賣出。\\n▸ 成交量有沒有跟著分點買超一起放大。\\n\\n把後續幾天放在一起看，比只盯著一天的買超比完整得多。這也是為什麼雷達給的是研究名單，不是買賣訊號，每一檔還是要自己看過。\\n\\n免費版看得到的，是大約一週前的一檔；同一天的名單上還有 27 檔，訂閱才看得到，而且是每天盤後最新的完整名單。\\n\\n主力券商雷達：月訂 349 元，年訂 3,490 元，訂閱同時享有進階會員的完整權益。\\n\\n看方案與功能說明：\\nhttps://www.wantgoo.com/event/broker-radar?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261130_radar\\n\\n以上為歷史紀錄與功能說明，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/6aaa2708ec25ba47a39c73d009817a267aa76ccf/posts/2026-11-30/promo-radar/out/evidence.png",
+  "image_sha256": "8a38172a54296eeda90bdb75d9fb3716d4fccaba7f32243d612fa4e8bfd2c488",
+  "plan_sha256": "35db76deb2207a4ffba7b75f573cf3056c65f97d581ffb7e6485f6035f35e560",
+  "version": "dcec80ab48e4e51fbf50501cb0452a97b69e670ab11bbfb2aa74721f2f07175d",
+  "thread_ts": "1796017381.555549",
+  "lock_run": "20261130T070003Z-20689",
+  "claimed_at": "2026-11-30T07:00:14.255Z"
+}
