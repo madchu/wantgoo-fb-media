@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 448641765,
+    "uuid": "4821328970643229404",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-01T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-01T08:07:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "11/30 加權指數漲 1,811.47 點，新聞寫這是台股史上第四大漲點。換成百分比，這天的漲幅是 4.61%。同一頁的「大盤扣除台積電」這天漲 982.51 點，點數只有加權指數的一半多，漲幅卻有 4.46%。\n\n點數差這麼多、百分比卻很接近，是因為兩個指數的起點不同。加權指數這天收 41,119.55 點；「大盤扣除台積電」收 23,015.37 點，基數小得多，差不多的漲幅換算成點數自然少很多。同樣的道理，指數本身越高，同樣的百分比就換算出越多點數，所以漲點排名天生對指數高的時期有利，「史上第幾大漲點」比的其實是不同高度上的點數。\n\n要比較不同日子、不同指數，或拿自己的持股跟大盤放在一起看，用漲幅比用點數準。這裡只說明數字怎麼讀，不代表對後市的看法。兩個指數的漲跌點數和漲幅，都在加權指數頁的報價區：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261201",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-24787096286169831.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
