@@ -6,3 +6,7 @@
   - `CAPTURE_STALE`：截圖是活動頁的優惠區塊，活動期間（到 12/17）不變；12/02 14:10 重新擷取比對。
 - 由 Claude Code 依 `metricoolPlan` 的參數呼叫一次 Metricool `createScheduledPost`，排 2026-12-02 19:30。
 - 12/02 13:40 的商業文 Routine 會在第 1 節查到 19:30 前後已有 Facebook 貼文而停止，不會重複送審。
+
+## 排程結果（2026-12-01 14:28 台北）
+- Metricool `createScheduledPost` 一次：id 448916005，2026-12-02 19:30（Asia/Taipei），Facebook，`autoPublish` true。
+- 讀回 `getScheduledPosts`（12/02 19:00–20:00）：只有這一篇；全文與 `draft.json` 相同，狀態 PENDING。
