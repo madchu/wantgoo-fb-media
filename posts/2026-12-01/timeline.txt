@@ -1,0 +1,16 @@
+08:02:40 step0 準備 done
+08:03:01 step0 media 本機 main 與 origin 無共同歷史，origin 為內容超集，本機重設為 origin/main（備份 backup-local-main）
+08:03:28 step1 查重 done：今天無貼文；learning inactive；run02 OUTSIDE_RUN 檢查
+08:05:13 step2 選題：漲點 vs 漲幅（11/30 漲 1,811 點）
+08:05:13 step3 預先擷取 start
+08:05:23 step3 預先擷取 end
+08:06:49 step3b 草稿完成
+08:07:01 step4 正式擷取＋閘門 start
+08:07:10 step4 end
+08:07:19 step5 存證 start
+08:07:23 step5 end
+08:07:28 step6 排程 start
+08:07:52 step6 createScheduledPost 回應 id 448641765 PENDING
+08:08:30 step7 讀回 start
+08:08:32 step7 end
+08:08:45 step8 推播、狀態檔 end SCHEDULED
