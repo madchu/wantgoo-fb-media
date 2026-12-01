@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 448884776,
+    "uuid": "-4331702249731898540",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-01T19:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-01T13:44:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "券商買賣超只看前 5 家，常會漏掉一種情況：真正持續在買的分點，單日張數排不進前 5 名，卻每隔幾天就出現一次。\n\n這也是很多人研究分點時卡住的地方。免費版的券商買賣超公布 5 家、統計區間到近一月，用來看當天誰買最多很夠用；但想回答「這段時間是誰在慢慢累積」，就需要把名單和期間都拉開。\n\n進階會員在個股主力籌碼這一組，差在三個地方：\n\n・券商買賣超公布家數全開放：排不進前 5 名的分點也看得到，買超、賣超兩邊都能一起比對。\n・統計區間可以拉到近一年：把累計買賣超放在更長的期間看，比較不容易被一兩天的大進出帶著走。\n・股權分散可以自訂持股數：多少張算大戶由你自己決定，用自己的標準看大戶持股的變化。\n\n這些是把籌碼資料攤開的工具，不是買賣訊號；看到某個分點累計買超，還是要回頭對照股價和成交量，自己判斷。\n\n進階會員月訂 199 元，年訂 1,990 元，平均每月約 166 元。\n\n看免費會員和進階會員的完整比較：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261201_member",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-17454840519429449985.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
