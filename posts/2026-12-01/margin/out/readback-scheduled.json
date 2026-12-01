@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_margin:2026-12-01",
+  "read_at": "2026-12-01T12:57:04.100Z",
+  "matches": 1,
+  "status": "SCHEDULED",
+  "provider_status": "PENDING",
+  "provider_id": "metricool:449362242",
+  "public_url": null,
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": null
+  },
+  "ok": true
+}
