@@ -1,0 +1,60 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-01",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-01T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "11/30 加權指數漲 1,811.47 點，新聞寫這是台股史上第四大漲點。換成百分比，這天的漲幅是 4.61%。同一頁的「大盤扣除台積電」這天漲 982.51 點，點數只有加權指數的一半多，漲幅卻有 4.46%。\n\n點數差這麼多、百分比卻很接近，是因為兩個指數的起點不同。加權指數這天收 41,119.55 點；「大盤扣除台積電」收 23,015.37 點，基數小得多，差不多的漲幅換算成點數自然少很多。同樣的道理，指數本身越高，同樣的百分比就換算出越多點數，所以漲點排名天生對指數高的時期有利，「史上第幾大漲點」比的其實是不同高度上的點數。\n\n要比較不同日子、不同指數，或拿自己的持股跟大盤放在一起看，用漲幅比用點數準。這裡只說明數字怎麼讀，不代表對後市的看法。兩個指數的漲跌點數和漲幅，都在加權指數頁的報價區：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261201",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/index/0000",
+   "role": "primary",
+   "data_as_of": "2026-11-30"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B21811%E9%BB%9E%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E5%A4%A7%E6%BC%B2%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%81%E6%8F%9A100%E5%85%83-062153632.html",
+   "role": "supporting",
+   "title": "【台股盤後】台股收漲1811點史上第4大漲點　台積電勁揚100元（中央社）",
+   "published_at": "2026-11-30"
+  },
+  {
+   "url": "https://news.cnyes.com/news/id/6675503",
+   "role": "supporting",
+   "title": "〈台股盤後〉台股百花齊放狂飆1811點創第4大漲點 衝上4萬1千點收復月年線",
+   "published_at": "2026-11-30T14:57:00+08:00"
+  },
+  {
+   "url": "https://money.udn.com/money/story/12509/9910755",
+   "role": "supporting",
+   "title": "台股收盤／大漲1,811.47點收41,119.55點 台積電收2,280元漲4.58%",
+   "published_at": "2026-11-30T13:53:58+08:00"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "11/30 漲點為台股史上第四大收盤漲點",
+   "source": "https://news.cnyes.com/news/id/6675503",
+   "quote": "再寫台股史上第4大漲點"
+  },
+  {
+   "claim": "11/30 漲點為台股史上第四大收盤漲點",
+   "source": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B21811%E9%BB%9E%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E5%A4%A7%E6%BC%B2%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%81%E6%8F%9A100%E5%85%83-062153632.html",
+   "quote": "為史上第4大收盤漲點"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/index/0000",
+  "https://news.cnyes.com/news/id/6675503",
+  "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B21811%E9%BB%9E%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E5%A4%A7%E6%BC%B2%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%81%E6%8F%9A100%E5%85%83-062153632.html"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.index.technical",
+  "params": {
+   "code": "0000"
+  },
+  "selection_reason": "加權指數頁報價區同時顯示 11/30 加權指數與大盤扣除台積電的收盤、漲點、漲幅，直接支持「點數不同、漲幅相近」的對照"
+ }
+}
