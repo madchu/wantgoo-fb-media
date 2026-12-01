@@ -1,0 +1,23 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-02:anniv",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-02T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/event/2026anniversary",
+      "role": "primary",
+      "data_as_of": "2026-12-01"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.event.anniversary",
+    "params": {},
+    "selection_reason": "週年慶優惠總覽（12/02 第一篇：方案總覽與最後一屆）"
+  },
+  "text": "玩股網一年一度的週年慶，11/30 已經開始，12/17 結束。\n\n今年跟往年不一樣：這是現行完整版社團的最後一屆招生。所以這次社團方案直接給到最滿。\n\n社團全面買2送1：任選兩個社團，再免費送一個。\n三個社團每一個再各加贈 120 天會期；12/9 以前的早鳥期間加入，每一個再多送 30 天，等於每個社團都升級到 510 天。會期到哪裡，團長的內容跟服務就做到哪裡，一次加入三個也不用擔心學不完。\n\n只想先加一個社團，也不用為了優惠硬湊三個。早鳥期間加入單一社團，會期直接升級到 420 天。\n\n不過我們不建議看到「最後一屆」就衝動下單。最適合把握這次的，是本來就追蹤某位團長很久、覺得他的操作方式適合自己，卻一直想著「有空再看看、下次再說」的人。這一次，就是現行完整版社團的最後機會。\n\n楚狂人的終極實戰心法班、終極投資組合、終極波段交易、冷門股私房策略，這次也有同捆優惠：任選兩組折 $2,000、三組折 $3,000、四組折 $4,000，一次買斷、永久觀看。\n\n全館單筆結帳滿 5 萬元享 94 折，滿 10 萬元享 88 折；信用卡另有 3、6、12 期 0 利率。\n\n各團長的社團依「穩健布局、短線強攻、以小博大」分類好了，到週年慶頁面挑：\nhttps://www.wantgoo.com/event/2026anniversary?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261202_anniv\n\n活動細節以週年慶頁面公告為準。"
+}
