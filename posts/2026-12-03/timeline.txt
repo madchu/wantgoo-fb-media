@@ -1,0 +1,12 @@
+2026-12-03 08:01:59 step0 start
+2026-12-03 08:02:16 step0 done: live=true, tests pass
+2026-12-03 08:02:37 step1 done: no slot conflict, no WID in state
+2026-12-03 08:03:08 step3 precapture start
+2026-12-03 08:03:18 step3 precapture done
+2026-12-03 08:04:22 step3b draft done, checks ok
+2026-12-03 08:04:29 step4 gate start
+2026-12-03 08:04:38 step4 gate done
+2026-12-03 08:04:50 step5 evidence+claim pushed
+2026-12-03 08:05:14 step6 createScheduledPost ok id=451813998
+2026-12-03 08:05:46 step7 readback done
+2026-12-03 08:05:50 step8 notify+report
