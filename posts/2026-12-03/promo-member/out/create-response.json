@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 452047316,
+    "uuid": "-922815446754180198",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-03T19:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-03T13:49:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "條件一次設好幾個，按下去跑出一長串，根本看不完。用過選股工具的人，大概都遇過這種情況。\n\n比較好用的做法是慢慢加：先用一個條件圈出範圍，再加一個，看還剩多少，再加下一個。哪個條件一加下去名單就少掉一大半，那多半就是你最在意的條件。篩到最後，每一檔為什麼留下來，自己心裡有數。\n\n麻煩在於，免費會員的選股條件有限制，策略也只能存 2 組。疊到第三層，前面那組就得蓋掉，想回頭比較也沒得比。\n\n進階會員的盤中即時選股，條件全部開放，策略可以存到 50 組，每一層都能留著對照。存好的策略盤中按一下就重新跑，不用再設一次條件。\n\n篩出來的是研究名單，不是買賣訊號，每一檔還是要自己看過。\n\n平常只用一兩個固定條件的話，免費版其實就夠了。想這樣一層一層疊著篩，進階會員月訂 199 元，年訂 1,990 元，平均一個月約 166 元。\n\n免費會員和進階會員的完整比較在這裡：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261203_member",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-4720142865872994458.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
