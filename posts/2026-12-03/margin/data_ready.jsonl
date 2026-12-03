@@ -1,0 +1,4 @@
+{"at":"20:34:06","exit":0,"data_as_of":"2026-12-02","code":null,"message":null}
+{"at":"20:39:18","exit":0,"data_as_of":"2026-12-02","code":null,"message":null}
+{"at":"20:44:37","exit":3,"data_as_of":null,"code":"CONTENT_MISSING","message":"margin card: the two pages list different days (12/03 vs 12/02) (rows read: 20 all, 20 excluding ETFs)"}
+{"at":"20:49:47","exit":0,"data_as_of":"2026-12-03","code":null,"message":null}
