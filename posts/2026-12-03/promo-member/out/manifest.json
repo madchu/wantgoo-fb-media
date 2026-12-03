@@ -1,8 +1,8 @@
 {
   "schema": "wantgoo.fb_manifest.v1",
-  "generated_at": "2026-12-03T05:42:21.498Z",
+  "generated_at": "2026-12-03T05:45:26.765Z",
   "work_item_id": "fb_promo:2026-12-03:member",
-  "draft_sha256": "657cf0312c37b8e13d0768570a97abaf5a5699e43d66fd427835fd28b877200c",
+  "draft_sha256": "876b07c6339c29beb9e29ad22e7f036694aad3ac8028fd156ff49c2b82095010",
   "captures": {
     "wantgoo.event.advanced": {
       "tool": "fb-pipeline/capture@2",
@@ -14,7 +14,7 @@
       "url": "https://www.wantgoo.com/event/advanced",
       "final_url": "https://www.wantgoo.com/event/advanced",
       "http_status": 200,
-      "captured_at": "2026-12-03T05:42:20.049Z",
+      "captured_at": "2026-12-03T05:45:25.157Z",
       "data_as_of": "2026-12-03",
       "data_date_source": "capture",
       "extracted": {
@@ -62,7 +62,7 @@
     }
   ],
   "publish_target": null,
-  "approval_version": "278acdff2cb7e9e48d79cecfa788012ffc011a389506d78e3ad54432c12429fd",
+  "approval_version": "e746d615356a253e408341c436a2e0bd1bfb75e53702cb756fa7da1a2abf4a70",
   "image_sha256": "133f20340551019a5d6744d8da5dc4e9fb03335f3acf15150113d09385ab0d9f",
   "effective_risk": "YELLOW",
   "live_requirements": [
