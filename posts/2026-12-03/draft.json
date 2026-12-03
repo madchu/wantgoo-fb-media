@@ -1,0 +1,22 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-03",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-03T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "12/2 的加權指數，開盤 42,262.38 點，盤中最高到 42,655.36 點，都比昨收 41,540.04 點高。收盤卻是 41,252.01 點，跌 0.69%。只看收盤漲跌，這天像是平淡的小跌；打開日 K 才看得到，這天開在上漲的位置，最低還到過 40,884.15 點。\n\n收盤漲跌幅只比較兩個時間點：這一天的收盤和前一天的收盤，中間怎麼走，它不會告訴你。盤中的路徑要看日 K 棒：收盤比開盤低，就是一根黑 K，開盤到收盤是實體，往上的影線碰到這天最高點，往下的影線碰到最低點。同樣是小跌，開低後一路持平，和開高後一路往下，K 棒的樣子差很多。\n\n下次看到「小漲」「小跌」，可以順手看一下日 K 的實體和上下影線有多長，就知道這一天的高低差有多大。這裡只說明 K 棒怎麼讀，不代表對後市的看法。加權指數的開高低收和日 K 線都在這一頁：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261203",
+ "evidence": [
+  {"url": "https://www.wantgoo.com/index/0000", "role": "primary", "data_as_of": "2026-12-02"},
+  {"url": "https://news.cnyes.com/news/id/6678321", "role": "supporting", "title": "台股下跌288點 外資調節記憶體及成熟製程族群 反手敲進台積電", "published_at": "2026-12-02T18:08:00+08:00"}
+ ],
+ "claims": [],
+ "sources": ["https://www.wantgoo.com/index/0000", "https://news.cnyes.com/news/id/6678321"],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.index.technical",
+  "params": {"code": "0000"},
+  "selection_reason": "加權指數頁報價區有 12/2 的開盤、最高、最低、昨收與收盤，下方日 K 線可直接看到這天開高走低的 K 棒，支持「收盤漲跌看不到盤中路徑」的論點"
+ }
+}
