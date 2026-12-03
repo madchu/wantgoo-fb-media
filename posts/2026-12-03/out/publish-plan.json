@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-03",
+  "blogId": "6948585",
+  "date": "2026-12-03T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/82aa93add6fca93b708dc284d646ee6db1c93eab/posts/2026-12-03/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/02\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-03T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/2 的加權指數，開盤 42,262.38 點，盤中最高到 42,655.36 點，都比昨收 41,540.04 點高。收盤卻是 41,252.01 點，跌 0.69%。只看收盤漲跌，這天像是平淡的小跌；打開日 K 才看得到，這天開在上漲的位置，最低還到過 40,884.15 點。\\n\\n收盤漲跌幅只比較兩個時間點：這一天的收盤和前一天的收盤，中間怎麼走，它不會告訴你。盤中的路徑要看日 K 棒：收盤比開盤低，就是一根黑 K，開盤到收盤是實體，往上的影線碰到這天最高點，往下的影線碰到最低點。同樣是小跌，開低後一路持平，和開高後一路往下，K 棒的樣子差很多。\\n\\n下次看到「小漲」「小跌」，可以順手看一下日 K 的實體和上下影線有多長，就知道這一天的高低差有多大。這裡只說明 K 棒怎麼讀，不代表對後市的看法。加權指數的開高低收和日 K 線都在這一頁：\\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261203\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/82aa93add6fca93b708dc284d646ee6db1c93eab/posts/2026-12-03/out/evidence.png",
+  "image_sha256": "26789deaa7b8f9c2c4d0ff460bccce17500215b3baaa8b90695c740668e7799d",
+  "plan_sha256": "abaaf791f363e80d272233d30400b3e7825767fdc3315b3265039d0636f9e6c4",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-03T00:04:48.413Z"
+}
