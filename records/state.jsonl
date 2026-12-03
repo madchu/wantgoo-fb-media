@@ -174,3 +174,4 @@
 {"work_item_id":"fb_margin:2026-12-02","event":"ATTEMPT_STARTED","at":"2026-12-02T12:55:34.682Z"}
 {"work_item_id":"fb_margin:2026-12-02","event":"READBACK_FOUND","status":"SCHEDULED","provider_id":"metricool:450943469","public_url":null,"at":"2026-12-02T12:56:40.514Z"}
 {"work_item_id":"fb_daily_growth:2026-12-03","event":"ATTEMPT_STARTED","at":"2026-12-03T00:04:48.413Z"}
+{"work_item_id":"fb_daily_growth:2026-12-03","event":"READBACK_FOUND","status":"SCHEDULED","provider_id":"metricool:451813998","public_url":null,"at":"2026-12-03T00:05:44.431Z"}
