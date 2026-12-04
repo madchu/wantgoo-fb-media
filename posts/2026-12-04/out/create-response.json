@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 453396666,
+    "uuid": "-3766394557467244634",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-04T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-04T08:06:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "12/3 台達電（2308）盤中亮燈漲停，最高 1,235 元，收盤也是 1,235 元，漲跌 +110 元，漲幅卻是 9.78%。漲停不是「漲一成」嗎？怎麼停在還差一點的地方？\n\n關鍵在股價不能是任意數字。證交所把股價分成幾個區間，每個區間有固定的跳動單位，價格越高的區間，一跳的金額越大。漲停價的算法，是用開盤競價基準（一般就是前一天的收盤價）往上加一成，再取不超過一成的那個合法價位；加完剛好落在兩個價位中間，就只能往下取前一檔。台達電這天就是這樣，往下取的那一點差距，讓漲幅停在 9.78%。\n\n所以漲幅沒到整整一成，不代表沒漲停。想確認某一天是不是漲停，比的是收盤價和當天的漲停價，不是看漲幅湊不湊得到整數。這裡只說明漲停價怎麼算，不代表對台達電的看法。\n\n台達電每天的開高低收和 K 線在這一頁，換成自己的代號也能查：\nhttps://www.wantgoo.com/stock/2308/technical-chart?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261204",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-15877389045900668578.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
