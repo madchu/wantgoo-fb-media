@@ -1,0 +1,19 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_app:2026-12-06:post",
+  "lane": "fb_app",
+  "test_only": false,
+  "scheduled_at": "2026-12-06T09:30:00+08:00",
+  "content_type": "TOOL_FEATURE",
+  "publication_risk": "GREEN",
+  "evidence": [],
+  "visual": {
+    "source": "APP_EXPLORER_CAPTURE",
+    "thread_ts": "1796364437.721639",
+    "job_id": "exp_20261204_140718_244",
+    "screenshot": "01-河流圖-台積電與上市半導體類股.png",
+    "selection_reason": "同一畫面有台積電與上市半導體類股兩張本益比河流圖，可直接對照兩條黃線各自落在自己色帶的哪一層，支持「跟自己的歷史比」這個判讀",
+    "account_check": "NO_ACCOUNT_DETAILS"
+  },
+  "text": "本益比二十幾倍，算高還是低？同一個倍數放在不同公司身上，答案可能完全相反，比較的對象應該是它自己的過去。\n\n玩股網 App 個股頁的「河流」分頁，把每個月的股價畫成一條黃線，疊在幾條用不同本益比換算出來的彩色價格帶上。以台積電為例，區間選三年，黃線落在橘色帶、貼近上方紅色帶的下緣；同一頁下方的上市半導體類股河流圖，黃線則已經跑到所有色帶的上方。\n\n看河流圖的重點，是黃線在自己那組色帶裡排第幾層，而不是直接拿兩個倍數相比：個股圖和類股圖各自用不同的倍數畫色帶，類股圖標示的資料月份也比台積電早，對照時先看圖上的月份。本益比的分母是獲利，獲利變動時色帶也會跟著移動；河流圖說明的是位置，不代表股價接下來的方向，也不是對任何個股的看法。\n\nApp 裡的位置：股市 › 搜尋個股 › 個股詳細頁 › 分頁列往右滑到「河流」，上方選「本益比」。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261206_post"
+}
