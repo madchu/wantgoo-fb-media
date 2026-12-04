@@ -1,0 +1,16 @@
+08:01:39 step0 start
+08:01:50 step0 end: live=true tests pass
+08:01:58 step1 start
+08:02:14 step1 end: 今天無排程貼文，WID 不在帳本
+08:02:14 step2 start
+08:04:52 step2/3 pre-capture 2308 exit=0 data_as_of=2026-12-03; 選定台達電漲停 9.78%
+08:05:38 step3b end: draft claims/cta/check OK
+08:05:44 step4 start
+08:06:01 step4 end: run PASS LIVE, negatives 0
+08:06:01 step5 start
+08:06:09 step5 end: evidence 3203148, claimed 2ba2987
+08:06:09 step6 start
+08:06:32 step6 end: createScheduledPost id 453396666 PENDING
+08:06:32 step7 start
+08:07:00 step7 end: readback
+08:07:11 step8: office end SCHEDULED, push sent
