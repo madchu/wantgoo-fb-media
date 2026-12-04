@@ -1,0 +1,26 @@
+{
+  "data": {
+    "id": 453651489,
+    "uuid": "419060524527209489",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-06T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-04T14:25:00",
+      "timezone": "Asia/Taipei"
+    },
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-18125668523673877078.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
