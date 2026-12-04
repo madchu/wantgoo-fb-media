@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-04",
+  "blogId": "6948585",
+  "date": "2026-12-04T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/3203148e67bff589f9359ed45efb00d598d71d7c/posts/2026-12-04/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/03\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-04T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/3 台達電（2308）盤中亮燈漲停，最高 1,235 元，收盤也是 1,235 元，漲跌 +110 元，漲幅卻是 9.78%。漲停不是「漲一成」嗎？怎麼停在還差一點的地方？\\n\\n關鍵在股價不能是任意數字。證交所把股價分成幾個區間，每個區間有固定的跳動單位，價格越高的區間，一跳的金額越大。漲停價的算法，是用開盤競價基準（一般就是前一天的收盤價）往上加一成，再取不超過一成的那個合法價位；加完剛好落在兩個價位中間，就只能往下取前一檔。台達電這天就是這樣，往下取的那一點差距，讓漲幅停在 9.78%。\\n\\n所以漲幅沒到整整一成，不代表沒漲停。想確認某一天是不是漲停，比的是收盤價和當天的漲停價，不是看漲幅湊不湊得到整數。這裡只說明漲停價怎麼算，不代表對台達電的看法。\\n\\n台達電每天的開高低收和 K 線在這一頁，換成自己的代號也能查：\\nhttps://www.wantgoo.com/stock/2308/technical-chart?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261204\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/3203148e67bff589f9359ed45efb00d598d71d7c/posts/2026-12-04/out/evidence.png",
+  "image_sha256": "0f04da29750ad94aa873d78fffdfbf70195dfe0c3e033eb09b9925cf12b54563",
+  "plan_sha256": "181e7c39bb564065b30d2d663d50991ca3d34924a676ce667c72b383498fcfe1",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-04T00:06:03.857Z"
+}
