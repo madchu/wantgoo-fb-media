@@ -1,0 +1,93 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-04",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-04T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "12/3 台達電（2308）盤中亮燈漲停，最高 1,235 元，收盤也是 1,235 元，漲跌 +110 元，漲幅卻是 9.78%。漲停不是「漲一成」嗎？怎麼停在還差一點的地方？\n\n關鍵在股價不能是任意數字。證交所把股價分成幾個區間，每個區間有固定的跳動單位，價格越高的區間，一跳的金額越大。漲停價的算法，是用開盤競價基準（一般就是前一天的收盤價）往上加一成，再取不超過一成的那個合法價位；加完剛好落在兩個價位中間，就只能往下取前一檔。台達電這天就是這樣，往下取的那一點差距，讓漲幅停在 9.78%。\n\n所以漲幅沒到整整一成，不代表沒漲停。想確認某一天是不是漲停，比的是收盤價和當天的漲停價，不是看漲幅湊不湊得到整數。這裡只說明漲停價怎麼算，不代表對台達電的看法。\n\n台達電每天的開高低收和 K 線在這一頁，換成自己的代號也能查：\nhttps://www.wantgoo.com/stock/2308/technical-chart?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261204",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/stock/2308/technical-chart",
+   "role": "primary",
+   "data_as_of": "2026-12-03"
+  },
+  {
+   "url": "https://news.cnyes.com/news/id/6678964",
+   "role": "supporting",
+   "title": "盤中速報 - 台達電(2308)股價拉至漲停，漲停價1235.0元，成交10,768張",
+   "published_at": "2026-12-03T09:57:00+08:00"
+  },
+  {
+   "url": "https://money.udn.com/money/story/5612/9917943",
+   "role": "supporting",
+   "title": "台積電上漲5元　台股收漲791.08點登42000點之上",
+   "published_at": "2026-12-03T13:54:37+08:00"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%96%8B%E4%BD%8E%E8%B5%B0%E9%AB%98-%E9%87%8F%E7%B8%AE%E6%94%B6%E6%BC%B2791%E9%BB%9E-%E9%87%8D%E8%BF%9442k-073600966.html",
+   "role": "supporting",
+   "title": "《台股盤後》開低走高 量縮收漲791點/重返42K（MoneyDJ）",
+   "published_at": "2026-12-03T15:36:23+08:00"
+  },
+  {
+   "url": "https://www.twse.com.tw/zh/products/system/trading.html",
+   "role": "supporting",
+   "title": "集中市場交易制度介紹（臺灣證券交易所）"
+  },
+  {
+   "url": "https://twse-regulation.twse.com.tw/TW/law/DOC01_print.aspx?FLCODE=FL007304&FLNO=62",
+   "role": "supporting",
+   "title": "臺灣證券交易所營業細則第62條（升降單位）"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "12/3 台達電盤中漲停",
+   "source": "https://news.cnyes.com/news/id/6678964",
+   "quote": "股價漲停報1235.0元"
+  },
+  {
+   "claim": "12/3 台達電漲停",
+   "source": "https://money.udn.com/money/story/5612/9917943",
+   "quote": "台達電和台光電強攻漲停"
+  },
+  {
+   "claim": "股票漲跌幅以開盤競價基準一成為限",
+   "source": "https://www.twse.com.tw/zh/products/system/trading.html",
+   "quote": "股票以漲至或跌至當市開盤競價基準10％為限"
+  },
+  {
+   "claim": "開盤競價基準一般就是前一天的收盤價",
+   "source": "https://www.twse.com.tw/zh/products/system/trading.html",
+   "quote": "開盤競價基準一般係指前一日收盤價格"
+  },
+  {
+   "claim": "漲停價要落在合法價位且不超過一成，所以往下取",
+   "source": "https://www.twse.com.tw/zh/products/system/trading.html",
+   "quote": "故依前述二項規定，該股票當日漲停價格應為44.65元"
+  },
+  {
+   "claim": "股價分區間，價格越高一跳越大",
+   "source": "https://twse-regulation.twse.com.tw/TW/law/DOC01_print.aspx?FLCODE=FL007304&FLNO=62",
+   "quote": "股票每股市價未滿十元者為一分，十元至未滿五十元者為五分"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/stock/2308/technical-chart",
+  "https://news.cnyes.com/news/id/6678964",
+  "https://money.udn.com/money/story/5612/9917943",
+  "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%96%8B%E4%BD%8E%E8%B5%B0%E9%AB%98-%E9%87%8F%E7%B8%AE%E6%94%B6%E6%BC%B2791%E9%BB%9E-%E9%87%8D%E8%BF%9442k-073600966.html",
+  "https://www.twse.com.tw/zh/products/system/trading.html",
+  "https://twse-regulation.twse.com.tw/TW/law/DOC01_print.aspx?FLCODE=FL007304&FLNO=62"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.stock.technical.phone",
+  "params": {
+   "code": "2308"
+  },
+  "selection_reason": "台達電手機版技術分析頁的日期／開高低收列直接顯示 12/3 最高與收盤 1,235、漲跌 +110（9.78%），K 線可見收在當天最高，支持「漲停但漲幅不到一成」"
+ }
+}
