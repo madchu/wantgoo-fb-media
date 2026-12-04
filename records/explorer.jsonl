@@ -95,3 +95,4 @@
 {"event":"BRIEF_POSTED","thread_ts":"1796364437.721639","work_item_id":"fb_app:2026-12-06:post","at":"2026-12-04T06:07:17.762Z"}
 {"event":"PROPOSAL_REPLIED","thread_ts":"1796364437.721639","job_id":"exp_20261204_140718_244","turn":1,"decision":"同意","option":"A","reply_ts":"1796364949.182969","at":"2026-12-04T06:15:49.228Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1796364437.721639","message_ts":"1796364886.148539","outcome":"HANDLED","reason":"回覆第 1 輪提案：同意 A（本益比河流圖）","at":"2026-12-04T06:16:01.630Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1796364437.721639","message_ts":"1796365351.026959","outcome":"SKIPPED","reason":"App 文委託單的交件，由 App 文 Routine 處理","at":"2026-12-04T06:23:22.761Z"}
