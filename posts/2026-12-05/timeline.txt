@@ -1,0 +1,17 @@
+08:01:45 step0 start
+08:01:58 step0 end ok
+08:02:11 step1 start
+08:02:20 step1 end ok (no slot conflict, WID not in state)
+08:02:20 step2 topic start
+08:05:37 step2 topic end: 選定 12/4 單日跌千點 vs 週線漲 1,655 點
+08:05:37 step3 write start
+08:06:42 step3 write end
+08:06:42 step4 gate start
+08:07:03 step4 gate end PASS LIVE, negatives 0
+08:07:03 step5 evidence start
+08:07:11 step5 end claimed 64bfae9
+08:07:11 step6 schedule start
+08:07:34 step6 end created metricool 454894872 PENDING
+08:07:34 step7 readback start
+08:08:00 step7 readback end
+08:08:06 step8 end SCHEDULED
