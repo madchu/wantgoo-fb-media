@@ -1,0 +1,66 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-05",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-05T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "12/4 加權指數收 40,963.46 點，單日跌 1,079.63 點，跌幅 2.57%。同一天的新聞卻寫，這週台股全週仍是上漲，週線連兩週收紅。\n\n兩個說法都對，差在拿哪一天當起點。單日漲跌比的是 12/4 收盤和前一個交易日的收盤，也就是圖上的昨收 42,043.09 點；週線比的是這週最後一天的收盤，和上週最後一個交易日的收盤。週五這一天的跌點，沒有把這週前面累積的漲幅吃完，所以整週算起來仍然是漲的。\n\n看到「重挫」「大漲」這類標題，先確認它講的是哪一段期間；同一個指數，起點換了，漲跌可能就反過來。這裡只說明數字怎麼比，不代表對後市的看法。\n\n想看一週或一個月的變化，在加權指數頁的 K 線圖把「日線」切到「周線」或「月線」，每一根 K 棒就是那一週或那個月的開高低收：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261205",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/index/0000",
+   "role": "primary",
+   "data_as_of": "2026-12-04"
+  },
+  {
+   "url": "https://udn.com/news/story/7251/9920761",
+   "role": "supporting",
+   "title": "台股本週震盪上漲1655點 上市公司總市值重回130兆元（中央社）",
+   "published_at": "2026-12-04T17:30:00+08:00"
+  },
+  {
+   "url": "https://money.udn.com/money/story/5607/9920447",
+   "role": "supporting",
+   "title": "台股開高走低震盪達1528點　收跌1079點週線連2紅（中央社）",
+   "published_at": "2026-12-04T15:21:24+08:00"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/%E6%9C%AC%E9%80%B1%E7%99%BC%E8%A1%8C%E9%87%8F%E5%8A%A0%E6%AC%8A%E8%82%A1%E5%83%B9%E6%8C%87%E6%95%B8%E6%BC%B2%E5%B9%85%E7%B4%84%E7%82%BA4-21-%E4%B8%8A%E5%B8%82%E8%82%A1%E7%A5%A8%E7%B8%BD%E5%B8%82%E5%80%BC%E9%81%94134-26%E5%85%86%E5%85%83-090738532.html",
+   "role": "supporting",
+   "title": "本週發行量加權股價指數漲幅約為4.21% 上市股票總市值達134.26兆元（民視財經網）",
+   "published_at": "2026-12-04"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "台股本週全週上漲，週線連兩週收紅",
+   "source": "https://udn.com/news/story/7251/9920761",
+   "quote": "但全週仍上漲1655.38點或4.21%，週線連2紅"
+  },
+  {
+   "claim": "台股本週全週上漲，週線連兩週收紅",
+   "source": "https://money.udn.com/money/story/5607/9920447",
+   "quote": "台股週線上漲1655.38點，週線連2紅"
+  },
+  {
+   "claim": "週線比較基準是上週最後一個交易日的收盤",
+   "source": "https://tw.stock.yahoo.com/news/%E6%9C%AC%E9%80%B1%E7%99%BC%E8%A1%8C%E9%87%8F%E5%8A%A0%E6%AC%8A%E8%82%A1%E5%83%B9%E6%8C%87%E6%95%B8%E6%BC%B2%E5%B9%85%E7%B4%84%E7%82%BA4-21-%E4%B8%8A%E5%B8%82%E8%82%A1%E7%A5%A8%E7%B8%BD%E5%B8%82%E5%80%BC%E9%81%94134-26%E5%85%86%E5%85%83-090738532.html",
+   "quote": "較上週(115年11月27日)的39,308點上漲1,655點，漲幅約為4.21%"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/index/0000",
+  "https://udn.com/news/story/7251/9920761",
+  "https://money.udn.com/money/story/5607/9920447",
+  "https://tw.stock.yahoo.com/news/%E6%9C%AC%E9%80%B1%E7%99%BC%E8%A1%8C%E9%87%8F%E5%8A%A0%E6%AC%8A%E8%82%A1%E5%83%B9%E6%8C%87%E6%95%B8%E6%BC%B2%E5%B9%85%E7%B4%84%E7%82%BA4-21-%E4%B8%8A%E5%B8%82%E8%82%A1%E7%A5%A8%E7%B8%BD%E5%B8%82%E5%80%BC%E9%81%94134-26%E5%85%86%E5%85%83-090738532.html"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.index.technical",
+  "params": {
+   "code": "0000"
+  },
+  "selection_reason": "玩股網加權指數頁 12/4 報價區（收盤、跌點、跌幅、昨收）與日 K 線，直接支持單日跌點與昨收；承接頁就是這一頁，頁面有日線／周線／月線切換"
+ }
+}
