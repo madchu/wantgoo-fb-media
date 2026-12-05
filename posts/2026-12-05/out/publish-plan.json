@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-05",
+  "blogId": "6948585",
+  "date": "2026-12-05T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/0c1bcd2881cd0fd31fb4c2b4b678aae1e233e3d1/posts/2026-12-05/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/04\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-05T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/4 加權指數收 40,963.46 點，單日跌 1,079.63 點，跌幅 2.57%。同一天的新聞卻寫，這週台股全週仍是上漲，週線連兩週收紅。\\n\\n兩個說法都對，差在拿哪一天當起點。單日漲跌比的是 12/4 收盤和前一個交易日的收盤，也就是圖上的昨收 42,043.09 點；週線比的是這週最後一天的收盤，和上週最後一個交易日的收盤。週五這一天的跌點，沒有把這週前面累積的漲幅吃完，所以整週算起來仍然是漲的。\\n\\n看到「重挫」「大漲」這類標題，先確認它講的是哪一段期間；同一個指數，起點換了，漲跌可能就反過來。這裡只說明數字怎麼比，不代表對後市的看法。\\n\\n想看一週或一個月的變化，在加權指數頁的 K 線圖把「日線」切到「周線」或「月線」，每一根 K 棒就是那一週或那個月的開高低收：\\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261205\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/0c1bcd2881cd0fd31fb4c2b4b678aae1e233e3d1/posts/2026-12-05/out/evidence.png",
+  "image_sha256": "6113acb50f0fd01293912d9836b9dac165f0eefd0021b0e1c07b2fcceb43682c",
+  "plan_sha256": "c9f888cb49590d8a9a8ffe68cebb1f283dee8ae301d21a268b0fb734afee1933",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-05T00:07:05.485Z"
+}
