@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 457005549,
+    "uuid": "6518372800705284692",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-07T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-07T08:04:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "台股 ETF 一檔接一檔上市，但在玩股網「台股ETF成立年齡排行」12/4 的名單上，排第一的還是元大台灣50（0050），成立年齡 23.46 年；排到第十名的元大MSCI台灣（006203），成立年齡也有 15.58 年。\n\n成立年齡說的不是好壞，而是這檔 ETF 的紀錄有多長。成立越久，淨值和報酬紀錄涵蓋的行情就越多；剛上市的新 ETF，看得到的只有最近這一段，報酬率再漂亮，也還沒經過不同市場的考驗。拿兩檔 ETF 比報酬之前，先確認兩邊的紀錄是不是一樣長，比較才公平。反過來，年齡長也只代表紀錄長，不代表績效比較好或費用比較低。這裡只說明欄位怎麼讀，不代表對任何 ETF 的看法。\n\n這張排行同一頁也列出年報酬率、內扣費用和資產規模，上方還能篩選 ETF 類型，例如只看國內成分證券主動式 ETF，年齡和報酬可以放在一起對照：\nhttps://www.wantgoo.com/stock/etf/ranking/age?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261207",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-10822854521696375800.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
