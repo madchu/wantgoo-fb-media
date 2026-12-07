@@ -1,0 +1,73 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2026-12-07T00:04:31.116Z",
+  "work_item_id": "fb_daily_growth:2026-12-07",
+  "draft_sha256": "0c2073a98056bb60ac33b4c78bd36bd3c7e8475573f1877459e8ebc4b9949e63",
+  "captures": {
+    "wantgoo.etf.ranking": {
+      "tool": "fb-pipeline/capture@2",
+      "profile": "wantgoo.etf.ranking",
+      "params": {
+        "kind": "age"
+      },
+      "work_item_id": "fb_daily_growth:2026-12-07",
+      "url": "https://www.wantgoo.com/stock/etf/ranking/age",
+      "final_url": "https://www.wantgoo.com/stock/etf/ranking/age",
+      "http_status": 200,
+      "captured_at": "2026-12-07T00:04:27.568Z",
+      "data_as_of": "2026-12-04",
+      "extracted": {
+        "title": "台股ETF成立年齡排行",
+        "columns": "代碼 名稱 成立 年齡",
+        "top_rows": "0050 元大台灣50 23.46 | 0051 元大中型100 20.28 | 0052 富邦科技 20.25 | 0053 元大科技市值 19.41 | 0055 元大MSCI金融 19.41 | 0056 元大高股息 18.96 | 0057 富邦摩台 18.79 | 0061 元大寶滬深 17.32 | 006201 元大富櫃50 15.87 | 006203 元大MSCI台灣 15.58"
+      },
+      "checks": [
+        {
+          "selector": "table.table-sequence tbody tr",
+          "min": 20,
+          "actual": 370,
+          "pass": true
+        }
+      ],
+      "stable_frames": 4,
+      "selector": "table.table-sequence",
+      "title": "台股ETF成立年齡排行 - ETF - 台股 | 玩股網",
+      "file": "evidence.png",
+      "bytes": 93133,
+      "width": 840,
+      "height": 938,
+      "sha256": "84c5bb098e05513f0fb2ce1c834600edae0a62bd803fa873ba8cd9d7de9d0215"
+    }
+  },
+  "explorer": {},
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "74cb4ca467a61e9b6d2b550b9b1c30cf1b09423909e3552d3646fc7a9b69384f",
+  "image_sha256": "84c5bb098e05513f0fb2ce1c834600edae0a62bd803fa873ba8cd9d7de9d0215",
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": false,
+    "profiles": [],
+    "data_claims": [
+      "12/4"
+    ],
+    "first_party_links": [
+      "https://www.wantgoo.com/stock/etf/ranking/age?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261207"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "d2bc5b94ee4ea7bf1a2bbded43414e0d29e1ce06fbdb53ff5860aac429f022f7"
+  }
+}
