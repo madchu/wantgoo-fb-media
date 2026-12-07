@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 457256749,
+    "uuid": "-2958294154331077943",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-09T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-07T14:21:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "月營收一直創新高，獲利就一定跟著變好嗎？不一定：營收說的是賣了多少，EPS 和利潤率才看得出實際賺到多少，兩邊要分開確認。\n\n玩股網 App 個股詳細頁的「獲利」分頁，把 EPS、ROE、毛利率、淨利率排成四張卡片，每張卡片下方直接標出它是連續增加、連續減少，還是剛轉向。以藥華藥為例，EPS、ROE、毛利率三張都標示「連增」，淨利率那張寫的卻是「由減轉增」，也就是前一季曾經下滑、最近一季才回升。\n\n所以看到營收亮眼時，可以順手切到「獲利」分頁對照這四張卡片：營收增加、淨利率卻往下走，代表多出來的營收有一部分被成本或費用吃掉了。卡片說明的是過去幾季的變化方向，不代表接下來的獲利或股價，也不是對任何個股的看法。\n\nApp 裡的位置：股市 › 搜尋個股 › 個股詳細頁 › 分頁列往右滑，點「營收」或「獲利」。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261209_post",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-12132141256390545001.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
