@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_promo:2026-12-07:anniv",
+  "read_at": "2026-12-07T05:51:01.232Z",
+  "matches": 1,
+  "status": "SCHEDULED",
+  "provider_status": "PENDING",
+  "provider_id": "metricool:457236678",
+  "public_url": null,
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": null
+  },
+  "ok": true
+}
