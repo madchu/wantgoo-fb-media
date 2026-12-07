@@ -1,0 +1,11 @@
+08:01:38 step0 start
+08:01:51 step0 end ok
+08:02:08 step1 start
+08:02:44 step1 end ok (no conflict); step2 topic start
+08:03:48 step2 end topic=etf age; step3b write start
+08:04:16 step3b end; step4 gate start
+08:04:36 step4 end PASS LIVE; step5 start
+08:04:45 step5 end claimed; step6 schedule start
+08:05:08 step6 end created id=457005549; step7 readback start
+08:05:27 step7 end readback ok; step8 start
+08:05:34 step8 office end + push sent
