@@ -1,0 +1,36 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-08",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-08T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "12/7 加權指數收 38,886.28 點，跌 2,077.18 點，跌幅 5.07%。想回到昨收 40,963.46 點，要補回的就是這天跌掉的 2,077.18 點，但換算成漲幅，會比跌幅 5.07% 還大。\n\n差別在百分比的分母。跌幅是拿昨收 40,963.46 點當基準算的；要漲回去時，起點變成比較低的收盤 38,886.28 點，同樣的點數除以比較小的數字，算出來的百分比就比較高。跌得越深，這個落差越明顯，跌掉一半的東西，要漲一倍才回得來。\n\n所以跌了幾個百分點、之後再漲同樣幾個百分點，並不會回到原點。對照自己的持股或基金時，先確認百分比是從哪個價位算起。這裡只說明百分比怎麼算，不代表對後市的看法。\n\n加權指數每天的收盤、漲跌點數、漲跌幅和昨收，都在這一頁的報價區：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261208",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/index/0000",
+   "role": "primary",
+   "data_as_of": "2026-12-07"
+  },
+  {
+   "url": "https://www.cna.com.tw/news/afe/202612070143.aspx",
+   "role": "supporting",
+   "title": "三大法人賣超台股207.31億元（中央社）",
+   "published_at": "2026-12-07T15:09:00+08:00"
+  }
+ ],
+ "claims": [],
+ "sources": [
+  "https://www.wantgoo.com/index/0000",
+  "https://www.cna.com.tw/news/afe/202612070143.aspx"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.index.technical",
+  "params": {
+   "code": "0000"
+  },
+  "selection_reason": "玩股網加權指數頁 12/7 報價區（收盤、跌點、跌幅、昨收）與日 K 線，直接支持跌點、跌幅與昨收；承接頁就是這一頁"
+ }
+}
