@@ -1,0 +1,11 @@
+08:01:38 step0 start
+08:01:50 step0 end ok
+08:01:58 step1 start
+08:03:00 step2 topic chosen; step3 pre-capture start
+08:03:12 step3 pre-capture end
+08:04:07 step3b draft done; step4 start
+08:04:24 step4 end PASS LIVE; step5 start
+08:04:37 step5 end claimed; step6 start
+08:05:32 step6 end created id 458633397; step7 start
+08:05:40 step7 end readback ok; step8 start
+08:05:47 step8 office end + push notification sent
