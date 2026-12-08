@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-08",
+  "blogId": "6948585",
+  "date": "2026-12-08T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/2549d9f42183d77113d6fa86812ff29ed8f82812/posts/2026-12-08/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/07\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-08T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/7 加權指數收 38,886.28 點，跌 2,077.18 點，跌幅 5.07%。想回到昨收 40,963.46 點，要補回的就是這天跌掉的 2,077.18 點，但換算成漲幅，會比跌幅 5.07% 還大。\\n\\n差別在百分比的分母。跌幅是拿昨收 40,963.46 點當基準算的；要漲回去時，起點變成比較低的收盤 38,886.28 點，同樣的點數除以比較小的數字，算出來的百分比就比較高。跌得越深，這個落差越明顯，跌掉一半的東西，要漲一倍才回得來。\\n\\n所以跌了幾個百分點、之後再漲同樣幾個百分點，並不會回到原點。對照自己的持股或基金時，先確認百分比是從哪個價位算起。這裡只說明百分比怎麼算，不代表對後市的看法。\\n\\n加權指數每天的收盤、漲跌點數、漲跌幅和昨收，都在這一頁的報價區：\\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261208\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/2549d9f42183d77113d6fa86812ff29ed8f82812/posts/2026-12-08/out/evidence.png",
+  "image_sha256": "d2cdc98cf41ccfd4a74fe4ddb885f08f8a8f774bdfc45cad4ad5630d8d8ddf2d",
+  "plan_sha256": "5fa23a5a91bfc8f510db35ad6af7e2248e0cf3b179bac1aa1ddd646a7b2bc613",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-08T00:04:31.438Z"
+}
