@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-08:member",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-08T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/event/advanced",
+      "role": "primary",
+      "data_as_of": "2026-12-08"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.event.advanced",
+    "params": {
+      "group": "chart"
+    },
+    "selection_reason": "進階會員 vs 免費會員比較表的個股指數線圖組（跨裝置雲端記憶 有/無、看盤組合自訂數量 15/4、主圖副圖自訂數量 6/4、技術線圖自動更新 有/無、即時走勢自動更新 有/無）與方案頁價格，對應本文功能與價格"
+  },
+  "text": "晚上在電腦前把線圖排好：日線疊均線，副圖放成交量和 KD。隔天盤中用手機打開，畫面又回到預設，只好再設一次。\n\n看盤設定其實是研究的一部分。放哪幾條均線、哪幾個副圖、看哪一種週期，背後是自己決定怎麼看一檔股票的方式。每換一台裝置就要重來，花掉的不只是時間，盤中也容易漏看原本想確認的地方。\n\n進階會員 vs 免費會員比較表上，「個股指數線圖」這一組跟這件事有關的是：\n・跨裝置雲端記憶：進階會員有，免費會員沒有。電腦上排好的設定，換到手機還在\n・看盤組合可以存 15 組，主圖副圖自訂到 6 個（免費會員是 4 組、4 個）\n・技術線圖和即時走勢自動更新：進階會員有，免費會員沒有\n\n比較順手的做法，是在電腦上花一次時間，把常用的看法各存成一組，例如盤中一組、波段一組、長線一組，之後不管拿哪台裝置都直接切換。指標是整理價量資訊的工具，不是買賣訊號，每一檔還是要自己看過。\n\n如果只用一台電腦看盤、設定也很少改，免費版就夠用。常在電腦和手機之間切換的人，進階會員月訂 199 元；年訂 1,990 元，平均每月約 166 元。\n\n看免費版跟進階會員的完整比較：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261208_member"
+}
