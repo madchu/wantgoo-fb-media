@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-09",
+  "blogId": "6948585",
+  "date": "2026-12-09T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/d56d40e69a2822835dbfe4fc38aeeb80b9d6d4c9/posts/2026-12-09/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/09\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-09T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"🤔 智邦收在漲停，23 個交易日裡有 6 天，為什麼離高點還那麼遠？\\n營收和股價這半年走了不同方向，盤後文把帳一筆一筆算出來。\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/201?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post201\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/d56d40e69a2822835dbfe4fc38aeeb80b9d6d4c9/posts/2026-12-09/hotspot/out/evidence.png",
+  "image_sha256": "9d2bbc55f1f1ac64a7cbdadf7a6a6bcc1d9a1698f5e83a2c460f2a8e5c6c6173",
+  "plan_sha256": "5867ce29f70c6a1d0742ad4da2ab46398970d76d77efa78f3b73b806f1f4f98c",
+  "claimed_at": "2026-12-09T09:33:08.249Z"
+}
