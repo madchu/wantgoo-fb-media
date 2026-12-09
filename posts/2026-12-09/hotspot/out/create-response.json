@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 460541545,
+    "uuid": "7675623193833654020",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-09T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-09T17:33:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "🤔 智邦收在漲停，23 個交易日裡有 6 天，為什麼離高點還那麼遠？\n營收和股價這半年走了不同方向，盤後文把帳一筆一筆算出來。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/201?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post201",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-3146023289234515385.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
