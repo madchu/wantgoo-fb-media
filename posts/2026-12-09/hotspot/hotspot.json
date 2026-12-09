@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-09",
+  "date": "2026-12-09",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "e5330cea26fb1809034a417a862ccf622cdfe70d",
+    "id": "hotspot_code_20261209_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/201",
+    "post": "201",
+    "published_at": "2026-12-09 15:58:19",
+    "anon_title": "大盤跌343點智邦卻漲停！月內第6次，為何仍比7月高點低39.6%？"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/201?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post201",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post201"
+}
