@@ -1,0 +1,15 @@
+08:01:42 step0 start
+08:01:55 step0 end: live=true tests pass
+08:02:16 step1 end: no dup; run02 checked
+08:03:54 step3 pre-capture start 3044
+08:04:04 step3 pre-capture end
+08:05:47 step3b draft done
+08:05:54 step4 gate start
+08:06:03 step4 gate end
+08:06:08 step5 start
+08:06:12 step5 end
+08:06:16 step6 start
+08:07:11 step6 end: created id 461681085
+08:07:11 step7 readback start
+08:07:13 step7 end
+08:07:23 step8 office end + push sent
