@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 462142758,
+    "uuid": "722435251391056298",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-10T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-10T18:02:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "🤔 玩股網騰落線上市櫃 1,502 家上漲，台積電呢？\n說到台積電，收盤 2,110 元是全天最低價。\n這次除息跟前幾次哪裡不一樣，盤後文一次整理。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/204?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post204",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-10617096226659328092.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
