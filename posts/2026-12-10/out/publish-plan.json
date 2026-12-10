@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-10",
+  "blogId": "6948585",
+  "date": "2026-12-10T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/154b70fa91b869edb889b93acab015ee8b97633d/posts/2026-12-10/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/09\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-10T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"健鼎（3044）公告上個月營收創單月歷史新高，12/9 早盤亮燈漲停：開盤 534 元、收盤 534 元，漲幅 9.99%，盤中最低 523 元。\\n\\n營收新聞常同時出現兩種成長率，意思不一樣。年增是和去年同一個月比，比較不受淡旺季影響；月增是和上一個月比，看的是最近一個月的變化。同一份營收，兩個比法算出來可能差很多，標題寫「大增」「創新高」時，先看清楚是跟哪個月比。\\n\\n營收什麼時候看得到也有規定：證券交易法要求公司在每月十日以前，公告並申報上個月的營運情形。今天就是這個月的期限，還沒公告上個月營收的公司，最晚今天要公告。營收說的是賣了多少，不等於獲利，也不代表股價接下來的方向；這裡只說明數字怎麼讀，不代表對健鼎的看法。\\n\\n健鼎每天的開高低收和 K 線在這一頁，換成自己的代號也能查：\\nhttps://www.wantgoo.com/stock/3044/technical-chart?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261210\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/154b70fa91b869edb889b93acab015ee8b97633d/posts/2026-12-10/out/evidence.png",
+  "image_sha256": "ec5dc901d5c101b803d40caf678982099473d8ccf7b9e7e33d2719ccf5683202",
+  "plan_sha256": "02323655c692021b07ea0255d71a4a4dc44b5d9ad24baa1d368607fc79d0423f",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-10T00:06:11.111Z"
+}
