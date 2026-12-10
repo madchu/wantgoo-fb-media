@@ -1,0 +1,71 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-10",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-10T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "健鼎（3044）公告上個月營收創單月歷史新高，12/9 早盤亮燈漲停：開盤 534 元、收盤 534 元，漲幅 9.99%，盤中最低 523 元。\n\n營收新聞常同時出現兩種成長率，意思不一樣。年增是和去年同一個月比，比較不受淡旺季影響；月增是和上一個月比，看的是最近一個月的變化。同一份營收，兩個比法算出來可能差很多，標題寫「大增」「創新高」時，先看清楚是跟哪個月比。\n\n營收什麼時候看得到也有規定：證券交易法要求公司在每月十日以前，公告並申報上個月的營運情形。今天就是這個月的期限，還沒公告上個月營收的公司，最晚今天要公告。營收說的是賣了多少，不等於獲利，也不代表股價接下來的方向；這裡只說明數字怎麼讀，不代表對健鼎的看法。\n\n健鼎每天的開高低收和 K 線在這一頁，換成自己的代號也能查：\nhttps://www.wantgoo.com/stock/3044/technical-chart?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261210",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/stock/3044/technical-chart",
+   "role": "primary",
+   "data_as_of": "2026-12-09"
+  },
+  {
+   "url": "https://money.udn.com/money/story/5710/9927661",
+   "role": "supporting",
+   "title": "健鼎營收／11月139億元創新高 前十一月破千億元",
+   "published_at": "2026-12-08T16:55:51+08:00"
+  },
+  {
+   "url": "https://money.udn.com/money/story/5710/9928935",
+   "role": "supporting",
+   "title": "健鼎年營收破千億提早達陣優於預期 股價亮燈慶祝",
+   "published_at": "2026-12-09T10:32:09+08:00"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/%E5%81%A5%E9%BC%8E11%E6%9C%88%E7%87%9F%E6%94%B6%E8%BD%89%E9%9B%99%E5%A2%9E-%E5%89%B5%E9%AB%98-%E5%89%8D11%E6%9C%88%E7%A0%B4%E5%8D%83%E5%84%84-%E5%AF%AB%E5%B9%B4%E5%BA%A6%E6%96%B0%E9%AB%98-002000263.html",
+   "role": "supporting",
+   "title": "健鼎11月營收轉雙增/創高 前11月破千億/寫年度新高（MoneyDJ）"
+  },
+  {
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36",
+   "role": "supporting",
+   "title": "證券交易法第36條（全國法規資料庫）"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "健鼎上個月營收創單月歷史新高",
+   "source": "https://money.udn.com/money/story/5710/9927661",
+   "quote": "創單月歷史新高"
+  },
+  {
+   "claim": "12/9 早盤亮燈漲停",
+   "source": "https://money.udn.com/money/story/5710/9928935",
+   "quote": "今日早盤股價率先攻上漲停慶祝"
+  },
+  {
+   "claim": "公司要在每月十日以前公告並申報上個月營運情形",
+   "source": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36",
+   "quote": "於每月十日以前，公告並申報上月份營運情形"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/stock/3044/technical-chart",
+  "https://money.udn.com/money/story/5710/9927661",
+  "https://money.udn.com/money/story/5710/9928935",
+  "https://tw.stock.yahoo.com/news/%E5%81%A5%E9%BC%8E11%E6%9C%88%E7%87%9F%E6%94%B6%E8%BD%89%E9%9B%99%E5%A2%9E-%E5%89%B5%E9%AB%98-%E5%89%8D11%E6%9C%88%E7%A0%B4%E5%8D%83%E5%84%84-%E5%AF%AB%E5%B9%B4%E5%BA%A6%E6%96%B0%E9%AB%98-002000263.html",
+  "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.stock.technical.phone",
+  "params": {
+   "code": "3044"
+  },
+  "selection_reason": "健鼎手機版技術分析頁的日期／開高低收列直接顯示 12/9 開盤、收盤 534、最低 523、漲幅 9.99%，對應營收公布後一個交易日的行情"
+ }
+}
