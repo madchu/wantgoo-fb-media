@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-10",
+  "date": "2026-12-10",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "34c5db4535ab28426e82dcb3cab657a90597a5a9",
+    "id": "hotspot_code_20261210_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/204",
+    "post": "204",
+    "published_at": "2026-12-10 15:51:31",
+    "anon_title": "8成2股票上漲，台積電卻收最低！除息當天沒填息，9次裡第5次"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/204?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post204",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post204"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-10",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-10T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/204",
+      "role": "primary",
+      "data_as_of": "2026-12-10"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "204"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "🤔 玩股網騰落線上市櫃 1,502 家上漲，台積電呢？\n說到台積電，收盤 2,110 元是全天最低價。\n這次除息跟前幾次哪裡不一樣，盤後文一次整理。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/204?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post204"
+}
