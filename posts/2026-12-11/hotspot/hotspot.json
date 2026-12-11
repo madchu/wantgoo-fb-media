@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-11",
+  "date": "2026-12-11",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "ea1b0905c6462af8f832645d5afa4e74651d02bc",
+    "id": "hotspot_code_20261211_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/207",
+    "post": "207",
+    "published_at": "2026-12-11 15:53:21",
+    "anon_title": "台積電週跌11%：加權4週內4次跌逾5%，外資賣超逾6千億"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/207?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post207",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post207"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-11",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-11T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/207",
+      "role": "primary",
+      "data_as_of": "2026-12-11"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "207"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "🤔 單日大跌，跌的是什麼樣的盤？\n📉 說到加權指數，已經有 4 天單日跌超過 5%。\n外資、騰落線、市場寬度三個數據放在一起看，盤後文一次整理。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/207?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post207"
+}

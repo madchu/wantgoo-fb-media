@@ -1,0 +1,12 @@
+{
+  "schema": "wantgoo.fb_hotspot_cta.v1",
+  "work_item_id": "fb_hotspot:2026-12-11",
+  "lane": "fb_hotspot",
+  "scheduled_at": "2026-12-11T18:30:00+08:00",
+  "cta_mode": "direct_utm",
+  "reason": "HOTSPOT_ARTICLE",
+  "target_url": "https://www.wantgoo.com/blog/8490/post/207",
+  "final_url": "https://www.wantgoo.com/blog/8490/post/207?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post207",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post207"
+}
