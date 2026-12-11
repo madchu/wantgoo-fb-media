@@ -102,3 +102,4 @@
 {"event":"TRIGGER_DONE","thread_ts":"1796623631.945559","message_ts":"1796624021.454439","outcome":"HANDLED","reason":"回 App 文委託單第 1 輪提案：同意 A（營收→獲利分頁），3 題已回答","at":"2026-12-07T06:15:05.085Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1796623631.945559","message_ts":"1796624303.089909","outcome":"SKIPPED","reason":"App 文 Routine 處理","at":"2026-12-07T06:19:13.261Z"}
 {"event":"NOTE_POSTED","thread_ts":"1796623631.945559","reply_ts":"1796624492.777659","key":"result:exp_20261207_140712_489","at":"2026-12-07T06:21:32.856Z"}
+{"event":"BRIEF_POSTED","thread_ts":"1796969243.433039","work_item_id":"fb_app:2026-12-13:post","at":"2026-12-11T06:07:23.470Z"}
