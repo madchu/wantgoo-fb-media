@@ -103,3 +103,4 @@
 {"event":"TRIGGER_DONE","thread_ts":"1796623631.945559","message_ts":"1796624303.089909","outcome":"SKIPPED","reason":"App 文 Routine 處理","at":"2026-12-07T06:19:13.261Z"}
 {"event":"NOTE_POSTED","thread_ts":"1796623631.945559","reply_ts":"1796624492.777659","key":"result:exp_20261207_140712_489","at":"2026-12-07T06:21:32.856Z"}
 {"event":"BRIEF_POSTED","thread_ts":"1796969243.433039","work_item_id":"fb_app:2026-12-13:post","at":"2026-12-11T06:07:23.470Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1796969243.433039","message_ts":"1796969285.986219","outcome":"SKIPPED","reason":"App Explorer 失敗通知（建置失敗），不需處理","at":"2026-12-11T06:09:19.954Z"}
