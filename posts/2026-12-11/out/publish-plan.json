@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-11",
+  "blogId": "6948585",
+  "date": "2026-12-11T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/49a2e63619d92118212295b7f21ea75d352af5ef/posts/2026-12-11/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/10\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-11T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/10 加權指數收 38,880.12 點，漲 246.83 點、漲幅 0.64%，但這天的日 K 棒是綠色的。明明上漲，K 棒怎麼會是綠的？\\n\\n因為漲跌和 K 棒顏色，比的是不同的價格。漲跌拿收盤和前一天的收盤比：這天昨收 38,633.29 點，收盤比它高，所以算上漲。K 棒顏色拿收盤和同一天的開盤比：這天開盤 39,108.59 點，一開盤就站在昨收之上，收盤卻比開盤低，所以畫成綠 K。台股的 K 線，收盤高於開盤畫紅 K，低於開盤畫綠 K（也有人習慣叫黑 K）。\\n\\n所以「指數上漲」和「收綠 K」同時出現並不矛盾，前者是跟前一天比，後者是這一天從開盤走到收盤的方向。看 K 線圖時，先分清楚顏色比的是開盤，不是昨收。這裡只說明 K 棒怎麼讀，不代表對後市的看法。\\n\\n加權指數每天的開盤、昨收、收盤和日 K 線，都在這一頁：\\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261211\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/49a2e63619d92118212295b7f21ea75d352af5ef/posts/2026-12-11/out/evidence.png",
+  "image_sha256": "fc1ecf026a10d9c034aef56ef1df99e3c1893797e9787ec3257ed80a888140b4",
+  "plan_sha256": "a6fe814647db20d7db07c394eec591006bf03a32b2f1f533ca38daa80ab072a0",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-11T00:05:17.334Z"
+}
