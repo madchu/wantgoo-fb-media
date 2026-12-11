@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 463650214,
+    "uuid": "2349365804500141113",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-11T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-11T17:38:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "🤔 單日大跌，跌的是什麼樣的盤？\n📉 說到加權指數，已經有 4 天單日跌超過 5%。\n外資、騰落線、市場寬度三個數據放在一起看，盤後文一次整理。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/207?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post207",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-16368483747577308994.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
