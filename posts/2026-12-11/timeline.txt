@@ -1,0 +1,15 @@
+2026-12-11 08:01:35 step0 start
+2026-12-11 08:01:52 step0 done: live=true, tests pass
+2026-12-11 08:02:58 step3 pre-capture start
+2026-12-11 08:03:10 step3 pre-capture end
+2026-12-11 08:03:52 step2 topic selected: 12/10 漲但收綠K
+2026-12-11 08:04:54 step3b draft done
+2026-12-11 08:05:00 step4 gate start
+2026-12-11 08:05:10 step4 gate end
+2026-12-11 08:05:14 step5 start
+2026-12-11 08:05:19 step5 end
+2026-12-11 08:05:22 step6 start
+2026-12-11 08:06:15 step6 createScheduledPost done id=463228693 PENDING
+2026-12-11 08:06:15 step7 readback start
+2026-12-11 08:06:18 step7 readback end
+2026-12-11 08:06:22 step8 report SCHEDULED
