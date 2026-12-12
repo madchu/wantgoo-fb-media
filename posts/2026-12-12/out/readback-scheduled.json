@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-12",
+  "read_at": "2026-12-12T00:06:10.707Z",
+  "matches": 1,
+  "status": "SCHEDULED",
+  "provider_status": "PENDING",
+  "provider_id": "metricool:464680276",
+  "public_url": null,
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": null
+  },
+  "ok": true
+}

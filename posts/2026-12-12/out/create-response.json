@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 464680276,
+    "uuid": "-5865386371322524604",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-12T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-12T08:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "12/11 加權指數跌 2,065.73 點、跌幅 5.31%。大跌的日子，很多人第一個反應是「台積電拖的」，但同一頁的「大盤扣除台積電」這天跌幅 5.94%，比加權指數還深。\n\n台積電在指數裡的權重大，股價一動就牽動不少點數，所以大跌時常被當成主角；但牽動的點數多，不等於跌得比較兇。扣掉它之後跌幅反而變大，只說明這天台積電的跌幅，比其餘股票的市值加權整體小。「大盤扣除台積電」本身也是市值加權，一樣會被少數大型權值股牽動，看不出多數股票跌了多少。\n\n看大跌的新聞，先分清楚講的是點數還是百分比，再把兩個指數的跌幅放在一起對照。這裡只說明數字怎麼讀，不代表對後市的看法。\n\n加權指數和「大盤扣除台積電」的漲跌點數與跌幅，都在加權指數頁的報價區：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261212",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-5631106014987136556.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
