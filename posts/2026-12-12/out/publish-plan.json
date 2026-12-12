@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-12",
+  "blogId": "6948585",
+  "date": "2026-12-12T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/64d3df0838682dd3675e742bde2377f2162987f7/posts/2026-12-12/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/11\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-12T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/11 加權指數跌 2,065.73 點、跌幅 5.31%。大跌的日子，很多人第一個反應是「台積電拖的」，但同一頁的「大盤扣除台積電」這天跌幅 5.94%，比加權指數還深。\\n\\n台積電在指數裡的權重大，股價一動就牽動不少點數，所以大跌時常被當成主角；但牽動的點數多，不等於跌得比較兇。扣掉它之後跌幅反而變大，只說明這天台積電的跌幅，比其餘股票的市值加權整體小。「大盤扣除台積電」本身也是市值加權，一樣會被少數大型權值股牽動，看不出多數股票跌了多少。\\n\\n看大跌的新聞，先分清楚講的是點數還是百分比，再把兩個指數的跌幅放在一起對照。這裡只說明數字怎麼讀，不代表對後市的看法。\\n\\n加權指數和「大盤扣除台積電」的漲跌點數與跌幅，都在加權指數頁的報價區：\\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261212\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/64d3df0838682dd3675e742bde2377f2162987f7/posts/2026-12-12/out/evidence.png",
+  "image_sha256": "85ceb98e071818dea75a60417c68092902152201b72bcb0800040690357dc7f7",
+  "plan_sha256": "439350fbc53a61d8636b9637fc9377e1bfec9b9ad360e46f92b32284e8a8c8f7",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-12T00:05:17.769Z"
+}
