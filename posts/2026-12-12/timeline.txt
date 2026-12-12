@@ -1,0 +1,9 @@
+2026-12-12 08:01:36 step0 start
+2026-12-12 08:01:54 step0 end: tests pass, live on
+2026-12-12 08:02:03 step1 start
+2026-12-12 08:03:57 step1 end: no dup; step2 topic chosen
+2026-12-12 08:04:54 step3b end: draft ready; step4 gate start
+2026-12-12 08:05:15 step4 end: PASS LIVE; step5 start
+2026-12-12 08:05:23 step5 end: claimed pushed; step6 start
+2026-12-12 08:06:12 step6-7 end: created id 464680276, readback done
+2026-12-12 08:06:19 step8 notify done
