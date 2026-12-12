@@ -1,0 +1,41 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-12",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-12T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "12/11 加權指數跌 2,065.73 點、跌幅 5.31%。大跌的日子，很多人第一個反應是「台積電拖的」，但同一頁的「大盤扣除台積電」這天跌幅 5.94%，比加權指數還深。\n\n台積電在指數裡的權重大，股價一動就牽動不少點數，所以大跌時常被當成主角；但牽動的點數多，不等於跌得比較兇。扣掉它之後跌幅反而變大，只說明這天台積電的跌幅，比其餘股票的市值加權整體小。「大盤扣除台積電」本身也是市值加權，一樣會被少數大型權值股牽動，看不出多數股票跌了多少。\n\n看大跌的新聞，先分清楚講的是點數還是百分比，再把兩個指數的跌幅放在一起對照。這裡只說明數字怎麼讀，不代表對後市的看法。\n\n加權指數和「大盤扣除台積電」的漲跌點數與跌幅，都在加權指數頁的報價區：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261212",
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/index/0000",
+   "role": "primary",
+   "data_as_of": "2026-12-11"
+  },
+  {
+   "url": "https://money.udn.com/money/story/5607/9934329",
+   "role": "supporting",
+   "title": "台積電陷入2千元保衛戰 大盤收低2,065點、寫史上第六大跌點",
+   "published_at": "2026-12-11T13:53:49+08:00"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B2%E4%B8%8A%E7%AC%AC%E5%85%AD%E6%85%98-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C2065%E9%BB%9E%E9%80%BE1200%E5%AE%B6%E4%B8%8B%E6%AE%BA-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C%E7%99%BE%E5%85%83-055209335.html",
+   "role": "supporting",
+   "title": "史上第六慘 台股收跌2065點逾1200家下殺 台積電跌百元（中時）",
+   "published_at": "2026-12-11"
+  }
+ ],
+ "claims": [],
+ "sources": [
+  "https://www.wantgoo.com/index/0000"
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.index.technical",
+  "params": {
+   "code": "0000"
+  },
+  "selection_reason": "玩股網加權指數頁 12/11 報價區同時有加權指數（-2065.73、-5.31%）與「大盤扣除台積電」（-5.94%），直接支持全文論點；承接頁就是這一頁"
+ }
+}
