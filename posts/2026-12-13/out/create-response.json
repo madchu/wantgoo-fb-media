@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 465738825,
+    "uuid": "2160621870491453332",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-13T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-13T08:06:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "永豐智能車供應鏈（00901）在玩股網「台股ETF殖利率排行」12/11 的名單排第一，近四季殖利率 25.66%。前十名最後一檔的中信綠能及電動車（00896），近四季殖利率也有 17.47%。\n\n數字這麼高，不一定是配得比較多。排行頁寫明了算法：近四季配息除以市價。分子是過去四季已經配出去的錢，不會因為價格漲跌而改變；分母是現在的價格。像 12/11 台股重挫這樣的日子，市價往下，同樣的配息除以比較小的分母，比值就會變大。\n\n所以看到二字頭的殖利率，先分清楚是配息變多，還是價格變低。這個數字是回頭算的，不代表之後一年能領到同樣的比例，也說明不了價格接下來的方向。\n\n同一張表也列出每檔的市價和漲跌幅，可以把殖利率和價格變化放在一起看：\nhttps://www.wantgoo.com/stock/etf/ranking/yield?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261213",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-15308339567352610129.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
