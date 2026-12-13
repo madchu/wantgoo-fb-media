@@ -1,0 +1,17 @@
+2026-12-13T00:01:40Z step0 start
+2026-12-13T00:01:53Z step0 end ok
+2026-12-13T00:02:08Z step1 app-day start
+2026-12-13T00:02:13Z step1 app-day FALLBACK
+2026-12-13T00:04:28Z step3 precapture start
+2026-12-13T00:04:36Z step3 precapture end
+2026-12-13T00:04:57Z step3b write start
+2026-12-13T00:05:28Z step3b write end
+2026-12-13T00:05:34Z step4 gate start
+2026-12-13T00:05:42Z step4 gate end
+2026-12-13T00:05:49Z step5 start
+2026-12-13T00:05:52Z step5 end
+2026-12-13T00:05:55Z step6 start
+2026-12-13T00:06:24Z step6 created metricool 465738825
+2026-12-13T00:06:40Z step7 readback start
+2026-12-13T00:06:43Z step7 readback end
+2026-12-13T00:06:52Z step8 notify+end SCHEDULED
