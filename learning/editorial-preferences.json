@@ -1,8 +1,27 @@
 {
   "schema": "wantgoo.fb_editorial_preferences.v1",
-  "version": "2026-W50",
-  "valid_from": "2026-12-07",
-  "valid_until": "2026-12-14",
-  "report_date": "2026-12-06",
-  "preferences": []
+  "version": "2026-W51",
+  "valid_from": "2026-12-14",
+  "valid_until": "2026-12-21",
+  "report_date": "2026-12-13",
+  "preferences": [
+    {
+      "id": "P1",
+      "lanes": [
+        "fb_daily_growth"
+      ],
+      "guidance": "選讀者手上常有的 ETF、個股或帳戶狀態當主角，結論要改變讀者對自己那一檔、帳上報酬或部位的解讀；反常只當加分，不當主軸",
+      "counterexample": "大盤層級的數字反差、跟讀者部位沒有直接關係的冷知識；ETF 分割、還原權息這類操作說明題，除非當週有新的分割事件，不當主題",
+      "evidence": "方向性"
+    },
+    {
+      "id": "P2",
+      "lanes": [
+        "fb_daily_growth"
+      ],
+      "guidance": "結尾給讀者一個點進承接頁的具體理由，例如自己算一次、查自己手上那一檔的同一欄位",
+      "counterexample": "承接頁查不到讀者自己那一檔的題目，不硬塞查詢句",
+      "evidence": "方向性"
+    }
+  ]
 }
