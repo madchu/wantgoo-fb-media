@@ -105,3 +105,4 @@
 {"event":"BRIEF_POSTED","thread_ts":"1796969243.433039","work_item_id":"fb_app:2026-12-13:post","at":"2026-12-11T06:07:23.470Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1796969243.433039","message_ts":"1796969285.986219","outcome":"SKIPPED","reason":"App Explorer 失敗通知（建置失敗），不需處理","at":"2026-12-11T06:09:19.954Z"}
 {"event":"NOTE_POSTED","thread_ts":"1797211584.089049","reply_ts":"1797212148.306799","key":"human:1797212043.636329","at":"2026-12-14T01:35:48.362Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1797211584.089049","message_ts":"1797212043.636329","outcome":"HANDLED","reason":"真人回覆已修正，已在討論串說明任務狀態與回覆方式","at":"2026-12-14T01:35:53.620Z"}
