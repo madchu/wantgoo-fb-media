@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-14",
+  "date": "2026-12-14",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "b1a1dc4c5b02e79609cc3f57a0f6ebcf1768d168",
+    "id": "hotspot_code_20261214_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/210",
+    "post": "210",
+    "published_at": "2026-12-14 15:49:50",
+    "anon_title": "南亞從漲4.7%到碰跌停：41個交易日有12天漲跌逾9.5%"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/210?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post210",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post210"
+}
