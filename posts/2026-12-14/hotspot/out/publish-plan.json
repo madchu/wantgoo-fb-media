@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-14",
+  "blogId": "6948585",
+  "date": "2026-12-14T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/6d5f392ab4643750026185324659db8bef2c5036/posts/2026-12-14/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/14\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-14T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"南亞今天怎麼了？最低碰到跌停價 200.5 元。\\n在文章統計的這段日線裡，盤中漲超過 4%、同一天又碰到跌停價的只有 12/14 這一天。\\n文章也整理了籌碼與大盤的對照。\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/210?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post210\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/6d5f392ab4643750026185324659db8bef2c5036/posts/2026-12-14/hotspot/out/evidence.png",
+  "image_sha256": "736aed774b993373d8950d69918e3b60eeee9bcf8990a57e08becc7a1d4f1d3e",
+  "plan_sha256": "1078cfd50010c4b784e3643f55140b433d732c5f3d5d1be8f3d217a7ddc3beb6",
+  "claimed_at": "2026-12-14T09:37:59.202Z"
+}
