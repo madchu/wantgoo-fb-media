@@ -1,0 +1,67 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_daily_growth:2026-12-14",
+  "lane": "fb_daily_growth",
+  "test_only": false,
+  "scheduled_at": "2026-12-14T09:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "text": "群益台灣精選高息（00919）這週除息。手上有它的人，除息那天打開庫存，市值會少一截，但那一截不是跌掉的。\n\n除息日的股價，是從「前一天收盤價扣掉每單位配息」的參考價開始算。被扣掉的這一段會變成配息，但不是當天入帳，這次要等到明年才發放。\n\n所以從除息到入帳這段期間，如果只看用股價算的庫存市值，帳上報酬會比實際少掉這筆還沒入帳的配息。判斷自己是賺是賠，要把它加回來；股價能不能回到除息前的位置、也就是填息，則是另一件事。圖上 12/11 收 26.49 元、跌幅 3%，價格本身的波動，不會因為要配息就停下來。\n\n00919 過去每次除息前的股價、花了幾天填息，都列在這一頁，可以對照自己是在哪一次配息前開始持有的：\nhttps://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261214",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/00919/technical-chart",
+      "role": "primary",
+      "data_as_of": "2026-12-11"
+    },
+    {
+      "url": "https://udn.com/news/story/123006/9931656",
+      "role": "supporting",
+      "title": "00919奪存股人氣王 配息創新高 最後買進日12月15日",
+      "published_at": "2026-12-10T11:43:00+08:00"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6676681",
+      "role": "supporting",
+      "title": "155萬投資人嗨翻！00919配息1.25元創高 連續15季殖利率突破10%",
+      "published_at": "2026-12-01T10:12:00+08:00"
+    },
+    {
+      "url": "https://www.ctee.com.tw/news/20261201700836-430403",
+      "role": "supporting",
+      "title": "12月除息ETF整理！00919估配1.25元、00918估配1.55元 43檔最後買進日與入帳日一次看",
+      "published_at": "2026-12-01T10:18:00+08:00"
+    },
+    {
+      "url": "https://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend",
+      "role": "supporting",
+      "title": "群益台灣精選高息(00919) - 歷年股利政策及除權息一覽表"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "00919 這週除息（12/16）",
+      "source": "https://udn.com/news/story/123006/9931656",
+      "quote": "本次除息日為2026年 12月 16 日"
+    },
+    {
+      "claim": "這次配息要等到明年才發放",
+      "source": "https://news.cnyes.com/news/id/6676681",
+      "quote": "配息發放日為2027年1月13日"
+    }
+  ],
+  "sources": [
+    "https://www.wantgoo.com/stock/00919/technical-chart",
+    "https://udn.com/news/story/123006/9931656",
+    "https://news.cnyes.com/news/id/6676681",
+    "https://www.ctee.com.tw/news/20261201700836-430403",
+    "https://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend"
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.stock.technical.phone",
+    "params": {
+      "code": "00919"
+    },
+    "selection_reason": "00919 手機版技術分析頁顯示除息前最後一個交易日資料（12/11）的開高低收與跌幅，讓持有人看到要扣掉配息前的股價位置；文中價格只用這一列"
+  }
+}

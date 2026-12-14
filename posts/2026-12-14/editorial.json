@@ -1,0 +1,2 @@
+{"schema":"wantgoo.fb_editorial.v1","work_item_id":"fb_daily_growth:2026-12-14","category":"投資觀念、互動與信任","objective":"帶動網站使用（ETF 除權息一覽表）","opening":"讀者問題（除息後庫存市值變少）","visual":"wantgoo.stock.technical.phone code=00919",
+ "learning":{"version":"2026-W51","decisions":[{"id":"P1","adopted":true,"reason":"以讀者常持有的 00919 為主角，結論改變持有人對除息後帳上報酬的解讀"},{"id":"P2","adopted":true,"reason":"結尾請讀者到 00919 除權息一覽表對照自己是在哪一次配息前開始持有"}]}}
