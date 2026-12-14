@@ -109,3 +109,4 @@
 {"event":"NOTE_POSTED","thread_ts":"1797211584.089049","reply_ts":"1797212299.321609","key":"human:1797212219.321379","at":"2026-12-14T01:38:19.375Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1797211584.089049","message_ts":"1797212219.321379","outcome":"HANDLED","reason":"真人追問為何不代回提案，已說明原因與後續做法","at":"2026-12-14T01:38:25.304Z"}
 {"event":"BRIEF_POSTED","thread_ts":"1797228436.624019","work_item_id":"fb_app:2026-12-16:post","at":"2026-12-14T06:07:16.663Z"}
+{"event":"PROPOSAL_REPLIED","thread_ts":"1797228436.624019","job_id":"exp_20261214_140717_070","turn":1,"decision":"同意","option":"A","reply_ts":"1797228928.374949","at":"2026-12-14T06:15:28.427Z"}
