@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 467357293,
+    "uuid": "-2517411024898997294",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-14T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-14T17:38:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "南亞今天怎麼了？最低碰到跌停價 200.5 元。\n在文章統計的這段日線裡，盤中漲超過 4%、同一天又碰到跌停價的只有 12/14 這一天。\n文章也整理了籌碼與大盤的對照。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/210?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post210",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-9086467602960219439.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
