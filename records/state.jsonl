@@ -242,3 +242,4 @@
 {"work_item_id":"fb_app:2026-12-16:post","event":"READBACK_FOUND","status":"SCHEDULED","provider_id":"metricool:467154275","public_url":null,"at":"2026-12-14T06:21:50.249Z"}
 {"work_item_id":"fb_hotspot:2026-12-14","event":"ATTEMPT_STARTED","at":"2026-12-14T09:37:59.202Z"}
 {"work_item_id":"fb_hotspot:2026-12-14","event":"READBACK_FOUND","status":"SCHEDULED","provider_id":"metricool:467357293","public_url":null,"at":"2026-12-14T09:38:47.547Z"}
+{"work_item_id":"fb_margin:2026-12-14","event":"ATTEMPT_STARTED","at":"2026-12-14T12:44:39.052Z"}
