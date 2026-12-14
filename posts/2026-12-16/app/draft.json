@@ -1,0 +1,19 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_app:2026-12-16:post",
+  "lane": "fb_app",
+  "test_only": false,
+  "scheduled_at": "2026-12-16T09:30:00+08:00",
+  "content_type": "TOOL_FEATURE",
+  "publication_risk": "GREEN",
+  "evidence": [],
+  "visual": {
+    "source": "APP_EXPLORER_CAPTURE",
+    "thread_ts": "1797228436.624019",
+    "job_id": "exp_20261214_140717_070",
+    "screenshot": "01-力特注意紀錄面板.png",
+    "selection_reason": "注意紀錄面板把近幾個平日被列注意的日子標成紅格，並附公告原因與「處置」標籤，直接支持「處置前可以先從注意紀錄看出連續被列注意」這個判讀",
+    "account_check": "NO_ACCOUNT_DETAILS"
+  },
+  "text": "持股某天突然被改成分盤撮合，很多人會覺得處置來得毫無預警。其實不一定：被處置之前，這檔股票可能已經連續幾天被交易所列為「注意股」，紀錄查得到。\n\n玩股網 App 的「處置股」功能裡有「注意股」分頁，點開個股卡片，最近幾個平日哪幾天被列注意會標成紅格，下面附上交易所公告的注意原因。以 App 上力特的注意紀錄面板為例，最後幾個平日連成一排紅格，公告原因同時寫到累積漲幅與成交量放大兩項，卡片上方也已經標著「處置」。\n\n所以持股出現在注意股名單時，可以點開看紅格是偶爾一天，還是已經一天接一天；切到「處置股」分頁，則能查處置期間、撮合方式和預收款券的門檻。紅格只是交易所的公告紀錄，不代表股價接下來怎麼走，也不是對任何個股的看法；每次處置的措施可能不同，細節以公告原文為準。\n\nApp 裡的位置：股市 › 置頂功能區「處置股」 › 注意股／處置股分頁 › 點個股卡片。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261216_post"
+}
