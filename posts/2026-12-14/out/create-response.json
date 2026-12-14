@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 466885909,
+    "uuid": "-5291801421249887273",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-14T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-14T08:06:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "群益台灣精選高息（00919）這週除息。手上有它的人，除息那天打開庫存，市值會少一截，但那一截不是跌掉的。\n\n除息日的股價，是從「前一天收盤價扣掉每單位配息」的參考價開始算。被扣掉的這一段會變成配息，但不是當天入帳，這次要等到明年才發放。\n\n所以從除息到入帳這段期間，如果只看用股價算的庫存市值，帳上報酬會比實際少掉這筆還沒入帳的配息。判斷自己是賺是賠，要把它加回來；股價能不能回到除息前的位置、也就是填息，則是另一件事。圖上 12/11 收 26.49 元、跌幅 3%，價格本身的波動，不會因為要配息就停下來。\n\n00919 過去每次除息前的股價、花了幾天填息，都列在這一頁，可以對照自己是在哪一次配息前開始持有的：\nhttps://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261214",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-1642639708699080773.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
