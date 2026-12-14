@@ -1,0 +1,9 @@
+08:01:43 step0 prepare done
+08:02:01 step1 dedupe ok: no WID, no 09:30 post
+08:03:47 step2 topic: 00919 ex-div 12/16
+08:05:26 step3b draft ok (claims/cta pass)
+08:05:42 step4 gate done
+08:05:50 step5 evidence+claim pushed
+08:06:13 step6 createScheduledPost id=466885909 PENDING
+08:06:30 step7 readback done
+08:06:34 step8 report SCHEDULED
