@@ -1,0 +1,2 @@
+{"schema":"wantgoo.fb_editorial.v1","work_item_id":"fb_daily_growth:2026-12-15","category":"投資觀念、互動與信任","objective":"帶動網站使用（個股每股盈餘頁）","opening":"讀者問題（持有人只記住 EPS，漏看對保留盈餘的影響數）","visual":"wantgoo.stock.technical.phone code=2882",
+ "learning":{"version":"2026-W51","decisions":[{"id":"P1","adopted":true,"reason":"以讀者常持有的國泰金為主角，結論改變持有人對金控 EPS 與實際累積盈餘的解讀"},{"id":"P2","adopted":true,"reason":"結尾請讀者到每股盈餘頁換成自己那一檔查同一欄，再對照自結公告"}]}}

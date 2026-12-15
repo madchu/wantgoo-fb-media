@@ -1,0 +1,67 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_daily_growth:2026-12-15",
+  "lane": "fb_daily_growth",
+  "test_only": false,
+  "scheduled_at": "2026-12-15T09:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "text": "手上有國泰金（2882）的人，昨天看到今年累計的自結獲利，可能只記住了 EPS。但同一份公告還列了另一個數字：「加計 FVOCI 股票處分損益後，對保留盈餘的影響數」，而且這次賣股實現的利得，金額比帳面獲利還多。\n\n為什麼會分成兩個數字？金控把一部分股票投資放在 FVOCI（透過其他綜合損益按公允價值衡量）。這類持股賣掉時實現的價差，不經過損益表，所以不算進 EPS，而是直接轉進未分配盈餘。只看 EPS，就會看不到這一塊。\n\n所以拿金控今年的獲利跟去年比、或跟別家比，先確認兩邊看的是同一個口徑。也要記得，賣股利得來自處分持股，規模每年不一定一樣，和本業賺的錢不是同一件事。\n\n國泰金每一季的 EPS 和年增率都列在這一頁；手上是別家金控的，換成自己那一檔的代號就能查同一欄，再對照公司自結公告有沒有另外寫出 FVOCI 處分利得：\nhttps://www.wantgoo.com/stock/2882/financial-statements/eps?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261215",
+  "claims": [
+    {
+      "claim": "國泰金公布今年累計自結獲利，除了 EPS，另列加計 FVOCI 股票處分損益後對保留盈餘的影響數",
+      "source": "https://news.cnyes.com/news/id/6692869",
+      "quote": "加計FVOCI股票處分損益後，累計前11月對保留盈餘之影響數"
+    },
+    {
+      "claim": "賣股已實現利得轉入未分配盈餘",
+      "source": "https://money.udn.com/money/story/5613/9939521",
+      "quote": "賣股已實現利得轉入未分配盈餘"
+    },
+    {
+      "claim": "累計賣股已實現利得比帳面獲利還多",
+      "source": "https://money.udn.com/money/story/5613/9939521",
+      "quote": "金額甚至超越帳面獲利"
+    }
+  ],
+  "sources": [
+    "https://www.wantgoo.com/stock/2882/technical-chart",
+    "https://news.cnyes.com/news/id/6692869",
+    "https://money.udn.com/money/story/5613/9939521",
+    "https://news.cnyes.com/news/id/6684557",
+    "https://www.wantgoo.com/stock/2882/financial-statements/eps"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/2882/technical-chart",
+      "role": "primary",
+      "data_as_of": "2026-12-14"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6692869",
+      "role": "supporting",
+      "title": "國泰金前11月賺1184億元 對保留盈餘影響數2582億元續創歷史新高",
+      "published_at": "2026-12-14T16:56:00+08:00"
+    },
+    {
+      "url": "https://money.udn.com/money/story/5613/9939521",
+      "role": "supporting",
+      "title": "國泰金獲利／前11月每股賺7.83元 配息底氣不減",
+      "published_at": "2026-12-14T17:16:21+08:00"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6684557",
+      "role": "supporting",
+      "title": "〈台股盤前要聞〉國泰金前11月賺1184億元、友達華亞廠處理完畢、外資終止連6賣轉買249億元",
+      "published_at": "2026-12-14T21:10:00+08:00"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.stock.technical.phone",
+    "params": {
+      "code": "2882"
+    },
+    "selection_reason": "國泰金手機版技術分析頁，顯示公布自結獲利當天（12/14）的日期／開高低收列，讓持有人一眼認出主角是自己手上那一檔；文中不逐項念報價"
+  }
+}
