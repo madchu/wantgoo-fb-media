@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 469392688,
+    "uuid": "940046597193089718",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-15T21:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-15T20:45:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "12/15 上市融資餘額 4,180.46 億，較前一交易日減少 16.08 億；扣除 ETF 後為 3,873.45 億，減少 18.06 億。\n融資維持率：全體上市 146.66%，下降 2.89 個百分點；扣除 ETF 為 133.38%，下降 2.58 個百分點。\n加權指數收 36,102.06，跌 2.50%。\n\n每天的融資餘額與維持率，在玩股網這一頁：\nhttps://www.wantgoo.com/stock/margin-trading/market-price/taiex?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_margin_20261215\n\n資料來源：玩股網資券進出行情，僅供參考，不構成投資建議。",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-18370561119678647165.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
