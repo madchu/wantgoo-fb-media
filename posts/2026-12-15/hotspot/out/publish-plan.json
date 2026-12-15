@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-15",
+  "blogId": "6948585",
+  "date": "2026-12-15T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/5d534fc11661b1669659b6c9c420578c9ce68780/posts/2026-12-15/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/15\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-15T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"看類股漲跌之前，先問一句：成交是不是集中在一兩檔？\\n塑膠類的成交裡，南亞占 154.89 億元，約 88.8%。\\n文章也整理了台玻、籌碼與大盤的對照。\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/213?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post213\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/5d534fc11661b1669659b6c9c420578c9ce68780/posts/2026-12-15/hotspot/out/evidence.png",
+  "image_sha256": "151662056b5429fe04a5c2e7871e91ff207d46dc735e011adc6bc3afedb366c9",
+  "plan_sha256": "7cdda8dbf388742ae45d7b6afc46af2970aad7f3d848cb459ba2a4e3b66dee2e",
+  "claimed_at": "2026-12-15T09:37:15.106Z"
+}
