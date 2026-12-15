@@ -1,0 +1,13 @@
+08:01:46 step0 setup start/end
+08:02:01 step1 dedupe ok (no WID in state, no FB post near 09:30)
+08:03:25 step2 topic chosen 2882 EPS vs 保留盈餘; step3 precapture start
+08:03:36 step3 precapture end
+08:04:54 step3b write draft done; claims/cta/check ok
+08:05:03 step4 gate start
+08:05:12 step4 gate end
+08:05:19 step5 evidence commit start
+08:05:23 step5 end
+08:05:27 step6 schedule start
+08:06:32 step6 createScheduledPost id=468658863 PENDING; step7 readback start
+08:06:35 step7 readback end; step8 report
+08:06:42 step8 office-status end + push notification sent
