@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-15:member",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-15T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "text": "「大戶持股比例又增加了」，這句話很常見，但很少人先問一句：這裡的大戶，是幾張以上才算？\n\n同一檔股票，大戶的門檻設高或設低，看到的變化可能很不一樣。小型股和權值股的股本差很多，用同一條線去切，有時切出來的只剩少數幾個帳戶，有時又把一般投資人也算了進去。所以研究籌碼的人，需要的常常不是更多數字，而是能用自己的標準重新算一次。\n\n進階會員在個股主力籌碼這一組，就是從這個需求出發：\n\n・股權分散可以自訂持股數：大戶要幾張以上才算，可以依這檔股票的股本自己決定，看用這條線切出來的持股變化。\n・統計區間可以拉到近一年：免費版到近一月。把近一月和近一年的累計買賣超放在一起比，可以看出短期的進出和較長期間是不是同一個方向。\n・券商買賣超公布家數全開放：免費版公布 5 家。排名之外的分點也攤開來，才能對照大戶持股的變化，和哪些分點的進出方向一致。\n\n這些工具是把籌碼資料整理得更完整，不是買賣訊號；看到的變化，還是要搭配股價和成交量自己判斷。\n\n只想快速看前幾名，免費版就夠用；想用自己的標準研究籌碼，進階會員月訂 199 元，年訂 1,990 元，平均每月約 166 元。\n\n看免費會員和進階會員的完整比較：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261215_member",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/event/advanced",
+      "role": "primary",
+      "data_as_of": "2026-12-15"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.event.advanced",
+    "params": {
+      "group": "chip"
+    },
+    "selection_reason": "進階會員 vs 免費會員比較表的個股主力籌碼組（股權分散自訂持股數 有/無、券商買賣超統計區間 近一年/近一月、公布家數 全開放/5 家）與方案頁價格，對應本文三項功能與價格"
+  }
+}
