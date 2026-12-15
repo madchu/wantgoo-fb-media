@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 468658863,
+    "uuid": "-5004020827130476917",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-15T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-15T08:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "手上有國泰金（2882）的人，昨天看到今年累計的自結獲利，可能只記住了 EPS。但同一份公告還列了另一個數字：「加計 FVOCI 股票處分損益後，對保留盈餘的影響數」，而且這次賣股實現的利得，金額比帳面獲利還多。\n\n為什麼會分成兩個數字？金控把一部分股票投資放在 FVOCI（透過其他綜合損益按公允價值衡量）。這類持股賣掉時實現的價差，不經過損益表，所以不算進 EPS，而是直接轉進未分配盈餘。只看 EPS，就會看不到這一塊。\n\n所以拿金控今年的獲利跟去年比、或跟別家比，先確認兩邊看的是同一個口徑。也要記得，賣股利得來自處分持股，規模每年不一定一樣，和本業賺的錢不是同一件事。\n\n國泰金每一季的 EPS 和年增率都列在這一頁；手上是別家金控的，換成自己那一檔的代號就能查同一欄，再對照公司自結公告有沒有另外寫出 FVOCI 處分利得：\nhttps://www.wantgoo.com/stock/2882/financial-statements/eps?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261215",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-3954065954738223553.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
