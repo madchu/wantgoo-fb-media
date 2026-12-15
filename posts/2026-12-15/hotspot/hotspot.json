@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-15",
+  "date": "2026-12-15",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "a9def0d2183bcd135efef10f05fd08f792f7f14c",
+    "id": "hotspot_code_20261215_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/213",
+    "post": "213",
+    "published_at": "2026-12-15 15:53:06",
+    "anon_title": "3天少24.5%的南亞，占塑膠類成交近9成；台玻也跌6.4%"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/213?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post213",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post213"
+}
