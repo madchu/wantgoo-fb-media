@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 469135174,
+    "uuid": "1596962704826059519",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-15T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-15T17:37:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "看類股漲跌之前，先問一句：成交是不是集中在一兩檔？\n塑膠類的成交裡，南亞占 154.89 億元，約 88.8%。\n文章也整理了台玻、籌碼與大盤的對照。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/213?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post213",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-17247559000412244143.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
