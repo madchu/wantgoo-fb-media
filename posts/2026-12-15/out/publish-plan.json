@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-15",
+  "blogId": "6948585",
+  "date": "2026-12-15T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/c89d97bc072a9174839e0266decaf3883bb9fb8d/posts/2026-12-15/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/14\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-15T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"手上有國泰金（2882）的人，昨天看到今年累計的自結獲利，可能只記住了 EPS。但同一份公告還列了另一個數字：「加計 FVOCI 股票處分損益後，對保留盈餘的影響數」，而且這次賣股實現的利得，金額比帳面獲利還多。\\n\\n為什麼會分成兩個數字？金控把一部分股票投資放在 FVOCI（透過其他綜合損益按公允價值衡量）。這類持股賣掉時實現的價差，不經過損益表，所以不算進 EPS，而是直接轉進未分配盈餘。只看 EPS，就會看不到這一塊。\\n\\n所以拿金控今年的獲利跟去年比、或跟別家比，先確認兩邊看的是同一個口徑。也要記得，賣股利得來自處分持股，規模每年不一定一樣，和本業賺的錢不是同一件事。\\n\\n國泰金每一季的 EPS 和年增率都列在這一頁；手上是別家金控的，換成自己那一檔的代號就能查同一欄，再對照公司自結公告有沒有另外寫出 FVOCI 處分利得：\\nhttps://www.wantgoo.com/stock/2882/financial-statements/eps?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261215\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/c89d97bc072a9174839e0266decaf3883bb9fb8d/posts/2026-12-15/out/evidence.png",
+  "image_sha256": "6b2c04c40e57f545e25be494dbd9f24003778850d0454555315c64425d85eb30",
+  "plan_sha256": "bd894a9fc273cc727d22cffd626fe50a75e10c3d0ca202ce293408700cf08b79",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-15T00:05:21.336Z"
+}
