@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-16",
+  "date": "2026-12-16",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "c2362393ed3d006fb31c9f6647b5fad3831c0594",
+    "id": "hotspot_code_20261216_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/216",
+    "post": "216",
+    "published_at": "2026-12-16 16:05:50",
+    "anon_title": "跌1254點翻漲764點：創意跌停拉到漲停，加權近5年第2次"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/216?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post216",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post216"
+}
