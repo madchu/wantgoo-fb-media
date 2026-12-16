@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 470834837,
+    "uuid": "5308485225172454694",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-16T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-16T17:37:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "盤中跌得很深的一天，收盤有機會翻紅嗎？\n到了收盤，卻反過來漲了 764 點。\n文章也整理了創意、景碩與台指期結算日的對照。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/216?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post216",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-18216504608685735376.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
