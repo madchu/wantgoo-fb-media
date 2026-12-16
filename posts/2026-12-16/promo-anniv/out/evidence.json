@@ -5,7 +5,7 @@
   "url": "https://www.wantgoo.com/event/2026anniversary",
   "final_url": "https://www.wantgoo.com/event/2026anniversary",
   "http_status": 200,
-  "captured_at": "2026-12-16T05:41:58.819Z",
+  "captured_at": "2026-12-16T06:35:42.793Z",
   "data_as_of": "2026-12-16",
   "data_date_source": "capture",
   "extracted": {
@@ -37,8 +37,8 @@
   "selector": "#event",
   "title": "2026 玩股網週年慶｜社團買2送1．華麗轉身最後一舞",
   "file": "evidence.png",
-  "bytes": 1489571,
+  "bytes": 1489586,
   "width": 1520,
   "height": 2552,
-  "sha256": "147bf87665c5c7a9ba09ce4b249b91c4b98a5afb16d7cfddde3722a4737c6403"
+  "sha256": "96223f8f4e73b3298680af6e9391208e8c3c3c7d1b756d2a86e7ac8e9216ffe9"
 }

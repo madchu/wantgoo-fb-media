@@ -1,8 +1,8 @@
 {
   "schema": "wantgoo.fb_manifest.v1",
-  "generated_at": "2026-12-16T05:42:01.840Z",
+  "generated_at": "2026-12-16T06:35:45.791Z",
   "work_item_id": "fb_promo:2026-12-16:anniv",
-  "draft_sha256": "e26bd3fb8e7be3376f223b38055a41c75e81277b0572826f231d4d87c63c3687",
+  "draft_sha256": "dbf29faa026d9b09cd5610172a36b3b6fceb14109f79d339784915e17815aaec",
   "captures": {
     "wantgoo.event.anniversary": {
       "tool": "fb-pipeline/capture@2",
@@ -11,7 +11,7 @@
       "url": "https://www.wantgoo.com/event/2026anniversary",
       "final_url": "https://www.wantgoo.com/event/2026anniversary",
       "http_status": 200,
-      "captured_at": "2026-12-16T05:41:58.819Z",
+      "captured_at": "2026-12-16T06:35:42.793Z",
       "data_as_of": "2026-12-16",
       "data_date_source": "capture",
       "extracted": {
@@ -43,10 +43,10 @@
       "selector": "#event",
       "title": "2026 玩股網週年慶｜社團買2送1．華麗轉身最後一舞",
       "file": "evidence.png",
-      "bytes": 1489571,
+      "bytes": 1489586,
       "width": 1520,
       "height": 2552,
-      "sha256": "147bf87665c5c7a9ba09ce4b249b91c4b98a5afb16d7cfddde3722a4737c6403"
+      "sha256": "96223f8f4e73b3298680af6e9391208e8c3c3c7d1b756d2a86e7ac8e9216ffe9"
     }
   },
   "explorer": {},
@@ -64,8 +64,8 @@
     }
   ],
   "publish_target": null,
-  "approval_version": "b628af97c3313677539b40a57178b307352de0dee4740197a9cdb237a2ab7c94",
-  "image_sha256": "147bf87665c5c7a9ba09ce4b249b91c4b98a5afb16d7cfddde3722a4737c6403",
+  "approval_version": "77a848de037125eecb4a30f4060c163df0c65d7fc45e486ece590f36d1569977",
+  "image_sha256": "96223f8f4e73b3298680af6e9391208e8c3c3c7d1b756d2a86e7ac8e9216ffe9",
   "effective_risk": "YELLOW",
   "live_requirements": [
     {
