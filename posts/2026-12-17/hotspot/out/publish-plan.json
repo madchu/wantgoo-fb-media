@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-17",
+  "blogId": "6948585",
+  "date": "2026-12-17T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/56b6c9f0f3fd7f7ea0336c08bd6fd5af631686fa/posts/2026-12-17/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/17\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-17T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"大漲的一天，為什麼有股票漲上去又整段吐回？\\n說到世芯，盤中最高到 4,820 元，比前一天收盤多了 7.23%。\\n文章也整理了怎麼用成交值排行的「最高」「振幅」欄，看出盤中吐回多少。\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/219?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post219\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/56b6c9f0f3fd7f7ea0336c08bd6fd5af631686fa/posts/2026-12-17/hotspot/out/evidence.png",
+  "image_sha256": "39c5ff0f92b48fe35aa5d9b47fd213f418ca7a9b9c78b03d46842a7ed92f689d",
+  "plan_sha256": "69a7a22dc51d0637d7ea1b45a993f90fa536ac9fe0d7b50147941f6a38aaf170",
+  "claimed_at": "2026-12-17T09:37:47.373Z"
+}
