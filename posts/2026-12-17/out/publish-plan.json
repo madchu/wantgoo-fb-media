@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-17",
+  "blogId": "6948585",
+  "date": "2026-12-17T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/700c7f5261eb06aeac03d870222a224d86565d09/posts/2026-12-17/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/16\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-17T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"手上有中信金（2891）的人，昨天看到要出錢併購安泰銀，最直接的問題大概是：明年的股利會不會被這筆收購排擠？公司的說法是「完全脫鉤」，關鍵在錢進出的先後順序。\\n\\n交割款先用短期借款支付，明年第三季再辦現金增資，用增資款還掉借款。股利則照往例由股東會決議後發放，時間排在第三季的現增之前；公司也表示，現增進來的股東不參與今年營運成果的股利分配。也就是說，今年賺的錢，分給的是現增前的股東。\\n\\n不過這只回答了明年那一次。現增之後股數會變多，再往後每股能分到多少，要看安泰銀併進來增加的獲利，跟不跟得上增加的股數。整個案子也還要經過股東臨時會和金管會這兩關。\\n\\n中信金過去每年配多少、何時除息與發放，都列在這一頁；明年股利公告後，可以拿來跟過去幾年對照：\\nhttps://www.wantgoo.com/stock/2891/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261217\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/700c7f5261eb06aeac03d870222a224d86565d09/posts/2026-12-17/out/evidence.png",
+  "image_sha256": "ad54d33cac6b2973e4b06ff2e5bdbc8e605aa5df71a0dcf6ed6ee34e0bebee99",
+  "plan_sha256": "23776aa72d9f6c1ae69af9be476f0b6d7b2ab6c66c3854f558d96bdf74f6b56d",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-17T00:06:02.702Z"
+}
