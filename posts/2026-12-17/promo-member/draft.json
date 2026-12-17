@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-17:member",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-17T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/event/advanced",
+      "role": "primary",
+      "data_as_of": "2026-12-17"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.event.advanced",
+    "params": {
+      "group": "screener"
+    },
+    "selection_reason": "進階會員 vs 免費會員比較表的盤中即時選股組（自訂選股策略數量 50 組/2 組、選股策略一鍵刷新 有/無、選股條件開放數量 全開放/有限制）與方案頁價格，對應本文三項功能與價格"
+  },
+  "text": "很多人的選股條件，其實只存在腦子裡。看到一個說法，就設一組條件跑跑看；過兩個禮拜想回頭看，已經記不得當時設了什麼。\n\n把每一個選股想法都存成一組策略，是很實用的習慣。不同思路各存一組、各取一個名字，哪一組最近篩出來的名單變長了、哪一組幾乎篩不到東西，打開來重跑就知道，不用靠記憶重新設定。就連後來覺得不好用的想法也值得留著，下次冒出類似的念頭，可以先翻出來看看當初為什麼放棄。\n\n麻煩在於，免費會員的自訂選股策略只能存 2 組，選股條件也有開放限制。想法一多，就得一直刪舊的騰位置，最後留下來的只剩最近那兩個念頭。\n\n進階會員的盤中即時選股，自訂策略可以存到 50 組，選股條件全部開放；存好的策略在盤中按一下就能重新跑一次。一路試過的想法，都能留成自己的策略庫，隨時拿出來比。\n\n策略篩出來的是研究名單，不是買賣訊號，每一檔還是要自己看過。\n\n固定只用一兩組條件的話，免費版就夠用；想把選股想法一組一組存下來慢慢比，進階會員月訂 199 元，年訂 1,990 元，平均每月約 166 元。\n\n免費會員和進階會員的完整比較：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261217_member"
+}
