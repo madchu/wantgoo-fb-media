@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 472055718,
+    "uuid": "765467145137112900",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-17T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-17T08:06:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "手上有中信金（2891）的人，昨天看到要出錢併購安泰銀，最直接的問題大概是：明年的股利會不會被這筆收購排擠？公司的說法是「完全脫鉤」，關鍵在錢進出的先後順序。\n\n交割款先用短期借款支付，明年第三季再辦現金增資，用增資款還掉借款。股利則照往例由股東會決議後發放，時間排在第三季的現增之前；公司也表示，現增進來的股東不參與今年營運成果的股利分配。也就是說，今年賺的錢，分給的是現增前的股東。\n\n不過這只回答了明年那一次。現增之後股數會變多，再往後每股能分到多少，要看安泰銀併進來增加的獲利，跟不跟得上增加的股數。整個案子也還要經過股東臨時會和金管會這兩關。\n\n中信金過去每年配多少、何時除息與發放，都列在這一頁；明年股利公告後，可以拿來跟過去幾年對照：\nhttps://www.wantgoo.com/stock/2891/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261217",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-16748791702767648126.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
