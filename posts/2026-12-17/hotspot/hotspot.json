@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-17",
+  "date": "2026-12-17",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "a1ff6d7ec464fbea44e2b11578fc0193573017fc",
+    "id": "hotspot_code_20261217_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/219",
+    "post": "219",
+    "published_at": "2026-12-17 15:56:14",
+    "anon_title": "大盤漲3.8%、世芯盤中漲7%卻收黑：成交值前20名只有它跌"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/219?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post219",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post219"
+}
