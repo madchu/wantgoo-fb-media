@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-17",
+  "read_at": "2026-12-17T01:51:16.841Z",
+  "matches": 1,
+  "status": "PUBLISHED",
+  "provider_status": "PUBLISHED",
+  "provider_id": "facebook:1668298602007008",
+  "public_url": "https://facebook.com/1564411292395740/posts/1668298602007008",
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": true
+  },
+  "ok": true
+}
