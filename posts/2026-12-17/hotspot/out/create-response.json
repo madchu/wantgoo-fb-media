@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 472520679,
+    "uuid": "164041531421052720",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-17T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-17T17:38:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "大漲的一天，為什麼有股票漲上去又整段吐回？\n說到世芯，盤中最高到 4,820 元，比前一天收盤多了 7.23%。\n文章也整理了怎麼用成交值排行的「最高」「振幅」欄，看出盤中吐回多少。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/219?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post219",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-8951367059998463207.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
