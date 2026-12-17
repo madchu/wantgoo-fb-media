@@ -1,0 +1,77 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_daily_growth:2026-12-17",
+  "lane": "fb_daily_growth",
+  "test_only": false,
+  "scheduled_at": "2026-12-17T09:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "text": "手上有中信金（2891）的人，昨天看到要出錢併購安泰銀，最直接的問題大概是：明年的股利會不會被這筆收購排擠？公司的說法是「完全脫鉤」，關鍵在錢進出的先後順序。\n\n交割款先用短期借款支付，明年第三季再辦現金增資，用增資款還掉借款。股利則照往例由股東會決議後發放，時間排在第三季的現增之前；公司也表示，現增進來的股東不參與今年營運成果的股利分配。也就是說，今年賺的錢，分給的是現增前的股東。\n\n不過這只回答了明年那一次。現增之後股數會變多，再往後每股能分到多少，要看安泰銀併進來增加的獲利，跟不跟得上增加的股數。整個案子也還要經過股東臨時會和金管會這兩關。\n\n中信金過去每年配多少、何時除息與發放，都列在這一頁；明年股利公告後，可以拿來跟過去幾年對照：\nhttps://www.wantgoo.com/stock/2891/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261217",
+  "claims": [
+    {
+      "claim": "中信金表示明年股利與這筆併購交易完全脫鉤",
+      "source": "https://news.cnyes.com/news/id/6695230",
+      "quote": "明年股利發放將與這筆310億元的交易「完全脫鉤」"
+    },
+    {
+      "claim": "交割款先以短期借款支付，明年第三季辦理現金增資並以增資款償還短期借款",
+      "source": "https://money.udn.com/money/story/5613/9944502",
+      "quote": "預計明年月先以短期借款支付交割款，再於明年第3季辦理現金增資，並以增資款償還短期借款"
+    },
+    {
+      "claim": "股利依往例由股東會決議後發放，與第三季現增時點區隔",
+      "source": "https://news.cnyes.com/news/id/6695230",
+      "quote": "依照往例股東會多在6月召開，待決議股利分配後再行發放，與明年第3季啟動的現金增資時點有所區隔"
+    },
+    {
+      "claim": "現增股東不參與今年營運成果的股利分配",
+      "source": "https://news.cnyes.com/news/id/6695230",
+      "quote": "預計明年第3季辦理的現金增資股東，也不會參與今年營運成果的股利分配"
+    },
+    {
+      "claim": "本案需經臨時股東會審議並向金管會申請",
+      "source": "https://news.cnyes.com/news/id/6695159",
+      "quote": "雙方預計於2027年3月12日召開臨時股東會審議本案"
+    }
+  ],
+  "sources": [
+    "https://www.wantgoo.com/stock/2891/technical-chart",
+    "https://news.cnyes.com/news/id/6695230",
+    "https://money.udn.com/money/story/5613/9944502",
+    "https://news.cnyes.com/news/id/6695159",
+    "https://www.wantgoo.com/stock/2891/dividend-policy/ex-dividend"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/2891/technical-chart",
+      "role": "primary",
+      "data_as_of": "2026-12-16"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6695230",
+      "role": "supporting",
+      "title": "〈中信金併安泰銀〉高麗雪：合併案不影響股利 兩銀行總資產8.1兆元將躍國銀第一",
+      "published_at": "2026-12-16T23:53:00+08:00"
+    },
+    {
+      "url": "https://money.udn.com/money/story/5613/9944502",
+      "role": "supporting",
+      "title": "中信金明年6月以短期借款支付交割款310億元 第3季辦理現金增資",
+      "published_at": "2026-12-16T20:02:40+08:00"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6695159",
+      "role": "supporting",
+      "title": "中信金併安泰銀先短借付現金、明年Q3辦現增償還 3/12股臨會審議",
+      "published_at": "2026-12-16T20:25:00+08:00"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.stock.technical.phone",
+    "params": {
+      "code": "2891"
+    },
+    "selection_reason": "中信金手機版技術分析頁，顯示公布併購案當天（12/16）的日期／開高低收列，讓持有人一眼認出主角是自己手上那一檔；文中不念報價、不推論股價反應"
+  }
+}
