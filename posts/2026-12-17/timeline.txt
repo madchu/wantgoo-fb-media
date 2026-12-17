@@ -1,0 +1,18 @@
+08:01:37 step0 start
+08:01:52 step0 end ok
+08:02:02 step1 start
+08:02:06 step1 dup-check ok: no WID in state, no FB post 08:30-10:30
+08:04:17 step2 topic chosen: 2891 中信金併安泰銀 現增與股利時點
+08:04:17 step3 precapture start
+08:04:27 step3 precapture end
+08:05:35 step3b draft done (claims/cta/check ok)
+08:05:42 step4 gate start
+08:05:51 step4 gate end
+08:05:53 step5 start
+08:06:09 step5 end claimed+pushed
+08:06:10 step6 start
+08:06:39 step6 end created metricool:472055718 PENDING
+08:06:39 step7 readback start
+08:07:16 step7 end readback ok SCHEDULED
+08:07:16 step8 notify/report
+08:07:23 step8 office end + push notification sent
