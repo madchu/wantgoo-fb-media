@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_app:2026-12-20:post",
+  "blogId": "6948585",
+  "date": "2026-12-20T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/486e68ccbd32f34d9c9977fede8e9294e507c647/posts/2026-12-20/app/out/evidence.png\"],\"mediaAltText\":[\"玩股網 App 畫面截圖，擷取於 2026/12/18\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-20T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"大盤明明收紅，K 線怎麼是綠的？以 12/18 收盤為例，玩股網 App 的加權指數頁上，漲跌是紅色的上漲，「技術」分頁最右邊那根日K卻是綠K。\\n\\n原因是兩者比的基準不同：漲跌是收盤和昨收比，K 棒的紅綠是收盤和開盤比。那天加權指數開得比昨收高不少，收盤雖然仍高於昨收，卻沒守住開盤的位置，所以就算比前一天漲，K 棒還是綠的。反過來也一樣，紅K 不代表比前一天漲。報價卡上開盤、昨收、收盤三個數字並排，自己比一次就看得出來。\\n\\n這個差別看個股時更好用。熱門排行切到「成交額」，每一列左邊都有一根當天的小 K 棒，不用一檔一檔點進去，就能看出成交金額最大的那幾檔，是收在開盤之上還是之下。小 K 棒只說明當天從開盤到收盤的方向，不代表接下來怎麼走。\\n\\nApp 裡的位置：股市 › 台股總覽 › 熱門排行 › 上方分頁選「成交額」；加權指數的日K在加權指數詳細頁的「技術」分頁。\\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261220_post\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/486e68ccbd32f34d9c9977fede8e9294e507c647/posts/2026-12-20/app/out/evidence.png",
+  "image_sha256": "a90f7f612f044a4fea933423dfe9ac26c700a12d114588455a0e1107d8be6883",
+  "plan_sha256": "a31efc28e6659f78112981269931473bf70b5f1c16a531b35bbd8b15a62d444e",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-18T06:20:58.598Z"
+}
