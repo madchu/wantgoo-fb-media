@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 473726782,
+    "uuid": "-5318695134274893340",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-18T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-18T08:06:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "萊德光電-KY（7717）12/17 收盤 780 元，跌幅 2.86%，當天盤後卻被公告處置，今天起進入處置期。同一天，注意股的新制也上路了。\n\n新制放寬的是短期漲跌幅這一類標準：近六個營業日累積漲跌幅的門檻調高，和大盤及同類股相比的差幅門檻也調高，另外刪掉了看「頭尾兩天收盤價差多少元」的那一條。證交所預估，往後被列注意股和處置股的次數都會減少。\n\n但萊德光電-KY 這次的處置原因，列的是本益比、股價淨值比、周轉率和當日沖銷比率，沒有一條是六日漲幅。門檻放寬的只是其中一類條件；手上的股票被點名，理由不一定是漲多了。\n\n自己那一檔過去被列處置幾次、每次的期間和限制，都在個股的處置公告頁；把網址裡的代號換成你的股票就能查：\nhttps://www.wantgoo.com/stock/7717/disposition?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261218",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-14885449391968139533.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
