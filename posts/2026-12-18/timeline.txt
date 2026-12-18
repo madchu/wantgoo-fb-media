@@ -1,0 +1,18 @@
+08:01:46 step0 start
+08:01:56 step0 end: live=true tests ok
+08:02:05 step1 start (Fri, not app day)
+08:02:09 step1 end: no dup at 09:30, WID not claimed
+08:02:14 step2 start topic
+08:03:40 step3 precapture start 7717
+08:03:49 step3 precapture end
+08:04:33 step2 end: topic=處置新制上路×7717處置原因
+08:05:41 step3b end: draft v2 claims/cta ok
+08:05:47 step4 start gate
+08:05:56 step4 end
+08:06:01 step5 start
+08:06:05 step5 end
+08:06:09 step6 start (now 08:06 < 09:25)
+08:07:11 step6 end: create id 473726782 PENDING
+08:07:11 step7 start readback
+08:07:13 step7 end
+08:07:20 step8 notify+report
