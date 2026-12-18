@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-18",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-18T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/222",
+      "role": "primary",
+      "data_as_of": "2026-12-18"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "222"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "大盤盤中漲了上千點又吐回大半，這種盤為什麼最近特別常見？\n📈 盤中最高到 39,409 點，最後收在 38,437 點。\n文章也整理了怎麼用開盤、最高、最低、收盤四個欄位，算出一天的漲幅保住了幾成。\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/222?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post222"
+}
