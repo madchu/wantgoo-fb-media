@@ -1,0 +1,2 @@
+{"schema":"wantgoo.fb_editorial.v1","work_item_id":"fb_daily_growth:2026-12-18","category":"市場數據、熱門話題","objective":"帶動網站使用（個股處置公告頁）","opening":"數字反差（下跌當天仍被公告處置）","visual":"wantgoo.stock.technical.phone code=7717",
+ "learning":{"version":"2026-W51","decisions":[{"id":"P1","adopted":true,"reason":"以讀者手上可能被列注意或處置的個股為主角，結論改變持有人對「被點名＝漲多」的解讀"},{"id":"P2","adopted":true,"reason":"結尾請讀者把處置公告頁網址換成自己那一檔，查過去被處置的期間與限制"}]}}

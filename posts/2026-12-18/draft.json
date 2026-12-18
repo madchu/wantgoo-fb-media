@@ -1,0 +1,109 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_daily_growth:2026-12-18",
+  "lane": "fb_daily_growth",
+  "test_only": false,
+  "scheduled_at": "2026-12-18T09:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "text": "萊德光電-KY（7717）12/17 收盤 780 元，跌幅 2.86%，當天盤後卻被公告處置，今天起進入處置期。同一天，注意股的新制也上路了。\n\n新制放寬的是短期漲跌幅這一類標準：近六個營業日累積漲跌幅的門檻調高，和大盤及同類股相比的差幅門檻也調高，另外刪掉了看「頭尾兩天收盤價差多少元」的那一條。證交所預估，往後被列注意股和處置股的次數都會減少。\n\n但萊德光電-KY 這次的處置原因，列的是本益比、股價淨值比、周轉率和當日沖銷比率，沒有一條是六日漲幅。門檻放寬的只是其中一類條件；手上的股票被點名，理由不一定是漲多了。\n\n自己那一檔過去被列處置幾次、每次的期間和限制，都在個股的處置公告頁；把網址裡的代號換成你的股票就能查：\nhttps://www.wantgoo.com/stock/7717/disposition?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261218",
+  "claims": [
+    {
+      "claim": "萊德光電-KY 自 12/18 起處置",
+      "source": "https://news.cnyes.com/news/id/6697198",
+      "quote": "萊德光電-KY將自明(18)日關到本(12)月29日"
+    },
+    {
+      "claim": "注意股新制 12/18 起實施",
+      "source": "https://money.udn.com/money/story/5607/9946896",
+      "quote": "新制自12月18日起實施"
+    },
+    {
+      "claim": "六個營業日累積漲跌幅門檻與差幅門檻都調高",
+      "source": "https://money.udn.com/money/story/5607/9946896",
+      "quote": "本次修訂有價證券最近6個營業日累積收盤價漲跌幅自原32%調整為35%，且與全體有價證券及同類有價證券平均漲跌幅之差幅自原20%調整為30%"
+    },
+    {
+      "claim": "六個營業日累積漲跌幅門檻與差幅門檻都調高（第二來源）",
+      "source": "https://www.cna.com.tw/news/afe/202612170284.aspx",
+      "quote": "針對最近6個營業日累積漲跌幅超過32%標準放寬至35%，且與全體及同類有價證券平均漲跌幅的差幅門檻，由20%提高至30%"
+    },
+    {
+      "claim": "刪除頭尾收盤價差條款",
+      "source": "https://money.udn.com/money/story/5607/9946896",
+      "quote": "並刪除起迄價差規定"
+    },
+    {
+      "claim": "刪除頭尾收盤價差條款（第二來源）",
+      "source": "https://www.cna.com.tw/news/afe/202612170284.aspx",
+      "quote": "刪除6個營業日的漲跌幅逾25%且頭尾2天營業日收盤價差達50元以上"
+    },
+    {
+      "claim": "預估注意股與處置股次數減少",
+      "source": "https://www.cna.com.tw/news/afe/202612170284.aspx",
+      "quote": "預估注意股應會少49%，處置股會少6成"
+    },
+    {
+      "claim": "預估注意股與處置股次數減少（第二來源）",
+      "source": "https://news.cnyes.com/news/id/6696905",
+      "quote": "估注意股次數減約49%、處置股減約6成"
+    },
+    {
+      "claim": "萊德光電-KY 處置原因為本益比、股價淨值比、周轉率、當沖比率",
+      "source": "https://news.cnyes.com/news/id/6697198",
+      "quote": "萊德光電-KY處置原因為，今天本益比為95.94、股價淨值比為17.49"
+    },
+    {
+      "claim": "萊德光電-KY 處置原因含當日沖銷比率",
+      "source": "https://news.cnyes.com/news/id/6697198",
+      "quote": "最近6個營業日之當日沖銷成交量占總成交量比率達65.08%"
+    }
+  ],
+  "sources": [
+    "https://www.wantgoo.com/stock/7717/technical-chart",
+    "https://news.cnyes.com/news/id/6697198",
+    "https://money.udn.com/money/story/5607/9946896",
+    "https://www.cna.com.tw/news/afe/202612170284.aspx",
+    "https://news.cnyes.com/news/id/6696905",
+    "https://www.wantgoo.com/stock/7717/disposition"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/7717/technical-chart",
+      "role": "primary",
+      "data_as_of": "2026-12-17"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6697198",
+      "role": "supporting",
+      "title": "明起3檔股票抓去關 這檔低軌衛星飆股處置到12/29",
+      "published_at": "2026-12-17T20:33:00+08:00"
+    },
+    {
+      "url": "https://money.udn.com/money/story/5607/9946896",
+      "role": "supporting",
+      "title": "證交所再度放寬注意暨處置規定 新制12/18起實施",
+      "published_at": "2026-12-17T19:08:10+08:00"
+    },
+    {
+      "url": "https://www.cna.com.tw/news/afe/202612170284.aspx",
+      "role": "supporting",
+      "title": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+      "published_at": "2026-12-17T18:15:00+08:00"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6696905",
+      "role": "supporting",
+      "title": "證交所處置新制明上路！放寬漲跌幅、刪50元價差 注意股次數估減半",
+      "published_at": "2026-12-17T18:25:00+08:00"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.stock.technical.phone",
+    "params": {
+      "code": "7717"
+    },
+    "selection_reason": "萊德光電-KY 手機版技術分析頁，顯示公告處置當天（12/17）的收盤與跌幅，對照「下跌當天仍被處置」的開頭；文中價格只用這一列"
+  }
+}
