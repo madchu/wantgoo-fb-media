@@ -113,3 +113,4 @@
 {"event":"TRIGGER_DONE","thread_ts":"1797228436.624019","message_ts":"1797228840.203229","outcome":"HANDLED","reason":"回提案：同意 A（注意股→處置股，力特 3051 為例）","at":"2026-12-14T06:15:34.361Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1797228436.624019","message_ts":"1797229137.197249","outcome":"SKIPPED","reason":"App 文委託單交件，由 App 文 Routine 處理","at":"2026-12-14T06:19:48.175Z"}
 {"event":"NOTE_POSTED","thread_ts":"1797228436.624019","reply_ts":"1797229319.631369","key":"result:exp_20261214_140717_070","at":"2026-12-14T06:21:59.675Z"}
+{"event":"BRIEF_POSTED","thread_ts":"1797574034.079289","work_item_id":"fb_app:2026-12-20:post","at":"2026-12-18T06:07:14.122Z"}
