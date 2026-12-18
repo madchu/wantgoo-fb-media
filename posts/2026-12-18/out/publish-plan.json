@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-18",
+  "blogId": "6948585",
+  "date": "2026-12-18T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/25eda32b774049bb483a2f45735601aa8eab63d4/posts/2026-12-18/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/17\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-18T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"萊德光電-KY（7717）12/17 收盤 780 元，跌幅 2.86%，當天盤後卻被公告處置，今天起進入處置期。同一天，注意股的新制也上路了。\\n\\n新制放寬的是短期漲跌幅這一類標準：近六個營業日累積漲跌幅的門檻調高，和大盤及同類股相比的差幅門檻也調高，另外刪掉了看「頭尾兩天收盤價差多少元」的那一條。證交所預估，往後被列注意股和處置股的次數都會減少。\\n\\n但萊德光電-KY 這次的處置原因，列的是本益比、股價淨值比、周轉率和當日沖銷比率，沒有一條是六日漲幅。門檻放寬的只是其中一類條件；手上的股票被點名，理由不一定是漲多了。\\n\\n自己那一檔過去被列處置幾次、每次的期間和限制，都在個股的處置公告頁；把網址裡的代號換成你的股票就能查：\\nhttps://www.wantgoo.com/stock/7717/disposition?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261218\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/25eda32b774049bb483a2f45735601aa8eab63d4/posts/2026-12-18/out/evidence.png",
+  "image_sha256": "54271fed3608284b9d4e93fcc182704001bfffb03882918d48f29050bb5e5e81",
+  "plan_sha256": "7a86a9341715f3c41c9879c9a2024f188192e17d89a8a81df7ec6883c5bbcc71",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-18T00:06:03.842Z"
+}
