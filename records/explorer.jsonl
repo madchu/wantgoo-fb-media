@@ -116,3 +116,4 @@
 {"event":"BRIEF_POSTED","thread_ts":"1797574034.079289","work_item_id":"fb_app:2026-12-20:post","at":"2026-12-18T06:07:14.122Z"}
 {"event":"PROPOSAL_REPLIED","thread_ts":"1797574034.079289","job_id":"exp_20261218_140716_335","turn":1,"decision":"同意","option":"A","reply_ts":"1797574496.457009","at":"2026-12-18T06:14:56.509Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1797574034.079289","message_ts":"1797574445.189069","outcome":"HANDLED","reason":"回覆第 1 輪提案：同意 A（成交額排行＋加權指數日K），三題已答","at":"2026-12-18T06:15:02.034Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1797574034.079289","message_ts":"1797574713.091659","outcome":"SKIPPED","reason":"App 文委託單交件，由 App 文 Routine 處理","at":"2026-12-18T06:19:23.180Z"}
