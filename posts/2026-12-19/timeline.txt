@@ -1,0 +1,9 @@
+2026-12-19T00:02:05Z step0 start
+2026-12-19T00:02:30Z step1 dedupe ok: no FB post 12-19 near 09:30
+2026-12-19T00:03:06Z step3 pre-capture start
+2026-12-19T00:04:40Z step3 write start
+2026-12-19T00:05:46Z step4 gate start
+2026-12-19T00:06:08Z step4 gate PASS LIVE; step5 start
+2026-12-19T00:06:16Z step6 schedule start
+2026-12-19T00:07:10Z step6 created metricool 475311847; step7 readback
+2026-12-19T00:07:16Z step8 end SCHEDULED
