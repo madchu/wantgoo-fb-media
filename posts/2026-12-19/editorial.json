@@ -1,0 +1,2 @@
+{"schema":"wantgoo.fb_editorial.v1","work_item_id":"fb_daily_growth:2026-12-19","category":"市場數據、熱門話題","objective":"帶動網站使用（個股現金流量表頁）","opening":"數字反差（單日跌近9%，同日通過大幅擴大的資本支出預算）","visual":"wantgoo.stock.technical.phone code=2408",
+ "learning":{"version":"2026-W51","decisions":[{"id":"P1","adopted":true,"reason":"以讀者常持有的南亞科為主角，結論改變持有人把「跌價」和「擴產預算」直接連成因果的解讀"},{"id":"P2","adopted":true,"reason":"結尾請讀者把現金流量表網址換成自己那一檔，對照營業與投資現金流"}]}}

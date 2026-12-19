@@ -1,0 +1,94 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_daily_growth:2026-12-19",
+  "lane": "fb_daily_growth",
+  "test_only": false,
+  "scheduled_at": "2026-12-19T09:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "text": "南亞科（2408）12/18 收盤 289 元，跌幅 8.98%。同一天，董事會通過明年的資本支出預算，金額上限是今年預算上限的好幾倍。\n\n手上有南亞科的人，看到這兩件事擺在一起，很容易直接把它們連成因果。但這筆預算寫的是「不超過」的上限，不是已經花掉的錢；公司列的資金來源有自有資金、中長期銀行借款或其他籌資方式，實際用掉多少、借了多少，要等之後的財報才看得到。\n\n這筆錢真正花出去時，會出現在現金流量表的「投資現金流」。把它和同一季的「營業現金流」放在一起看，比較容易看出本業賺進來的現金，和擴產花出去的錢差多少。\n\n南亞科每一季的營業、投資、自由現金流都在這一頁；把網址裡的代號換成你手上的股票，也能查同一張表：\nhttps://www.wantgoo.com/stock/2408/financial-statements/cash-flow?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261219",
+  "claims": [
+    {
+      "claim": "南亞科董事會通過明年資本支出預算上限 3028 億元",
+      "source": "https://money.udn.com/money/story/5612/9948639",
+      "quote": "動態隨機存取記憶體（DRAM）廠南亞科董事會決議通過2027年度資本支出預算案，以不超過新台幣3028億元為上限"
+    },
+    {
+      "claim": "南亞科董事會通過明年資本支出預算上限 3028 億元（第二來源）",
+      "source": "https://money.udn.com/money/story/5612/9948664",
+      "quote": "南亞科指出，明年資本支出預算以不超過新台幣3028億元為上限"
+    },
+    {
+      "claim": "資本支出決議於 12/18 董事會通過",
+      "source": "https://tw.stock.yahoo.com/news/%E5%8D%97%E4%BA%9E%E7%A7%91%E6%93%AC%E7%A0%B83028%E5%84%84%E6%93%B4%E7%94%A2-%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E6%9A%B4%E5%A2%9E3-34%E5%80%8D-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB%E8%BF%919-075900643.html",
+      "quote": "董事會今（18）日決議通過2027年度資本支出預算，金額上限高達新台幣3028億元"
+    },
+    {
+      "claim": "今年資本支出 8 月調高至上限 697 億元",
+      "source": "https://news.cnyes.com/news/id/6561041",
+      "quote": "宣布提高今年資本支出，由原訂之新台幣 520 億元提高至不超過新台幣 697 億元為上限"
+    },
+    {
+      "claim": "今年資本支出 8 月調高至上限 697 億元（第二來源）",
+      "source": "https://money.udn.com/money/story/5612/9948664",
+      "quote": "8月時上調今年資本支出至不超過697億元"
+    },
+    {
+      "claim": "資金來源包括自有資金、中長期銀行借款或其他籌資方式",
+      "source": "https://money.udn.com/money/story/5612/9948664",
+      "quote": "資金來源包括自有資金、中長期銀行借款或其他籌資方式"
+    },
+    {
+      "claim": "資金來源包括自有資金、中長期銀行借款或其他籌資方式（第二來源）",
+      "source": "https://tw.stock.yahoo.com/news/%E5%8D%97%E4%BA%9E%E7%A7%91%E6%93%AC%E7%A0%B83028%E5%84%84%E6%93%B4%E7%94%A2-%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E6%9A%B4%E5%A2%9E3-34%E5%80%8D-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB%E8%BF%919-075900643.html",
+      "quote": "資金來源包括自有資金、中長期銀行借款及其他籌資方式"
+    }
+  ],
+  "sources": [
+    "https://www.wantgoo.com/stock/2408/technical-chart",
+    "https://money.udn.com/money/story/5612/9948639",
+    "https://money.udn.com/money/story/5612/9948664",
+    "https://tw.stock.yahoo.com/news/%E5%8D%97%E4%BA%9E%E7%A7%91%E6%93%AC%E7%A0%B83028%E5%84%84%E6%93%B4%E7%94%A2-%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E6%9A%B4%E5%A2%9E3-34%E5%80%8D-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB%E8%BF%919-075900643.html",
+    "https://news.cnyes.com/news/id/6561041",
+    "https://www.wantgoo.com/stock/2408/financial-statements/cash-flow"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/2408/technical-chart",
+      "role": "primary",
+      "data_as_of": "2026-12-18"
+    },
+    {
+      "url": "https://money.udn.com/money/story/5612/9948639",
+      "role": "supporting",
+      "title": "南亞科新廠裝機 明年資本支出預算上限衝3028億元",
+      "published_at": "2026-12-18T15:00:45+08:00"
+    },
+    {
+      "url": "https://money.udn.com/money/story/5612/9948664",
+      "role": "supporting",
+      "title": "南亞科上修資本支出 今年12吋支出總額達3028億 切入10奈米新世代製程",
+      "published_at": "2026-12-18T15:05:27+08:00"
+    },
+    {
+      "url": "https://tw.stock.yahoo.com/news/%E5%8D%97%E4%BA%9E%E7%A7%91%E6%93%AC%E7%A0%B83028%E5%84%84%E6%93%B4%E7%94%A2-%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E6%9A%B4%E5%A2%9E3-34%E5%80%8D-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB%E8%BF%919-075900643.html",
+      "role": "supporting",
+      "title": "南亞科擬砸3028億擴產！ 資本支出暴增3.34倍 股價重挫近9%",
+      "published_at": "2026-12-18T13:59:00+08:00"
+    },
+    {
+      "url": "https://news.cnyes.com/news/id/6561041",
+      "role": "supporting",
+      "title": "南亞科上調今年資本支出至697億元 4年內資本支出上限3466億元",
+      "published_at": "2026-08-05T19:07:00+08:00"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.stock.technical.phone",
+    "params": {
+      "code": "2408"
+    },
+    "selection_reason": "南亞科手機版技術分析頁，顯示 12/18 收盤 289 元、跌幅 8.98% 那一列，對應開頭；文中價格只用這一列"
+  }
+}
