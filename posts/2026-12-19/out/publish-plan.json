@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-19",
+  "blogId": "6948585",
+  "date": "2026-12-19T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/fcc5275e2d88470539a9b8e4162f3c2898718586/posts/2026-12-19/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/18\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-19T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"南亞科（2408）12/18 收盤 289 元，跌幅 8.98%。同一天，董事會通過明年的資本支出預算，金額上限是今年預算上限的好幾倍。\\n\\n手上有南亞科的人，看到這兩件事擺在一起，很容易直接把它們連成因果。但這筆預算寫的是「不超過」的上限，不是已經花掉的錢；公司列的資金來源有自有資金、中長期銀行借款或其他籌資方式，實際用掉多少、借了多少，要等之後的財報才看得到。\\n\\n這筆錢真正花出去時，會出現在現金流量表的「投資現金流」。把它和同一季的「營業現金流」放在一起看，比較容易看出本業賺進來的現金，和擴產花出去的錢差多少。\\n\\n南亞科每一季的營業、投資、自由現金流都在這一頁；把網址裡的代號換成你手上的股票，也能查同一張表：\\nhttps://www.wantgoo.com/stock/2408/financial-statements/cash-flow?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261219\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/fcc5275e2d88470539a9b8e4162f3c2898718586/posts/2026-12-19/out/evidence.png",
+  "image_sha256": "dfc034d5be5f27470103e9998ba9a36b9ffe35620db0123a74425d6d7a0fce43",
+  "plan_sha256": "1908f6dcf241e590b3df799e303183c0d53ec316702ed46eb5d0264d96cccace",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-19T00:06:11.391Z"
+}
