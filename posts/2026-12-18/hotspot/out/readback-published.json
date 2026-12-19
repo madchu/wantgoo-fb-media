@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-18",
+  "read_at": "2026-12-19T01:51:52.124Z",
+  "matches": 1,
+  "status": "PUBLISHED",
+  "provider_status": "PUBLISHED",
+  "provider_id": "facebook:1670019408501594",
+  "public_url": "https://facebook.com/1564411292395740/posts/1670019408501594",
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": true
+  },
+  "ok": true
+}
