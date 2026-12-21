@@ -1,0 +1,11 @@
+08:01:49 step0 start
+08:02:09 step0 end; step1 start
+08:02:22 step1 end（無衝突）; step2 start
+08:03:40 step3 pre-capture start
+08:04:02 step3 pre-capture end (0056 12/18); step3b write start
+08:04:49 step3b end; step4 start
+08:05:13 step4 end PASS; step5 start
+08:05:20 step5 end; step6 start
+08:05:47 step6 created id=477689373; step7 start
+08:06:07 step7 end readback ok; step8 start
+08:06:14 step8 office+push done
