@@ -121,3 +121,4 @@
 {"event":"BRIEF_POSTED","thread_ts":"1797833226.796309","work_item_id":"fb_app:2026-12-23:post","at":"2026-12-21T06:07:06.840Z"}
 {"event":"PROPOSAL_REPLIED","thread_ts":"1797833226.796309","job_id":"exp_20261221_140707_368","turn":1,"decision":"同意","option":"A","reply_ts":"1797833724.893019","at":"2026-12-21T06:15:24.953Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1797833226.796309","message_ts":"1797833630.532139","outcome":"HANDLED","reason":"回提案：同意 A（玩股熱度榜）","at":"2026-12-21T06:15:31.897Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1797833226.796309","message_ts":"1797833911.246599","outcome":"SKIPPED","reason":"App 文委託單（fb_app:2026-12-23:post）的交件，由 App 文 Routine 處理","at":"2026-12-21T06:19:19.542Z"}
