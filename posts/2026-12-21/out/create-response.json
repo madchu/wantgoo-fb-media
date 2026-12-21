@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 477689373,
+    "uuid": "-3620583112850192547",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-21T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-21T08:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "元大高股息（0056）12/18 收盤 44.97 元。手上有它的人，今天打開庫存，單位數和上週五一樣，但這些單位背後的股票已經換了五檔：聯發科、日月光投控、兆豐金、華南金、正新出列，緯穎、祥碩、台塑化、聯茂、神達進來。\n\n0056 追蹤的是臺灣高股息指數，成分股跟著指數的定期審核調整，這次異動在 12/18 收盤後生效。換股是基金依指數處理，持有人的單位數不會因此改變。\n\n會變的是你實際持有的那一籃。出列的五檔裡有兩檔金控，新進的五檔沒有金融股；同一檔 ETF，現在的產業組成已經不是上個月那一份。之後拿它的殖利率或漲跌跟過去比，要記得比的是換股後的組合。指數這次也另設幾個交易日的權重調整過渡期。\n\n0056 每一檔持股的權重和股數增減都在這一頁，這幾天可以回來看新進的五檔排在哪裡；手上是別檔 ETF，把網址裡的代號換掉就能查同一張表：\nhttps://www.wantgoo.com/stock/etf/0056/constituent?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261221",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-7075430089534735455.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
