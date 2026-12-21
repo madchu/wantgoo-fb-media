@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-21",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-21T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/225",
+      "role": "primary",
+      "data_as_of": "2026-12-21"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "225"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "加權指數 12/21 收 39,520.69 點，漲 1,083 點，那市場是不是整個回來了？\n短線的跌幅補回了不少，長線的位置還沒有回來。\n今天的盤後文，用市場寬度、台積電的位置和外資現貨期貨的方向，一層一層拆給你看 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/225?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post225"
+}

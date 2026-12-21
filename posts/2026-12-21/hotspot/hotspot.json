@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-21",
+  "date": "2026-12-21",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "6178138ad7681ca6c1facc2c6b6ecf2679212763",
+    "id": "hotspot_code_20261221_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/225",
+    "post": "225",
+    "published_at": "2026-12-21 15:52:10",
+    "anon_title": "大盤漲1,083點、台積電還在季線下：站上年線的股票不到2成"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/225?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post225",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post225"
+}
