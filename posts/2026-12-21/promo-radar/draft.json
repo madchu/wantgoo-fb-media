@@ -1,0 +1,23 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-21:radar",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-21T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/broker-radar/top-performers",
+      "role": "primary",
+      "data_as_of": "2026-12-21"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.radar.watch",
+    "params": {},
+    "selection_reason": "主力券商雷達免費版觀察股（12/11：藍新資訊 6938 元大竹科 +201 張 買超比 26.14%，還有 18 檔），與方案頁、監控規則，對應文中案例、門檻與價格；radar-fresh 確認這檔以前雷達文沒出現過"
+  },
+  "text": "免費版的主力券商雷達，看到的是大約一週前的觀察股。資料晚了幾天，還能拿來做什麼？其實它很適合拿來練習：後面幾天的進出都已經查得到，可以自己往後對照。\n\n拿 12/11 的觀察股來說：藍新資訊（6938），分點是元大竹科，買超 201 張，買超比 26.14%。\n\n先看它為什麼會在名單上。雷達用過去 6 個月的飆股歷史回測，找出在起漲前後反覆買超的分點，每個交易日盤後盯著它們。單日買超達到 25% 的監控門檻，就列進觀察名單。\n\n所以門檻是進名單的條件，不是排名。名單上的這一檔，代表那一天元大竹科的淨買進，在當天成交裡占了不小的份量；只有一天的資料，看不出這個分點的意圖，也看不出它之後會怎麼做。\n\n練習的做法很簡單，往後看幾天，對照兩件事：\n▸ 元大竹科在藍新資訊（6938）是繼續淨買進、停手，還是轉為淨賣出。\n▸ 成交量有沒有跟著分點買超一起放大，有沒有哪一天量和分點買超同時放大。\n\n多看幾檔、多對照幾次，就會比較清楚單日一筆買超能說到哪裡、說不到哪裡。這也是為什麼雷達給的是研究名單，不是買賣訊號，每一檔還是要自己看過。\n\n練習用舊資料就夠；實際要用，時間差就是差別。免費版看得到的是大約一週前的一檔，同一天的名單上還有 18 檔；訂閱看的是每天盤後最新的完整名單。\n\n主力券商雷達：月訂 349 元，年訂 3,490 元，訂閱同時享有進階會員的完整權益。\n\n看方案與功能說明：\nhttps://www.wantgoo.com/event/broker-radar?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261221_radar\n\n以上為歷史紀錄與功能說明，不構成投資建議。"
+}
