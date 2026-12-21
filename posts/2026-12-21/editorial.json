@@ -1,0 +1,2 @@
+{"schema":"wantgoo.fb_editorial.v1","work_item_id":"fb_daily_growth:2026-12-21","category":"市場數據、熱門話題","objective":"帶動網站使用（ETF 成分股頁）","opening":"讀者問題（單位數沒變，但 0056 背後的股票換了五檔）","visual":"wantgoo.stock.technical.phone code=0056",
+ "learning":{"version":"2026-W52","decisions":[{"id":"P1","adopted":true,"reason":"以讀者常持有的 0056 為主角，結論改變持有人對自己那一檔組成的解讀"},{"id":"P2","adopted":true,"reason":"結尾請讀者回成分股頁看新進五檔的權重，或把代號換成自己那一檔 ETF"}]}}

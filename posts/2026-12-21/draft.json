@@ -1,0 +1,82 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_daily_growth:2026-12-21",
+  "lane": "fb_daily_growth",
+  "test_only": false,
+  "scheduled_at": "2026-12-21T09:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "text": "元大高股息（0056）12/18 收盤 44.97 元。手上有它的人，今天打開庫存，單位數和上週五一樣，但這些單位背後的股票已經換了五檔：聯發科、日月光投控、兆豐金、華南金、正新出列，緯穎、祥碩、台塑化、聯茂、神達進來。\n\n0056 追蹤的是臺灣高股息指數，成分股跟著指數的定期審核調整，這次異動在 12/18 收盤後生效。換股是基金依指數處理，持有人的單位數不會因此改變。\n\n會變的是你實際持有的那一籃。出列的五檔裡有兩檔金控，新進的五檔沒有金融股；同一檔 ETF，現在的產業組成已經不是上個月那一份。之後拿它的殖利率或漲跌跟過去比，要記得比的是換股後的組合。指數這次也另設幾個交易日的權重調整過渡期。\n\n0056 每一檔持股的權重和股數增減都在這一頁，這幾天可以回來看新進的五檔排在哪裡；手上是別檔 ETF，把網址裡的代號換掉就能查同一張表：\nhttps://www.wantgoo.com/stock/etf/0056/constituent?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261221",
+  "claims": [
+    {
+      "claim": "臺灣高股息指數納入祥碩、台塑化、聯茂、神達、緯穎",
+      "source": "https://udn.com/news/story/123006/9921716",
+      "quote": "0056追蹤的臺灣高股息指數此次納入祥碩（5269）、台塑化（6505）、聯茂（6213）、神達（3706）、緯穎（6669）"
+    },
+    {
+      "claim": "臺灣高股息指數納入祥碩、台塑化、聯茂、神達、緯穎（第二來源）",
+      "source": "https://tw.stock.yahoo.com/news/12-21%E8%B5%B7-%E8%87%BA%E7%81%A3%E9%AB%98%E8%82%A1%E6%81%AF-%E7%B4%8D%E7%A5%A5%E7%A2%A9%E7%AD%89-%E5%88%AA%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7%E7%AD%89-233800320.html",
+      "quote": "成分股納入：祥碩(5269)、台塑化(6505)、聯茂(6213)、神達(3706)、緯穎(6669)。"
+    },
+    {
+      "claim": "刪除日月光投控、正新、華南金、聯發科、兆豐金",
+      "source": "https://udn.com/news/story/123006/9921716",
+      "quote": "刪除日月光投控（3711）、正新（2105）、華南金（2880）、聯發科（2454）及兆豐金（2886）"
+    },
+    {
+      "claim": "異動於 12/18 收盤後生效",
+      "source": "https://udn.com/news/story/123006/9921716",
+      "quote": "上述成分股異動將於12月18日收盤後生效"
+    },
+    {
+      "claim": "指數另設 5 個交易日權重調整過渡期 12/21–12/28",
+      "source": "https://udn.com/news/story/123006/9921716",
+      "quote": "0056所追蹤指數另設5個交易日的權重調整過渡期，分別為12月21日、22日、23日、24日及28日"
+    },
+    {
+      "claim": "0056 五進五出、12/21 換股（第二來源）",
+      "source": "https://money.udn.com/money/story/5607/9952084",
+      "quote": "元大高股息（0056）五進五出"
+    }
+  ],
+  "sources": [
+    "https://www.wantgoo.com/stock/etf/0056/technical-chart",
+    "https://udn.com/news/story/123006/9921716",
+    "https://tw.stock.yahoo.com/news/12-21%E8%B5%B7-%E8%87%BA%E7%81%A3%E9%AB%98%E8%82%A1%E6%81%AF-%E7%B4%8D%E7%A5%A5%E7%A2%A9%E7%AD%89-%E5%88%AA%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7%E7%AD%89-233800320.html",
+    "https://money.udn.com/money/story/5607/9952084",
+    "https://www.wantgoo.com/stock/etf/0056/constituent"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/etf/0056/technical-chart",
+      "role": "primary",
+      "data_as_of": "2026-12-18"
+    },
+    {
+      "url": "https://udn.com/news/story/123006/9921716",
+      "role": "supporting",
+      "title": "0050、0052、0056換股名單出爐！台塑重返0050 0056剔除聯發科、兆豐金等5檔",
+      "published_at": "2026-12-06T08:24:00+08:00"
+    },
+    {
+      "url": "https://tw.stock.yahoo.com/news/12-21%E8%B5%B7-%E8%87%BA%E7%81%A3%E9%AB%98%E8%82%A1%E6%81%AF-%E7%B4%8D%E7%A5%A5%E7%A2%A9%E7%AD%89-%E5%88%AA%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7%E7%AD%89-233800320.html",
+      "role": "supporting",
+      "title": "12/21起「臺灣高股息」納祥碩等/刪日月光投控等",
+      "published_at": "2026-12-06T17:38:00+08:00"
+    },
+    {
+      "url": "https://money.udn.com/money/story/5607/9952084",
+      "role": "supporting",
+      "title": "重量級 ETF 陸續換股 被動買盤抬轎股投資焦點 祥碩、大成鋼等可留意",
+      "published_at": "2026-12-21T01:02:20+08:00"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.stock.technical.phone",
+    "params": {
+      "code": "0056"
+    },
+    "selection_reason": "0056 手機版技術分析頁，顯示 12/18（換股生效前最後一個交易日）收盤 44.97 元那一列，讓讀者認出主角；文中價格只用這一列"
+  }
+}
