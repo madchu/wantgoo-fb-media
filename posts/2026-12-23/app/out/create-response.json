@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 477971665,
+    "uuid": "4156453238738797800",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-23T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-21T14:21:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "最多人看的股票，和突然變多人看的股票，常常不是同一檔。打開玩股網 App 的「玩股熱度榜」，關注榜排在最前面的是台積電，但它旁邊的熱度變化是負的；同一張榜上，華邦電名次往上跳了好幾名，熱度變化則是明顯的正數。\n\n關注榜的名次排的是有多少人瀏覽這檔股票的頁面，大型權值股本來就常排在前面；右邊的「熱度變化」才看得出關注的人是變多還是變少。所以看這張榜，名次旁的▲▼和熱度變化，比名次本身更有資訊：名次持平、熱度下滑的，是一直都有人在看；名次跳升、熱度大增的，才是這段時間突然被注意到的。想直接找後者，可以切到「升溫榜」，它就是照瀏覽人數的增幅排序。\n\n要提醒的是，熱度只反映玩股網站內的關注度，不代表實際買賣行為，也不代表股價接下來的方向。\n\nApp 裡的位置：股市 › 置頂功能區「玩股熱度榜」 › 關注榜／升溫榜，可再切換股票或 ETF，以及統計區間。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261223_post",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-6321475123368489238.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
