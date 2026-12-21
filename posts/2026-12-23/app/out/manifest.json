@@ -1,0 +1,128 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2026-12-21T06:20:27.491Z",
+  "work_item_id": "fb_app:2026-12-23:post",
+  "draft_sha256": "e0f73a8ad808df90954766d5678d399748d22afc1a057eda5393bc36ea416d7c",
+  "captures": {},
+  "explorer": {
+    "exp_20261221_140707_368": {
+      "tool": "fb-pipeline/explorer-fetch@1",
+      "channel": "C0C3Y04MPUK",
+      "thread_ts": "1797833226.796309",
+      "job_id": "exp_20261221_140707_368",
+      "fetched_at": "2026-12-21T06:20:27.484Z",
+      "status": "done",
+      "app_version": "3.5.2",
+      "logged_in": true,
+      "feature": {
+        "title": "玩股熱度榜：誰最多人看 vs 誰突然變多人看",
+        "member_only": false,
+        "is_new": true
+      },
+      "data_context": {
+        "captured_at": "2026-12-21T14:16:00+08:00",
+        "market_state": "盤後"
+      },
+      "screenshots": [
+        {
+          "file": "01-升溫榜近五日.png",
+          "order": 1,
+          "screen": "玩股熱度榜－升溫榜・股票・近五日",
+          "visible_text": [
+            "玩股熱度榜",
+            "升溫榜",
+            "關注榜",
+            "股票",
+            "ETF",
+            "今日",
+            "近五日",
+            "12/18",
+            "股價/累積漲跌",
+            "熱度增幅",
+            "#1 正達 3149 光電 63.10 +17.94% +198.23%",
+            "#2 系微 6231 資訊服務 260.50 +55.52% +181.43%",
+            "#3 東捷資訊 6697 資訊服務 74.30 +40.45% +170.83%",
+            "#4 創見 2451 半導體 280.50 +28.38% +148.79%",
+            "#5 資拓宏宇 6614 數位雲端 83.90 +50.09% +124.39%",
+            "#6 雷虎 8033 其他 131.50 +20.64% +117.63%",
+            "#7 晉泰 6221 資訊服務 47.70 +15.08% +108.71%",
+            "#8 中磊 5388 通信網路 84.80 +22.54% +101.11%",
+            "#9 瑞祺電通 6416 通信網路 170.00 +40.50% +98.95%",
+            "#10 威剛 3260 半導體 329.50 +28.46% +98.83%",
+            "#11 興富發 38.60（列被畫面底部切到，熱度增幅看不全）"
+          ],
+          "slack_file_id": "F0CU8E56803",
+          "ok": true,
+          "sha256": "24b0e101c20a7e98b9be897a1a852edb6c8e53378bfe2b6919de57f38085cc96",
+          "bytes": 415051,
+          "width": 1206,
+          "height": 2622,
+          "slack_name": "01-升溫榜近五日.png"
+        },
+        {
+          "file": "02-關注榜今日.png",
+          "order": 2,
+          "screen": "玩股熱度榜－關注榜・股票・今日",
+          "visible_text": [
+            "玩股熱度榜",
+            "升溫榜",
+            "關注榜",
+            "股票",
+            "ETF",
+            "今日",
+            "近五日",
+            "12/18",
+            "股價/漲跌",
+            "熱度變化",
+            "#1 持平 台積電 2330 半導體 2,195.00 +3.29% -10.62%",
+            "#2 持平 聯發科 2454 半導體 3,830.00 +5.51% -4.92%",
+            "#3 ▲4 華邦電 2344 半導體 103.50 +1.97% +46.12%",
+            "#4 ▼1 鴻海 2317 其它電子 228.00 +2.47% +4.87%",
+            "#5 ▼1 聯電 2303 半導體 88.60 +3.02% -1.94%",
+            "#6 ▼1 國巨* 2327 電零組 355.00 +2.45% -13.86%",
+            "#7 ▲3 南亞科 2408 半導體 299.50 +3.63% +16.72%",
+            "#8 ▼2 台達電 2308 電零組 1,110.00 +5.71% -11.62%",
+            "#9 ▼1 南亞 1303 塑膠 201.00 +2.03% +2.39%",
+            "#10 ▼1 欣興 3037 電零組 651.00 +2.84% +1.42%",
+            "#11 群創 32.45（列被畫面底部切到）"
+          ],
+          "slack_file_id": "F0CTZ9EUH9V",
+          "ok": true,
+          "sha256": "0be530be1175ec455d518cd62db106a72a24ea96173115dfdd4ba1fef02c5648",
+          "bytes": 398284,
+          "width": 1206,
+          "height": 2622,
+          "slack_name": "02-關注榜今日.png"
+        }
+      ]
+    }
+  },
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "6e667eb049bb8a385f08d07bbfe012960603d2ef2afb29ebbfc13c5357852c65",
+  "image_sha256": "0be530be1175ec455d518cd62db106a72a24ea96173115dfdd4ba1fef02c5648",
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": false,
+    "profiles": [],
+    "data_claims": [],
+    "first_party_links": [
+      "https://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261223_post"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "7bbbeaec4e2cfb398cceb8990d305b568609cb5f9c84c3716a626d428fd5fe50"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_app:2026-12-23:post",
+  "lane": "fb_app",
+  "test_only": false,
+  "scheduled_at": "2026-12-23T09:30:00+08:00",
+  "content_type": "TOOL_FEATURE",
+  "publication_risk": "GREEN",
+  "evidence": [],
+  "visual": {
+    "source": "APP_EXPLORER_CAPTURE",
+    "thread_ts": "1797833226.796309",
+    "job_id": "exp_20261221_140707_368",
+    "screenshot": "02-關注榜今日.png",
+    "selection_reason": "同一張關注榜上同時有名次、名次變動（▲▼）與熱度變化：排最前面的台積電熱度變化為負、華邦電名次上升且熱度變化為正，直接證明「名次和熱度變化要分開看」",
+    "account_check": "NO_ACCOUNT_DETAILS"
+  },
+  "text": "最多人看的股票，和突然變多人看的股票，常常不是同一檔。打開玩股網 App 的「玩股熱度榜」，關注榜排在最前面的是台積電，但它旁邊的熱度變化是負的；同一張榜上，華邦電名次往上跳了好幾名，熱度變化則是明顯的正數。\n\n關注榜的名次排的是有多少人瀏覽這檔股票的頁面，大型權值股本來就常排在前面；右邊的「熱度變化」才看得出關注的人是變多還是變少。所以看這張榜，名次旁的▲▼和熱度變化，比名次本身更有資訊：名次持平、熱度下滑的，是一直都有人在看；名次跳升、熱度大增的，才是這段時間突然被注意到的。想直接找後者，可以切到「升溫榜」，它就是照瀏覽人數的增幅排序。\n\n要提醒的是，熱度只反映玩股網站內的關注度，不代表實際買賣行為，也不代表股價接下來的方向。\n\nApp 裡的位置：股市 › 置頂功能區「玩股熱度榜」 › 關注榜／升溫榜，可再切換股票或 ETF，以及統計區間。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261223_post"
+}
