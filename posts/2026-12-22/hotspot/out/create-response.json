@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 480100511,
+    "uuid": "37950978674017185",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-22T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-22T17:38:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "📉 今天的加權指數，跌了 853 點、約 2.2%，盤面真的一片綠嗎？\n今天的盤後文，用騰落線的漲跌家數，拆解指數和家數為什麼對不上 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/228?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post228",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-13846713530559991287.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
