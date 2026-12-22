@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 479555413,
+    "uuid": "-3823349162538546668",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-22T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-22T08:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "台積電（2330）12/21 收盤 2,195 元，漲幅 3.29%，股價早就回到這一季除息前的價位之上。但手上有台積電的人，這一季的現金股利其實還沒拿到，要到明年一月才發放。\n\n除息那天，股價先扣掉每股股利。扣掉的那一塊沒有消失，而是變成一筆已經確定、還沒入帳的股利。券商 App 的庫存市值和未實現損益，通常不會把這筆錢算進去；所以從除息到發放這段時間，帳上看到的會比你實際擁有的少一塊。\n\n股利發放後是另外匯進銀行帳戶，不會加回庫存。如果你的券商庫存損益只拿成本和現價來算，那裡顯示的報酬率就不含領過的股利。想知道自己這幾年實際賺多少，要把歷次股利另外加回去。\n\n台積電每一次的除息日、發放日、除息前股價和填息天數，都列在這一頁；把網址裡的代號換成你手上那一檔，就能查股利哪天入帳：\nhttps://www.wantgoo.com/stock/2330/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261222",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-8776589412619664129.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
