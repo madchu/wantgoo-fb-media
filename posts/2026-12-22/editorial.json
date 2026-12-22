@@ -1,0 +1,2 @@
+{"schema":"wantgoo.fb_editorial.v1","work_item_id":"fb_daily_growth:2026-12-22","category":"投資觀念、互動與信任","objective":"帶動網站使用（個股除權息頁）","opening":"讀者問題（股價早已回到除息前，但這一季的股利還沒入帳）","visual":"wantgoo.stock.technical.phone code=2330",
+ "learning":{"version":"2026-W52","decisions":[{"id":"P1","adopted":true,"reason":"以讀者最常持有的台積電為主角，結論改變持有人對自己帳上報酬與庫存損益的解讀"},{"id":"P2","adopted":true,"reason":"結尾請讀者在除權息頁查自己那一檔的發放日，換代號即可查"}]}}
