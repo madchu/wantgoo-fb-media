@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 479846703,
+    "uuid": "-6225407213625391404",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-22T19:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-22T13:45:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "同一檔股票，日線看起來還在整理，換成分時 K 線，盤中的量價變化就清楚得多。研究一檔股票時，常常要在不同週期、不同指標之間來回切換，才看得出自己想確認的那件事。\n\n問題是，能切換到哪裡，取決於工具開放了多少。分時 K 線只能看幾種週期、技術指標只能挑其中幾個，研究的方式就會被工具框住：不是想看什麼就看什麼，而是只能看開放的那幾種。\n\n進階會員 vs 免費會員比較表上，「個股指數線圖」這一組跟這件事有關的是：\n・台股線圖分時 K 線：進階會員全開放，免費會員有限制\n・技術指標開放數量：進階會員全開放，免費會員有限制\n・台股走勢圖均價線：進階會員有，免費會員沒有\n・主圖副圖自訂數量：進階會員 6 個，免費會員 4 個\n\n比較實際的用法，是先想清楚自己要確認的是什麼。想看盤中買賣力道，就把分時 K 線和均價線放在一起看；想看趨勢有沒有轉折，就在副圖並排幾個不同性質的指標互相對照。指標是整理價量資訊的工具，不是買賣訊號，每一檔還是要自己看過。\n\n平常只看日線、用的指標固定那一兩個，免費版就夠用。常需要切換週期、比對不同指標的人，進階會員月訂 199 元；年訂 1,990 元，平均每月約 166 元。\n\n看免費版跟進階會員的完整比較：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261222_member\n\n以上為功能說明，不構成投資建議。",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-4457700565078357254.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
