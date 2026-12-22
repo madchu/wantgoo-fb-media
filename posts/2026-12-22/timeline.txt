@@ -1,0 +1,17 @@
+08:01:44 step0 start
+08:01:58 step0 end ok
+08:02:05 step1 start
+08:02:25 step1 end ok; step2 start
+08:03:58 step3 pre-capture start
+08:04:06 step3 pre-capture end
+08:04:32 step3b write start
+08:05:08 step3b write end
+08:05:15 step4 gate start
+08:05:24 step4 gate end
+08:05:34 step5 start
+08:05:38 step5 end
+08:05:41 step6 start
+08:06:08 step6 end created id=479555413
+08:06:45 step7 readback start
+08:06:48 step7 end
+08:06:52 step8 end SCHEDULED
