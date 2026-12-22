@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-22",
+  "date": "2026-12-22",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "a836f97fb18226a8f416e08f88f5ac1b4b7f595d",
+    "id": "hotspot_code_20261222_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/228",
+    "post": "228",
+    "published_at": "2026-12-22 15:52:58",
+    "anon_title": "加權跌853點、欣興跌停，上漲家數卻跟下跌差不多？"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/228?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post228",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post228"
+}
