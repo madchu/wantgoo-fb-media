@@ -1,0 +1,23 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-23:radar",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-23T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/broker-radar/top-performers",
+      "role": "primary",
+      "data_as_of": "2026-12-23"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.radar.watch",
+    "params": {},
+    "selection_reason": "主力券商雷達免費版觀察股（12/15：鑫永洋 6241 富邦台北 +498 張 買超比 63.04%，還有 20 檔），與方案頁、監控規則，對應文中案例、門檻與價格；radar-fresh 確認這檔以前雷達文沒出現過"
+  },
+  "text": "買超比越高，就越值得優先研究嗎？先別急著照數字大小排，買超比會變高，原因有兩種。\n\n12/15 的觀察股是鑫永洋（6241），分點是富邦台北，買超 498 張，買超比 63.04%。也就是說，那一天的成交量裡，有超過一半是這一個分點淨買走的。\n\n這個比例算得出來，靠的是兩個數字：分子是分點的買超，分母是當天的成交量。所以比例變高，可能是分點真的買得比平常多，也可能是那天成交量本來就小，分點不用買很多，占比就上去了。兩種情況在名單上看起來一樣，意思卻差很多。\n\n要分辨是哪一種，打開個股頁對照兩件事：\n▸ 看成交量：那一天的量，跟前面一段時間比，是放大、差不多，還是縮小？\n▸ 看分點自己：富邦台北以前在鑫永洋（6241）的進出，通常是多大的量？這次有沒有明顯超出平常？\n\n量放大、分點也買得比平常多，這個高比例才比較有份量；如果量本來就很小，就要先打個折扣，再往後看幾天，這個分點是繼續淨買進、停手，還是轉為淨賣出。\n\n雷達做的是前面那一步：用過去 6 個月的飆股歷史回測，找出在起漲前後反覆買超的分點，每個交易日盤後盯著它們。單日買超達到 25% 的監控門檻，就列進觀察名單。後面這一步要自己來，所以它是研究名單，不是買賣訊號，每一檔還是要自己看過。\n\n免費版看得到的是大約一週前的一檔，同一天的名單上還有 20 檔；訂閱看的是每天盤後最新的完整名單。\n\n主力券商雷達：月訂 349 元，年訂 3,490 元，訂閱同時享有進階會員的完整權益。\n\n看方案與功能說明：\nhttps://www.wantgoo.com/event/broker-radar?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261223_radar\n\n以上為歷史紀錄與功能說明，不構成投資建議。"
+}
