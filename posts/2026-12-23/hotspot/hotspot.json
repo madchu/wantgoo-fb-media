@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-23",
+  "date": "2026-12-23",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "b3ae0c6a9841c798aaaa6eec0e56785fc8097d8e",
+    "id": "hotspot_code_20261223_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/231",
+    "post": "231",
+    "published_at": "2026-12-23 15:49:33",
+    "anon_title": "台股跌1396點，生技為什麼漲4%？關鍵是藥華藥"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/231?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post231",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post231"
+}
