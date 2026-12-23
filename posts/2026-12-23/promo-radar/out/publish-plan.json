@@ -1,0 +1,13 @@
+{
+  "work_item_id": "fb_promo:2026-12-23:radar",
+  "blogId": "6948585",
+  "date": "2026-12-23T19:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/04e20187c515d3ba60559bfee8e4a75e86c3e9a3/posts/2026-12-23/promo-radar/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/23\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-23T19:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"一檔股票一整天的成交量，有超過一半是同一個券商分點買走的。\\n\\n這是 12/15 的觀察股：鑫永洋（6241）。\\n買的分點是富邦台北，買超 498 張，買超比 63.04%。\\n\\n買超比怎麼看？記一句話就好：數字越高，代表那天買得越集中在這一個分點。\\n\\n看到之後，只要再做一件事：往後看幾天，這個分點還有沒有在買。\\n▸ 還在買：繼續追蹤\\n▸ 停手了：先放著觀察\\n▸ 開始賣：先移出研究名單\\n\\n股票那麼多、分點那麼多，自己一個一個翻太累。主力券商雷達每個交易日盤後幫你整理好，專門盯那些在飆股起漲前後反覆買超的分點，直接列成名單。\\n\\n它是研究名單，不是買賣訊號，每一檔還是要自己看過。\\n\\n免費版看得到的是大約一週前的一檔，同一天的名單上還有 20 檔；訂閱看的是每天盤後最新的完整名單。\\n\\n主力券商雷達：月訂 349 元，年訂 3,490 元，訂閱同時享有進階會員的完整權益。\\n\\n看方案與功能說明：\\nhttps://www.wantgoo.com/event/broker-radar?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261223_radar\\n\\n以上為歷史紀錄與功能說明，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/04e20187c515d3ba60559bfee8e4a75e86c3e9a3/posts/2026-12-23/promo-radar/out/evidence.png",
+  "image_sha256": "cbb18b2f35e027472dcae6c73ce21aca2c7fb67118752a19f677c7522ddee98c",
+  "plan_sha256": "042c1e730efee3cf278084ab1dcc854821225b1e5e48507bf3d7f45d6deedabf",
+  "version": "bb53534f82deb10ca32f8e503c8c8edf097a04a0d4e1269d53df6ef0bcaabf69",
+  "thread_ts": "1798004514.759909",
+  "lock_run": "20261223T055450Z-25324",
+  "claimed_at": "2026-12-23T05:55:02.443Z"
+}
