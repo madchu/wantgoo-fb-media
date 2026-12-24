@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-24:member",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-24T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/event/advanced",
+      "role": "primary",
+      "data_as_of": "2026-12-24"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.event.advanced",
+    "params": {
+      "group": "watchlist"
+    },
+    "selection_reason": "進階會員 vs 免費會員比較表的自選股組（庫存股群組數量 5組30支／1組6支）與方案頁價格，對應本文功能與價格"
+  },
+  "text": "要放三年的股票，和下週可能就賣的股票，很多人全擠在同一組庫存裡看。\n\n因為免費會員的庫存股，就只有 1 組、6 支。\n\n進階會員是 5 組、30 支，長線和短線可以分開放。\n\n今天就可以做一件事：把手上的股票照打算放多久分組。\n▸ 長期持有：放一組\n▸ 波段操作：放一組\n▸ 短線進出：放一組\n\n打開哪一組，就用那一組的標準看，不會拿短線的漲跌去嚇自己的長期持股。\n\n分組是整理工具，不是買賣訊號，每一檔還是要自己看過。\n\n持股不多，免費版就夠用。想分開管理，進階會員月訂 199 元；年訂 1,990 元，平均每月約 166 元。\n\n看免費版和進階會員的完整比較：\nhttps://www.wantgoo.com/event/advanced?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261224_member\n\n以上為功能說明，不構成投資建議。"
+}
