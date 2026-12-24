@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-24",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-24T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/234",
+      "role": "primary",
+      "data_as_of": "2026-12-24"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "234"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "📈 奇鋐昨天跌停，今天漲停，兩天下來還是少了 20 元？\n昨天上市股票有 26 檔收在跌停，它們今天都回到原點了嗎？\n這跟公司好不好沒有關係，純粹是算術，今天的盤後文一步一步算給你看 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/234?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post234"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-24",
+  "date": "2026-12-24",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "84e4ae8ebd621733a92c8c553129b85e001ce207",
+    "id": "hotspot_code_20261224_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/234",
+    "post": "234",
+    "published_at": "2026-12-24 15:47:40",
+    "anon_title": "奇鋐跌停隔天漲停，為什麼還沒回本？26檔跌停股都一樣"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/234?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post234",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post234"
+}
