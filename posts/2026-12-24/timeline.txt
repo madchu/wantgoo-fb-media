@@ -1,0 +1,11 @@
+08:01:59 step0 done
+08:02:31 step1 end ok; step2 topic
+08:02:45 step3 pre-capture start
+08:02:54 step3 pre-capture end
+08:03:33 step3b write start
+08:03:39 step3b write end; step4 gate start
+08:03:54 step4 gate end
+08:04:06 step5 start
+08:04:10 step5 end; step6 start
+08:04:33 step6 end created id=483407697; step7 readback start
+08:05:02 step7 end readback=0; step8
