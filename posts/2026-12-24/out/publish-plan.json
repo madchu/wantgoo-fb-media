@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-24",
+  "blogId": "6948585",
+  "date": "2026-12-24T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/350cece855c6fe78afcdc515e5a92b66e04a6e9a/posts/2026-12-24/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/23\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-24T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"006208 的分割案過關了，持有人不用申請，單位數會自動換算，總價值也不會因為分割改變。比較容易漏看的是另一件事：明年二月中旬，它會先暫停交易幾天。\\n\\n暫停的不只是市場上的買賣，連申購和贖回也一起停。那幾天如果剛好要用錢，手上的 006208 沒辦法換成現金，得等到恢復交易。確切日期和分割倍數還要看投信的正式公告，有資金需求的人，先把這段空檔記進行事曆。\\n\\n還有一點：006208 停下來，它持有的股票不會跟著停。只要台股有開市，台積電這些成分股照樣漲跌，基金淨值也會跟著變動。所以恢復交易那天，價格變低主要是因為拆成更多單位，但裡面也混著停止期間成分股的漲跌，兩件事要分開看。\\n\\n12/23 006208 收盤 196.15 元，跌幅 3.64%。它持有哪些股票、各占多少權重，都在這一頁；停止交易那幾天，可以先從權重大的幾檔看起：\\nhttps://www.wantgoo.com/stock/etf/006208/constituent?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261224\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/350cece855c6fe78afcdc515e5a92b66e04a6e9a/posts/2026-12-24/out/evidence.png",
+  "image_sha256": "7d55a5272a2bbbc5e8822e618d568a3000821c0785b46168a951687946dc86d1",
+  "plan_sha256": "ec5af8c727725c0beb63630407416f0a8b026321d95df13793abd649f7fd0339",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-24T00:04:09.128Z"
+}
