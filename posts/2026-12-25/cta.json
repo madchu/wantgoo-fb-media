@@ -1,0 +1,14 @@
+{
+  "schema": "wantgoo.fb_cta.v2",
+  "policy": "fb_cta_direct",
+  "work_item_id": "fb_daily_growth:2026-12-25",
+  "lane": "fb_daily_growth",
+  "scheduled_at": "2026-12-25T09:30:00+08:00",
+  "target_url": null,
+  "search_term": null,
+  "cta_mode": "none",
+  "reason": "NO_SITE_PURPOSE",
+  "final_url": null,
+  "utm_campaign": null,
+  "utm_content": null
+}

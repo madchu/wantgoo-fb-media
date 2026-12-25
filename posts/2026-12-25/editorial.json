@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2026-12-25",
+ "category": "投資觀念、互動與信任",
+ "objective": "擴大觸及",
+ "opening": "實用結論（昨天成交的股票，下週二才交割）",
+ "visual": "wantgoo.stock.technical.phone code=2330",
+ "learning": {
+  "version": "2026-W52",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以讀者自己的交割帳戶狀態為主角，結論影響連假與年底的資金安排"
+   },
+   {
+    "id": "P2",
+    "adopted": false,
+    "reason": "站內沒有能查個人交割日的承接頁，屬於 P2 反例，不硬塞連結"
+   }
+  ]
+ }
+}

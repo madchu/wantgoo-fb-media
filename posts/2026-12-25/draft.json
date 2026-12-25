@@ -1,0 +1,87 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-25",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-25T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "昨天賣掉股票的人，錢要到下週二才會入帳；昨天買股票的人，交割款也是下週二才扣。中間隔著一整個連假，很容易記錯。\n\n台股是成交後第二個營業日交割，休市日不算。今天行憲紀念日休市，後面接著週末，所以：\n▸ 週三成交的：原本今天交割，順延到下週一\n▸ 週四成交的：下週二交割\n\n以台積電（2330）來說，12/24 收盤 2,120 元，漲幅 2.66%。當天成交的人，庫存或損益可能已經更新，錢卻還沒有真的進出。買的人要在交割日上午十點前，把款項留在交割帳戶裡；連假花錢、轉帳之前，先扣掉這一筆，餘額不足就可能變成違約交割。\n\n下週五元旦又休市，同樣的事會再發生一次。下週三才成交，錢要等到隔週一；想在今年結束前拿到賣股票的錢，最晚得在下週二成交。",
+ "claims": [
+  {
+   "claim": "12/25 行憲紀念日休市，應屆交割順延至次一營業日",
+   "source": "https://www.ctee.com.tw/news/20261211701742-430201",
+   "quote": "集中交易市場休市一日，應屆交割事務順延至次一營業日辦理"
+  },
+  {
+   "claim": "成交後第二個營業日交割",
+   "source": "https://money.udn.com/money/story/6710/9850491",
+   "quote": "也就是股票成交後的第二個營業日，必須完成交割"
+  },
+  {
+   "claim": "投資人交割日上午十點前完成交割，之後取得應收券款",
+   "source": "https://www.twse.com.tw/zh/clearing/clearing/operations.html",
+   "quote": "投資人端：在T+2日上午10時前對證券商完成款券交割"
+  },
+  {
+   "claim": "資金不足可能構成違約交割",
+   "source": "https://money.udn.com/money/story/6710/9850491",
+   "quote": "就可能構成違約交割"
+  },
+  {
+   "claim": "元旦週五休市",
+   "source": "https://www.ctee.com.tw/news/20261211701742-430201",
+   "quote": "因2027年1月1日適逢周五也休市一天"
+  },
+  {
+   "claim": "元旦後首個交易日為週一 1/4",
+   "source": "https://udn.com/news/story/7251/9882387",
+   "quote": "國曆新年首個交易日訂於1月4日"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/stock/2330/technical-chart",
+  "https://www.ctee.com.tw/news/20261211701742-430201",
+  "https://www.twse.com.tw/zh/clearing/clearing/operations.html",
+  "https://money.udn.com/money/story/6710/9850491",
+  "https://udn.com/news/story/7251/9882387"
+ ],
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/stock/2330/technical-chart",
+   "role": "primary",
+   "data_as_of": "2026-12-24"
+  },
+  {
+   "url": "https://www.ctee.com.tw/news/20261211701742-430201",
+   "role": "supporting",
+   "title": "證交所：12／25周五行憲紀念日 台股休市一天",
+   "published_at": "2026-12-11T20:04:00+08:00"
+  },
+  {
+   "url": "https://www.twse.com.tw/zh/clearing/clearing/operations.html",
+   "role": "supporting",
+   "title": "款券交割作業 - TWSE 臺灣證券交易所"
+  },
+  {
+   "url": "https://money.udn.com/money/story/6710/9850491",
+   "role": "supporting",
+   "title": "新聞中的法律／當心違約交割風險",
+   "published_at": "2026-11-02T01:26:46+08:00"
+  },
+  {
+   "url": "https://udn.com/news/story/7251/9882387",
+   "role": "supporting",
+   "title": "台股2027年重要日程看這 金馬年2月1日封關、過年休市九天",
+   "published_at": "2026-11-16T19:34:00+08:00"
+  }
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.stock.technical.phone",
+  "params": {
+   "code": "2330"
+  },
+  "selection_reason": "台積電手機版技術分析頁顯示 12/24 這個最後交易日的收盤與漲幅，是文中交割日例子的成交日與價格依據"
+ }
+}
