@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2026-12-26",
+ "category": "市場數據、熱門話題",
+ "objective": "帶動網站使用（個股每股盈餘頁）",
+ "opening": "讀者問題（台泥買回自家股票，持有人該先看買回後怎麼處理）",
+ "visual": "wantgoo.stock.technical.phone code=1101",
+ "learning": {
+  "version": "2026-W52",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以股東人數多的台泥為主角，結論改變持有人對庫藏股與每股盈餘的解讀"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "結尾請讀者看每股盈餘的季變化，換代號可查自己那一檔"
+   }
+  ]
+ }
+}
