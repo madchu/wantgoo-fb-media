@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-26",
+  "blogId": "6948585",
+  "date": "2026-12-26T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/bad522b604bf6900dd0e903ce38984c5f8f4f388/posts/2026-12-26/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/24\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-26T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"台泥（1101）買回自家股票的期間從這週四開始，當天 12/24 收盤 24.25 元，漲幅 3.41%。手上有台泥的人，比股價更值得先看的是：這批股票買回來之後，公司打算全數註銷。\\n\\n同樣叫庫藏股，買回後怎麼處理，對股東的意義差很多。台泥去年夏天就兩種都做過：一批準備轉讓給員工，這些股票之後還會回到流通；另一批拿去註銷，股數才真的變少。\\n\\n股數變少，公司賺的錢就由比較少的股票來分，每股盈餘會跟著變高。但變高多少？這次就算全部買滿，也不到台泥已發行股數的百分之一，所以在獲利不變的情況下，每股盈餘增加的幅度也不到百分之一。之後如果看到台泥的每股盈餘大幅變動，那不會是這次註銷造成的，要回頭看公司賺了多少。\\n\\n台泥每一季的每股盈餘和年增率都在這一頁，可以看看平常一季的起伏有多大；你手上那一檔也在買回自家股票的話，把網址裡的代號換掉就能查：\\nhttps://www.wantgoo.com/stock/1101/financial-statements/eps?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261226\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/bad522b604bf6900dd0e903ce38984c5f8f4f388/posts/2026-12-26/out/evidence.png",
+  "image_sha256": "8654d0302683eb46dd52ccaa591450e05400270686064911547078eed7da822d",
+  "plan_sha256": "17bc16b7564e71ac5594c36f88fd00b543666a4d788f301a8554c776156577dc",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-26T00:04:38.096Z"
+}
