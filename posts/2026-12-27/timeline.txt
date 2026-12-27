@@ -5,3 +5,5 @@
 2026-12-27T00:04:25Z 3b end; 4 gate start
 2026-12-27T00:04:38Z 4 end
 2026-12-27T00:05:02Z 5 evidence pushed; publish-plan REFUSED (raw.githubusercontent.com 429); BLOCKED; 8 report
+2026-12-27T00:10:30Z user asked in chat to post; resume at 5 publish-plan
+2026-12-27T00:10:58Z 6 created metricool:487506921; 7 readback; 8 report

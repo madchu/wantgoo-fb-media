@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 487506921,
+    "uuid": "3512544223812731760",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-27T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-27T08:10:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "新聞說，今年每位股民平均帳面賺了兩百多萬。如果你打開帳戶完全不是這麼回事，先別急著覺得自己特別不會投資，這個數字本來就不是拿來跟你的帳戶比的。\n\n它的算法是：台股今年增加的總市值，除以開戶數。問題是，增加的市值裡有外資、投信這些法人持有的部分，也有新股上市帶進來的市值，全部除下去，算出來的就不只是一般股民賺的錢。\n\n另一個差別是起點。這個平均從去年底開始算，但很多人的錢是今年中途才陸續放進去的。加權指數 12/24 收 38,040.02 點，離季線 -10.98%，也就是比最近一季的平均收盤價還低一成多。同樣是今年，年初就持有大盤的人，和秋天高點附近才投入的人，帳上可能一個賺、一個賠。\n\n想知道自己今年做得好不好，拿報酬率比，不要拿金額比；而且要從你自己投入的那天算起。加權指數的走勢圖可以往前拉長，找到你開始投入的位置，看大盤從那天到現在漲跌多少，再對照自己的報酬率：\nhttps://www.wantgoo.com/index/0000?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261227",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-6915818100467191695.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
