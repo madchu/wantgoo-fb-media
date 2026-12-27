@@ -1,0 +1,7 @@
+2026-12-27T00:01:45Z step0 start
+2026-12-27T00:01:55Z step0 end
+2026-12-27T00:02:22Z 1 FALLBACK; 2 topic start
+2026-12-27T00:03:37Z 2 topic end; 3 precapture 0000 ok; 3b write
+2026-12-27T00:04:25Z 3b end; 4 gate start
+2026-12-27T00:04:38Z 4 end
+2026-12-27T00:05:02Z 5 evidence pushed; publish-plan REFUSED (raw.githubusercontent.com 429); BLOCKED; 8 report
