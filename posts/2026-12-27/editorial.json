@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2026-12-27",
+ "category": "投資觀念、互動與信任",
+ "objective": "帶動網站使用（加權指數頁）",
+ "opening": "讀者問題（新聞說平均賺兩百多萬，為什麼和我的帳戶對不起來）",
+ "visual": "wantgoo.index.technical code=0000",
+ "learning": {
+  "version": "2026-W52",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "主角是讀者的帳戶報酬，結論改變讀者對帳上報酬的解讀"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "請讀者從自己投入那天起，對照大盤同期漲跌"
+   }
+  ]
+ }
+}
