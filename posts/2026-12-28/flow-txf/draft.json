@@ -1,0 +1,23 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_flow:2026-12-28:txf",
+  "lane": "fb_flow",
+  "test_only": false,
+  "scheduled_at": "2026-12-28T15:52:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
+      "role": "primary",
+      "data_as_of": "2026-12-28"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "taifex.txf.card",
+    "params": {},
+    "selection_reason": "每日法人籌碼圖卡（老闆 2026-12-27）"
+  },
+  "text": "📅 12/28\n台指期貨法人未平倉\n外資：空方 98,632 口\n　增減：▲ 852 口\n投信：多方 98,317 口\n　增減：▼ 300 口\n自營商：空方 3,340 口\n　增減：▼ 669 口\n\n每天的台指期貨法人未平倉，在玩股網這一頁：\nhttps://www.wantgoo.com/futures/institutional-investors/net-open-interest?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261228_txf\n\n資料來源：玩股網。僅供參考，不構成投資建議。"
+}
