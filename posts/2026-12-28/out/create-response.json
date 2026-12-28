@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 489040933,
+    "uuid": "-7786266809430423278",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-28T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-28T08:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "手上有追蹤指數的債券 ETF，賣掉時不用付證交稅。這項免稅原本到這週四就結束，上週立法院三讀，再延長十年。\n\n以 00679B 來說，12/24 收盤 26.29 元，之後要賣，一樣省下千分之一的證交稅。主動式債券 ETF 以前不在免稅範圍，元旦起才首度納入；槓桿型和反向型則不適用。修正條文還要等總統公布。\n\n稅省下來了，但買賣債券 ETF 還有一個不會列在對帳單上的差距：折溢價，也就是市價和淨值差多少。上週三收盤，00679B 的市價比淨值低，差距比千分之一還大一點。用那天收盤價賣掉的人，比淨值少拿的部分，已經超過省下的證交稅。\n\n反過來，市價比淨值高的時候，買的人就是多付了那一段。這個差距每天都在變，有時候幾乎沒有，有時候比稅還多。\n\n00679B 每天的市價、淨值和折溢價都列在這一頁；要賣之前先看一眼，手上是別檔債券 ETF，把網址裡的代號換掉就能查：\nhttps://www.wantgoo.com/stock/etf/00679b/discount-premium?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261228",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-2931687271995404342.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}

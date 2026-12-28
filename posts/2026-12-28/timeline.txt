@@ -1,0 +1,8 @@
+2026-12-28T00:02:02Z step0 setup done
+2026-12-28T00:02:45Z 2 topic start
+2026-12-28T00:03:33Z 2 topic end; 3 precapture 00679B ok; 3b write
+2026-12-28T00:04:28Z 3b end
+2026-12-28T00:04:38Z 4 gate start
+2026-12-28T00:04:47Z 4 end run=0 neg=0
+2026-12-28T00:05:09Z 5 evidence+claim pushed
+2026-12-28T00:05:48Z 6 created metricool:489040933; 7 readback exit=0; 8 report
