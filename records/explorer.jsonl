@@ -128,3 +128,4 @@
 {"event":"BRIEF_POSTED","thread_ts":"1798438033.420759","work_item_id":"fb_app:2026-12-30:post","at":"2026-12-28T06:07:13.464Z"}
 {"event":"PROPOSAL_REPLIED","thread_ts":"1798438033.420759","job_id":"exp_20261228_140713_833","turn":1,"decision":"同意","option":"A","reply_ts":"1798438377.237289","at":"2026-12-28T06:12:57.295Z"}
 {"event":"TRIGGER_DONE","thread_ts":"1798438033.420759","message_ts":"1798438310.772349","outcome":"HANDLED","reason":"已回覆提案：同意 A（融資融券詳細頁）","at":"2026-12-28T06:13:18.952Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1798438033.420759","message_ts":"1798438589.938659","outcome":"SKIPPED","reason":"App 文 Routine 處理","at":"2026-12-28T06:17:32.467Z"}
