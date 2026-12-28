@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2026-12-28",
+ "category": "市場數據、熱門話題",
+ "objective": "帶動網站使用（ETF 淨值及折溢價頁）",
+ "opening": "實用結論（賣債券 ETF 免證交稅，原本這週四到期，已三讀延長）",
+ "visual": "wantgoo.stock.technical.phone code=00679B",
+ "learning": {
+  "version": "2026-W53",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以讀者常持有的債券 ETF 為主角，談賣出時實際拿到多少錢"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "結尾請讀者賣出前查折溢價，換代號可查自己那一檔"
+   }
+  ]
+ }
+}
