@@ -1,0 +1,156 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2026-12-28T06:18:10.032Z",
+  "work_item_id": "fb_app:2026-12-30:post",
+  "draft_sha256": "d109c044b5848c7a523a1ed09dd0d57f3a212461d65c1200ba686a75d02ca0be",
+  "captures": {},
+  "explorer": {
+    "exp_20261228_140713_833": {
+      "tool": "fb-pipeline/explorer-fetch@1",
+      "channel": "C0C3Y04MPUK",
+      "thread_ts": "1798438033.420759",
+      "job_id": "exp_20261228_140713_833",
+      "fetched_at": "2026-12-28T06:18:10.024Z",
+      "status": "done",
+      "app_version": "3.6.0",
+      "logged_in": null,
+      "feature": {
+        "title": "融資融券詳細頁：融資維持率、融資餘額、融券餘額三條線分開看",
+        "member_only": false,
+        "is_new": false
+      },
+      "data_context": {
+        "captured_at": "2026-12-28T14:14:28+08:00",
+        "market_state": "盤後"
+      },
+      "screenshots": [
+        {
+          "file": "01-融資融券圖表模式.png",
+          "order": 1,
+          "screen": "融資融券詳細頁－上市－融資券－圖表模式",
+          "visible_text": [
+            "融資融券",
+            "上市",
+            "上櫃",
+            "融資券",
+            "扣除ETF",
+            "借券賣餘",
+            "加權 2026/12/24 38,040.02 ▲768.89 2.06%",
+            "開 37,460.48 高 38,215.63 低 37,460.48",
+            "49968.92",
+            "34847.88",
+            "51482",
+            "46945",
+            "42408",
+            "37871",
+            "33335",
+            "10-15",
+            "11-10",
+            "12-02",
+            "12-24",
+            "融資維持率(%) 154.46",
+            "209",
+            "190",
+            "170",
+            "150",
+            "131",
+            "融資餘額(億) 4,203.95",
+            "6886",
+            "6121",
+            "5356",
+            "4592",
+            "3827",
+            "融券餘額(張) 240,891",
+            "293K",
+            "258K",
+            "223K",
+            "188K",
+            "153K",
+            "資餘增減(億) 1.65",
+            "210",
+            "31"
+          ],
+          "slack_file_id": "F0D0DJEQW5B",
+          "ok": true,
+          "sha256": "c70b5f19041b51d1689e8cd07ab2097d1cc27c6e0b5c777fd29405074f2595bb",
+          "bytes": 345046,
+          "width": 1206,
+          "height": 2622,
+          "slack_name": "01-融資融券圖表模式.png"
+        },
+        {
+          "file": "02-融資融券列表模式.png",
+          "order": 2,
+          "screen": "融資融券詳細頁－上市－融資券－列表模式（欄位往左滑到最右）",
+          "visible_text": [
+            "融資融券",
+            "上市",
+            "上櫃",
+            "融資券",
+            "扣除ETF",
+            "借券賣餘",
+            "日期",
+            "券餘(張)",
+            "增減",
+            "融資維持率(...",
+            "券資比(%)",
+            "12/24 240,891 15,675 154.46 2.82",
+            "12/23 225,216 15,207 151.70 2.63",
+            "12/22 210,009 17,033 158.99 2.46",
+            "12/21 192,975 4,992 162.55 2.27",
+            "12/18 187,985 1,404 158.77 2.21",
+            "12/17 186,581 17,136 160.62 2.18",
+            "12/16 169,445 -34,175 153.25 1.99",
+            "12/15 203,620 -11,748 146.66 2.4",
+            "12/14 215,368 12,233 149.55 2.54",
+            "12/11 203,135 4,597 150.43 2.39",
+            "12/10 198,538 11,240 161.31 2.32",
+            "12/09 158.67 2.2"
+          ],
+          "slack_file_id": "F0D0CLGGDA7",
+          "ok": true,
+          "sha256": "833ba126816f45f7708c053566d51601bf952f5e4a97344034e98ea63b21275d",
+          "bytes": 316439,
+          "width": 1206,
+          "height": 2622,
+          "slack_name": "02-融資融券列表模式.png"
+        }
+      ]
+    }
+  },
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "36551b707c66e3122fdbf0f81897f6af823aa451ce1cbd68ed96b9e2e914f6a2",
+  "image_sha256": "c70b5f19041b51d1689e8cd07ab2097d1cc27c6e0b5c777fd29405074f2595bb",
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": false,
+    "profiles": [
+      "wantgoo.margin.taiex",
+      "wantgoo.margin.card"
+    ],
+    "data_claims": [
+      "12/24",
+      "4,203.95 億",
+      "240,891 張"
+    ],
+    "first_party_links": [
+      "https://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261230_post"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "af05871553d0ca34c1a4e4af4c17ddfcd34a31e427142d9b4ee9d4abbb3318ee"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_app:2026-12-30:post",
+  "lane": "fb_app",
+  "test_only": false,
+  "scheduled_at": "2026-12-30T09:30:00+08:00",
+  "content_type": "TOOL_FEATURE",
+  "publication_risk": "GREEN",
+  "evidence": [],
+  "visual": {
+    "source": "APP_EXPLORER_CAPTURE",
+    "thread_ts": "1798438033.420759",
+    "job_id": "exp_20261228_140713_833",
+    "screenshot": "01-融資融券圖表模式.png",
+    "selection_reason": "同一畫面有 2026/12/24 的融資餘額(億)與融券餘額(張)兩條線、各自的單位與右側刻度，直接證明「走法不同、單位不同、刻度各自獨立」",
+    "account_check": "NO_ACCOUNT_DETAILS"
+  },
+  "text": "融資和融券常被放在一起看，兩條線的走法卻可能完全不同。以 12/24 的資料為例，玩股網 App 的融資融券圖表上，上市的融資餘額近幾週幾乎走平，融券餘額卻從低點一路往上。\n\n比較這兩條線，最容易看錯的是高低。融資餘額是 4,203.95 億，算的是金額；融券餘額是 240,891 張，算的是張數。單位不同，誰的線比較高、比較陡，不能直接拿來比。\n\n另外要留意右側的刻度。每張圖的刻度各自獨立，而且都不是從零開始，同樣的變化在圖上看起來會更陡。比較穩的看法是先看每條線自己的方向，再切到列表，用逐日的增減數字確認變化有多大。\n\n融券增加也不能直接當成大家都看空，裡面可能有避險或套利的部位。這裡是上市整體的數字，不代表任何一檔股票。\n\nApp 裡的位置：股市 › 台股總覽 › 融資融券，右上角可以切換圖表和列表。\nhttps://www.wantgoo.com/app?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_app_20261230_post"
+}
