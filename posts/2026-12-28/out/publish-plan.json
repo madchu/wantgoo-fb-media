@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-28",
+  "blogId": "6948585",
+  "date": "2026-12-28T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/1f9d521c389901b94bb3c821b42e09e620c17fd4/posts/2026-12-28/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/24\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-28T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"手上有追蹤指數的債券 ETF，賣掉時不用付證交稅。這項免稅原本到這週四就結束，上週立法院三讀，再延長十年。\\n\\n以 00679B 來說，12/24 收盤 26.29 元，之後要賣，一樣省下千分之一的證交稅。主動式債券 ETF 以前不在免稅範圍，元旦起才首度納入；槓桿型和反向型則不適用。修正條文還要等總統公布。\\n\\n稅省下來了，但買賣債券 ETF 還有一個不會列在對帳單上的差距：折溢價，也就是市價和淨值差多少。上週三收盤，00679B 的市價比淨值低，差距比千分之一還大一點。用那天收盤價賣掉的人，比淨值少拿的部分，已經超過省下的證交稅。\\n\\n反過來，市價比淨值高的時候，買的人就是多付了那一段。這個差距每天都在變，有時候幾乎沒有，有時候比稅還多。\\n\\n00679B 每天的市價、淨值和折溢價都列在這一頁；要賣之前先看一眼，手上是別檔債券 ETF，把網址裡的代號換掉就能查：\\nhttps://www.wantgoo.com/stock/etf/00679b/discount-premium?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261228\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/1f9d521c389901b94bb3c821b42e09e620c17fd4/posts/2026-12-28/out/evidence.png",
+  "image_sha256": "abf246c02d5be94b1446b3a0a2a4da48f9b2f9e57a27c20f5b182675f1fae9d5",
+  "plan_sha256": "661ac8657982405bc000023b9da140d024dd9921af7d58a3c655c6594932536c",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-28T00:05:08.101Z"
+}
