@@ -1,0 +1,13 @@
+{
+  "work_item_id": "fb_promo:2026-12-28:radar",
+  "blogId": "6948585",
+  "date": "2026-12-28T19:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/b412c8a091cb5343fb1a9ba3bbba522f5826c2dd/posts/2026-12-28/promo-radar/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/28\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-28T19:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"買超比 34.65%，看起來很大。實際上，這個分點只買超 35 張。\\n\\n這是 12/17 的觀察股：醣聯（4168），買的分點是國泰敦南。\\n\\n同一天名單上還有創見（2451），分點是元大，買超比 45.36%，買超 1,154 張。\\n\\n兩檔的買超比都很高，張數卻差很多。當天成交量小的股票，不用買很多，比例就會衝高。\\n\\n所以看到買超比很高，只要再多看一眼：買超幾張。\\n▸ 比例高、張數也多：排前面，先研究\\n▸ 比例高、張數很少：先放著，看這個分點之後還有沒有在買\\n\\n這兩個數字，主力券商雷達都幫你排在同一列。每個交易日盤後，它會追蹤那些在飆股起漲前後反覆買超的分點，整理成一份名單，不用自己一個一個翻。\\n\\n它是研究名單，不是買賣訊號，每一檔還是要自己看過。\\n\\n免費版看得到的是一週多前的其中幾檔，同一天的名單上還有 46 檔；訂閱看的是每天盤後最新的完整名單。\\n\\n主力券商雷達：月訂 349 元，年訂 3,490 元，訂閱同時享有進階會員的完整權益。\\n\\n看方案與功能說明：\\nhttps://www.wantgoo.com/event/broker-radar?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261228_radar\\n\\n以上為歷史紀錄與功能說明，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/b412c8a091cb5343fb1a9ba3bbba522f5826c2dd/posts/2026-12-28/promo-radar/out/evidence.png",
+  "image_sha256": "a7c7d06d08a9eec0938462f1fb36b322375d3dda8cf2f3d5e9b926bf416b6498",
+  "plan_sha256": "ea1d21d14413eeb6f9b1fb4a3d98f0508855a608c4ec69aa627c3d754e2ac694",
+  "version": "f61537132f696d8f2eb30c665084a5921f1f9dd38b815f16eb8bf6e9b78d07fb",
+  "thread_ts": "1798436569.859989",
+  "lock_run": "20261228T060835Z-14321",
+  "claimed_at": "2026-12-28T06:08:47.036Z"
+}
