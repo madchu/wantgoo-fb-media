@@ -127,3 +127,4 @@
 {"event":"TRIGGER_DONE","thread_ts":"1798178831.284879","message_ts":"1798178881.698859","outcome":"SKIPPED","reason":"App Explorer 任務失敗通知（App 建置失敗），不需回覆","at":"2026-12-25T06:08:46.158Z"}
 {"event":"BRIEF_POSTED","thread_ts":"1798438033.420759","work_item_id":"fb_app:2026-12-30:post","at":"2026-12-28T06:07:13.464Z"}
 {"event":"PROPOSAL_REPLIED","thread_ts":"1798438033.420759","job_id":"exp_20261228_140713_833","turn":1,"decision":"同意","option":"A","reply_ts":"1798438377.237289","at":"2026-12-28T06:12:57.295Z"}
+{"event":"TRIGGER_DONE","thread_ts":"1798438033.420759","message_ts":"1798438310.772349","outcome":"HANDLED","reason":"已回覆提案：同意 A（融資融券詳細頁）","at":"2026-12-28T06:13:18.952Z"}
