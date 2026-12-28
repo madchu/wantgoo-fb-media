@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-28",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-28T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/237",
+      "role": "primary",
+      "data_as_of": "2026-12-28"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "237"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "壞消息明明是別人的，為什麼倒下的是資安股？\n12/28 上市櫃一共有 27 檔跌停，其中 18 檔屬於「資訊服務」或「數位雲端」。\n下次再遇到「新聞很好、股價卻跌」的情況，可以先查哪些地方，文章裡一步一步整理好了 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/237?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post237"
+}

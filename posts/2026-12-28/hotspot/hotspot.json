@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-28",
+  "date": "2026-12-28",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "4a571a020c13a7610ceca7914d2b5442653c3419",
+    "id": "hotspot_code_20261228_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/237",
+    "post": "237",
+    "published_at": null,
+    "anon_title": "大廠連環被駭，中華資安反跌6.5%：27檔跌停有18檔是資服股"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/237?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post237",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post237"
+}
