@@ -1,0 +1,89 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2026-12-29T08:53:31.909Z",
+  "work_item_id": "fb_flow:2026-12-29:fast",
+  "draft_sha256": "89fd0fe6043392188108e6ed9c538eeaec0d796155612fbf3a937468f29323ab",
+  "captures": {
+    "wantgoo.fast.report": {
+      "tool": "fb-pipeline/capture@2",
+      "profile": "wantgoo.fast.report",
+      "work_item_id": "fb_flow:2026-12-29:fast",
+      "url": "https://www.wantgoo.com/newsletter/daily/fast",
+      "final_url": "https://www.wantgoo.com/newsletter/daily/fast",
+      "http_status": 200,
+      "captured_at": "2026-12-29T08:53:25.277Z",
+      "data_as_of": "2026-12-29",
+      "extracted": {
+        "trade_date": "2026年12月29日(二)",
+        "taiex": "38774.44",
+        "inst": "三大法人合計買超 378.42 外資買超 224.44 投信買超 80.55 自營商買超 73.43",
+        "txf": "台指期外資空單增加 3,362 外資淨空單 -101,994 投信淨多單 101,311 自營商淨空單 -4,364"
+      },
+      "checks": [
+        {
+          "selector": ".realtime-item .highcharts-series path",
+          "min": 3,
+          "actual": 21,
+          "pass": true
+        },
+        {
+          "selector": "#institutionalInvestorsAmount > span[data-text]:not([class]), #institutionalInvestorsAmount > span[data-text][class=\"\"]",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "#institutionalInvestorsFutruesOI > span[data-text]:not([class]), #institutionalInvestorsFutruesOI > span[data-text][class=\"\"]",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "page:same-as-exchanges",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        }
+      ],
+      "stable_frames": 3,
+      "selector": "#institutionalInvestorsFutruesOI",
+      "title": "玩股網 WantGoo｜簡單投資，美好生活",
+      "file": "evidence.png",
+      "bytes": 407330,
+      "width": 1170,
+      "height": 1875,
+      "sha256": "0a0225c1f1bd7ff6ebc9df7247ac1258e674138ebb7a667588a11edfeb87867c"
+    }
+  },
+  "explorer": {},
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "1912741fa862375fd8abdf0dcfe6905fd1749577c32ee2e106c3a3047a0db755",
+  "image_sha256": "0a0225c1f1bd7ff6ebc9df7247ac1258e674138ebb7a667588a11edfeb87867c",
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": true,
+    "profiles": [],
+    "data_claims": [
+      "12月29日"
+    ],
+    "first_party_links": [
+      "https://www.wantgoo.com/newsletter/daily/fast?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261229_fast"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "da8bfcd08c623cfb299532667592249806ba97a83c96a9d707a11bbe5a205558"
+  }
+}
