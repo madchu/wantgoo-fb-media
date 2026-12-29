@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-29",
+  "date": "2026-12-29",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "65d2da9ed28a0ba528d0c6c1a264fee4c0980832",
+    "id": "hotspot_code_20261229_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/240",
+    "post": "240",
+    "published_at": null,
+    "anon_title": "台股漲904點，台積電只占不到2成：聯發科一檔就拉了98點"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/240?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post240",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post240"
+}
