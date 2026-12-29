@@ -1,0 +1,93 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2026-12-29",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2026-12-29T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "今年台股賠錢，年底前先賣掉，明年報稅可以少繳一點嗎？不行。賣國內上市、上櫃股票賠的錢，不能拿來抵薪水，也不能抵你領到的股利。\n\n道理其實是對稱的：賣股票賺的錢不課所得稅，賠的錢也就不能拿去扣。所以要不要賣，看的是那檔股票本身，不用為了報稅趕在年底前處理。\n\n股利就不一樣了，帳上是賺是賠，領到就要算所得。以 00919 來說，12/28 收盤 25.97 元，跌幅 0.73%。不管你的成本在這個價位之上還是之下，配息裡屬於股利所得的部分都要報稅；屬於收益平準金和資本利得的部分，目前不用。\n\n比較容易弄錯的是年度。股利算哪一年的所得，原則上看錢哪一天發到你手上，不是看哪一天除息。00919 這個月除息的那筆，明年一月才發放，算明年的所得；去年十二月除息、今年一月領到的那筆，才要算進今年，明年五月一起報。\n\n00919 每一次的除息日、發放日和配息金額都在這一頁，把發放日落在今年的幾筆挑出來，就知道明年報稅要對哪幾筆；手上是別檔 ETF，把網址裡的代號換掉就能查：\nhttps://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261229",
+ "claims": [
+  {
+   "claim": "賣國內上市、上櫃股票虧損不能抵薪資或股利所得",
+   "source": "https://udn.com/news/story/7243/9896482",
+   "quote": "賣出虧損不能拿來抵薪資或股利所得"
+  },
+  {
+   "claim": "賣股票賺的錢不課所得稅，損失也不能扣",
+   "source": "https://udn.com/news/story/7243/9896482",
+   "quote": "證券交易所得停徵所得稅，交易損失也不能自所得額中減除"
+  },
+  {
+   "claim": "所得年度原則上看實際取得的時間",
+   "source": "https://udn.com/news/story/7243/9795412",
+   "quote": "原則上看實際取得的時間"
+  },
+  {
+   "claim": "收益平準金、資本利得不課稅，股利要報稅",
+   "source": "https://tw.stock.yahoo.com/news/%E3%80%902026%E5%A0%B1%E7%A8%85%E6%94%BB%E7%95%A52%E3%80%91etf%E9%85%8D%E6%81%AF%E9%A0%98%E7%9A%8454c%E8%82%A1%E5%88%A9%E6%89%80%E5%BE%97%E8%A6%81%E7%B9%B3%E5%A4%9A%E5%B0%91%E6%89%80%E5%BE%97%E7%A8%85%EF%BC%9F%E5%90%88%E4%BD%B5%E8%A8%88%E7%A8%85%E3%80%81%E5%88%86%E9%9B%A2%E8%AA%B2%E7%A8%85%E6%80%8E%E9%BA%BC%E9%81%B8%EF%BC%9F%E5%AD%98%E8%82%A1%E6%97%8F%E5%BF%85%E7%9C%8B%E7%AF%80%E7%A8%85%E9%87%8D%E9%BB%9E-013100222.html",
+   "quote": "收益平準金屬於資金返還性質，不需課稅"
+  },
+  {
+   "claim": "隔年五月申報",
+   "source": "https://tw.stock.yahoo.com/news/%E3%80%902026%E5%A0%B1%E7%A8%85%E6%94%BB%E7%95%A52%E3%80%91etf%E9%85%8D%E6%81%AF%E9%A0%98%E7%9A%8454c%E8%82%A1%E5%88%A9%E6%89%80%E5%BE%97%E8%A6%81%E7%B9%B3%E5%A4%9A%E5%B0%91%E6%89%80%E5%BE%97%E7%A8%85%EF%BC%9F%E5%90%88%E4%BD%B5%E8%A8%88%E7%A8%85%E3%80%81%E5%88%86%E9%9B%A2%E8%AA%B2%E7%A8%85%E6%80%8E%E9%BA%BC%E9%81%B8%EF%BC%9F%E5%AD%98%E8%82%A1%E6%97%8F%E5%BF%85%E7%9C%8B%E7%AF%80%E7%A8%85%E9%87%8D%E9%BB%9E-013100222.html",
+   "quote": "並於隔年5月辦理申報"
+  },
+  {
+   "claim": "00919 本月除息、明年一月發放；去年十二月除息、今年一月發放",
+   "source": "https://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend",
+   "quote": "2027/01/13"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/stock/etf/00919/technical-chart",
+  "https://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend",
+  "https://udn.com/news/story/7243/9896482",
+  "https://udn.com/news/story/7243/9795412",
+  "https://tw.stock.yahoo.com/news/%E3%80%902026%E5%A0%B1%E7%A8%85%E6%94%BB%E7%95%A52%E3%80%91etf%E9%85%8D%E6%81%AF%E9%A0%98%E7%9A%8454c%E8%82%A1%E5%88%A9%E6%89%80%E5%BE%97%E8%A6%81%E7%B9%B3%E5%A4%9A%E5%B0%91%E6%89%80%E5%BE%97%E7%A8%85%EF%BC%9F%E5%90%88%E4%BD%B5%E8%A8%88%E7%A8%85%E3%80%81%E5%88%86%E9%9B%A2%E8%AA%B2%E7%A8%85%E6%80%8E%E9%BA%BC%E9%81%B8%EF%BC%9F%E5%AD%98%E8%82%A1%E6%97%8F%E5%BF%85%E7%9C%8B%E7%AF%80%E7%A8%85%E9%87%8D%E9%BB%9E-013100222.html",
+  "https://www.ctee.com.tw/news/20261214700857-430403"
+ ],
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/stock/etf/00919/technical-chart",
+   "role": "primary",
+   "data_as_of": "2026-12-28"
+  },
+  {
+   "url": "https://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend",
+   "role": "supporting",
+   "title": "群益台灣精選高息(00919) 歷年股利政策及除權息一覽表 | 玩股網"
+  },
+  {
+   "url": "https://udn.com/news/story/7243/9896482",
+   "role": "supporting",
+   "title": "賣股賠錢能抵稅嗎？台股、美股、未上市櫃股票規則一次看",
+   "published_at": "2026-11-23T15:05:00+08:00"
+  },
+  {
+   "url": "https://udn.com/news/story/7243/9795412",
+   "role": "supporting",
+   "title": "226萬股利全算同一年所得 她不服喊「明明分4年發」仍遭補稅",
+   "published_at": "2026-10-05T12:37:00+08:00"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/%E3%80%902026%E5%A0%B1%E7%A8%85%E6%94%BB%E7%95%A52%E3%80%91etf%E9%85%8D%E6%81%AF%E9%A0%98%E7%9A%8454c%E8%82%A1%E5%88%A9%E6%89%80%E5%BE%97%E8%A6%81%E7%B9%B3%E5%A4%9A%E5%B0%91%E6%89%80%E5%BE%97%E7%A8%85%EF%BC%9F%E5%90%88%E4%BD%B5%E8%A8%88%E7%A8%85%E3%80%81%E5%88%86%E9%9B%A2%E8%AA%B2%E7%A8%85%E6%80%8E%E9%BA%BC%E9%81%B8%EF%BC%9F%E5%AD%98%E8%82%A1%E6%97%8F%E5%BF%85%E7%9C%8B%E7%AF%80%E7%A8%85%E9%87%8D%E9%BB%9E-013100222.html",
+   "role": "supporting",
+   "title": "【2026報稅攻略2】ETF配息領的54C股利所得要繳多少所得稅？"
+  },
+  {
+   "url": "https://www.ctee.com.tw/news/20261214700857-430403",
+   "role": "supporting",
+   "title": "台股ETF除息壓軸秀！00918、00919、00981A殖利率、最後買進日、入帳日行事曆全攻略",
+   "published_at": "2026-12-14T11:14:00+08:00"
+  }
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.stock.technical.phone",
+  "params": {
+   "code": "00919"
+  },
+  "selection_reason": "00919 手機版技術分析頁，顯示 12/28 收盤；文中價格只用這一列"
+ }
+}

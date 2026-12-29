@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2026-12-29",
+ "category": "投資觀念、互動與信任",
+ "objective": "帶動網站使用（ETF 歷年股利頁）",
+ "opening": "讀者問題（年底前認賠能不能少繳稅）",
+ "visual": "wantgoo.stock.technical.phone code=00919",
+ "learning": {
+  "version": "2026-W53",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以讀者常持有的 00919 為例，談賣股虧損與股利所得怎麼報稅"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "結尾請讀者挑出發放日在今年的配息，換代號可查自己那一檔 ETF"
+   }
+  ]
+ }
+}
