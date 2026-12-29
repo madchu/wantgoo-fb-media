@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 491112670,
+    "uuid": "-847609511685502881",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-29T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-29T08:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "今年台股賠錢，年底前先賣掉，明年報稅可以少繳一點嗎？不行。賣國內上市、上櫃股票賠的錢，不能拿來抵薪水，也不能抵你領到的股利。\n\n道理其實是對稱的：賣股票賺的錢不課所得稅，賠的錢也就不能拿去扣。所以要不要賣，看的是那檔股票本身，不用為了報稅趕在年底前處理。\n\n股利就不一樣了，帳上是賺是賠，領到就要算所得。以 00919 來說，12/28 收盤 25.97 元，跌幅 0.73%。不管你的成本在這個價位之上還是之下，配息裡屬於股利所得的部分都要報稅；屬於收益平準金和資本利得的部分，目前不用。\n\n比較容易弄錯的是年度。股利算哪一年的所得，原則上看錢哪一天發到你手上，不是看哪一天除息。00919 這個月除息的那筆，明年一月才發放，算明年的所得；去年十二月除息、今年一月領到的那筆，才要算進今年，明年五月一起報。\n\n00919 每一次的除息日、發放日和配息金額都在這一頁，把發放日落在今年的幾筆挑出來，就知道明年報稅要對哪幾筆；手上是別檔 ETF，把網址裡的代號換掉就能查：\nhttps://www.wantgoo.com/stock/etf/00919/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261229",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-11532897973414598870.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}

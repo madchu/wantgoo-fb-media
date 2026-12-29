@@ -1,0 +1,8 @@
+00:01:47 setup start
+00:02:03 setup end
+00:02:16 topic start
+00:04:43 topic end / write start
+00:04:57 write end / gate start
+00:05:07 gate end
+00:05:16 schedule start
+00:05:47 schedule + readback end
