@@ -1,0 +1,14 @@
+{
+  "schema": "wantgoo.fb_cta.v2",
+  "policy": "fb_cta_direct",
+  "work_item_id": "fb_flow:2026-12-29:inst",
+  "lane": "fb_flow",
+  "scheduled_at": "2026-12-29T15:13:00+08:00",
+  "target_url": "https://www.wantgoo.com/stock/institutional-investors/three-trade-for-trading-amount",
+  "search_term": null,
+  "cta_mode": "direct_utm",
+  "reason": "DIRECT_DEFAULT",
+  "final_url": "https://www.wantgoo.com/stock/institutional-investors/three-trade-for-trading-amount?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261229_inst",
+  "utm_campaign": "fb_cta_direct",
+  "utm_content": "fb_flow_20261229_inst"
+}
