@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-29",
+  "read_at": "2026-12-29T09:38:09.835Z",
+  "matches": 1,
+  "status": "SCHEDULED",
+  "provider_status": "PENDING",
+  "provider_id": "metricool:491725448",
+  "public_url": null,
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": null
+  },
+  "ok": true
+}
