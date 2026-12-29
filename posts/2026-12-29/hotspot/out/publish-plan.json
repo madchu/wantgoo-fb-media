@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-29",
+  "blogId": "6948585",
+  "date": "2026-12-29T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/a72fc1e6fc1d514b1bef4db77c403556b936324e/posts/2026-12-29/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/29\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-29T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"說到今天的大盤，台積電只漲了 20 元，那這 904 點是誰拉上來的？\\n文章把每一檔上市股票的漲跌換算成大盤點數，看看是哪些股票在出力。\\n最後還教一個收盤後自己就能算的方法，下次大盤大漲時可以拿來用 👇\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/240?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post240\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/a72fc1e6fc1d514b1bef4db77c403556b936324e/posts/2026-12-29/hotspot/out/evidence.png",
+  "image_sha256": "7d72dcc7b204e00c8bbab9ae8619768e73ec08bafa79ac7953daf0461e4fcdaa",
+  "plan_sha256": "73a350924093861b213ecb6cc596bb9192201b60248ade8a0b951a7f0ba0e45c",
+  "claimed_at": "2026-12-29T09:37:44.561Z"
+}
