@@ -1,0 +1,89 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2026-12-30T09:02:13.342Z",
+  "work_item_id": "fb_flow:2026-12-30:fast",
+  "draft_sha256": "dbecba38eb102e0a2e6700f9d61761136e8094e62ee663ccd8c527b4abc56a8f",
+  "captures": {},
+  "explorer": {},
+  "capture_failures": [
+    {
+      "profile": "wantgoo.fast.report",
+      "code": "PAGE_NOT_CURRENT",
+      "message": "玩股速報 台指期 did not read: ",
+      "details": {
+        "checks": [
+          {
+            "selector": ".realtime-item .highcharts-series path",
+            "min": 3,
+            "actual": 7,
+            "pass": true
+          },
+          {
+            "selector": "#institutionalInvestorsAmount > span[data-text]:not([class]), #institutionalInvestorsAmount > span[data-text][class=\"\"]",
+            "min": 1,
+            "actual": 1,
+            "pass": true
+          },
+          {
+            "selector": "#institutionalInvestorsFutruesOI > span[data-text]:not([class]), #institutionalInvestorsFutruesOI > span[data-text][class=\"\"]",
+            "min": 1,
+            "actual": 1,
+            "pass": true
+          },
+          {
+            "selector": "page:same-as-exchanges",
+            "min": 1,
+            "actual": 0,
+            "pass": false
+          }
+        ],
+        "diagnostics": {
+          "bad_responses": [],
+          "failed_requests": [],
+          "console_errors": [],
+          "final_url": "https://www.wantgoo.com/newsletter/daily/fast",
+          "title": "玩股網 WantGoo｜簡單投資，美好生活"
+        },
+        "failure_screenshot": "evidence.failure.png"
+      }
+    }
+  ],
+  "decision": "BLOCKED",
+  "block_class": "BLOCKED_ASSET_POLICY",
+  "reasons": [
+    {
+      "code": "CAPTURE_FAILED",
+      "message": "wantgoo.fast.report: PAGE_NOT_CURRENT 玩股速報 台指期 did not read: "
+    },
+    {
+      "code": "TRUSTED_CAPTURE_MISSING",
+      "message": "no capture of wantgoo.fast.report from the executor in this run"
+    }
+  ],
+  "publish_target": null,
+  "approval_version": null,
+  "image_sha256": null,
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": true,
+    "profiles": [],
+    "data_claims": [
+      "12月30日"
+    ],
+    "first_party_links": [
+      "https://www.wantgoo.com/newsletter/daily/fast?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261230_fast"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "c6e4f29d6e24bb2c9e4d0bf840a0838a321b1d340850093c84655237d428c3ee"
+  }
+}
