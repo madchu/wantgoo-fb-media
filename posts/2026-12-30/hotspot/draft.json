@@ -1,0 +1,25 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_hotspot:2026-12-30",
+  "lane": "fb_hotspot",
+  "test_only": false,
+  "scheduled_at": "2026-12-30T18:30:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/blog/8490/post/243",
+      "role": "primary",
+      "data_as_of": "2026-12-30"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.blog.post",
+    "params": {
+      "post": "243"
+    },
+    "selection_reason": "熱點導讀：當天盤後文標題與第一張圖，4:5（老闆 2026-12-09）"
+  },
+  "text": "12/30 下午一點整，大盤只漲了不到 3 點。沒想到十五分鐘後再看，漲幅已經超過 300 點，這一段是誰在推？\n文章把「整天誰貢獻最多」和「最後那一段誰在推」分開來算，答案可以不同。\n最後還教一個花一分鐘就能算的方法，下次指數漲、自己的股票卻沒動，可以拿來用 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/243?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post243"
+}
