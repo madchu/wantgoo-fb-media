@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_flow:2026-12-30:txf",
+  "blogId": "6948585",
+  "date": "2026-12-30T15:25:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/e41e2ff1466c8b4bfd74c04df50ebdeaf96ef63e/posts/2026-12-30/flow-txf/out/evidence.png\"],\"mediaAltText\":[\"台指期貨法人未平倉圖卡，資料日期 2026/12/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-30T15:25:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"📅 12/30\\n台指期貨法人未平倉\\n外資：空方 104,552 口\\n　增減：▼ 2,558 口\\n投信：多方 100,671 口\\n　增減：▼ 640 口\\n自營商：空方 3,416 口\\n　增減：▲ 948 口\\n\\n每天的台指期貨法人未平倉，在玩股網這一頁：\\nhttps://www.wantgoo.com/futures/institutional-investors/net-open-interest?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261230_txf\\n\\n資料來源：臺灣期貨交易所。僅供參考，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/e41e2ff1466c8b4bfd74c04df50ebdeaf96ef63e/posts/2026-12-30/flow-txf/out/evidence.png",
+  "image_sha256": "a1f1a9258051f277fde353b481e42489a72700cfb7fcaaea0b1b5052211445f4",
+  "plan_sha256": "71cde427e010cf5cbb9c8f9d4fa02a6eb4adbb9180ae0a37b498cc804b1e37a3",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-30T07:04:56.624Z"
+}
