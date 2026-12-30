@@ -1,0 +1,50 @@
+{
+  "tool": "fb-pipeline/capture@2",
+  "profile": "wantgoo.fast.report",
+  "work_item_id": "fb_flow:2026-12-30:fast",
+  "url": "https://www.wantgoo.com/newsletter/daily/fast",
+  "final_url": "https://www.wantgoo.com/newsletter/daily/fast",
+  "http_status": 200,
+  "captured_at": "2026-12-30T09:12:27.794Z",
+  "data_as_of": "2026-12-30",
+  "extracted": {
+    "trade_date": "2026年12月30日(三)",
+    "taiex": "39075.91",
+    "inst": "三大法人合計賣超 -85.44 外資賣超 -164.41 投信買超 14.92 自營商買超 64.05",
+    "txf": "台指期外資空單增加 2,558 外資淨空單 -104,552 投信淨多單 100,671 自營商淨空單 -3,416"
+  },
+  "checks": [
+    {
+      "selector": ".realtime-item .highcharts-series path",
+      "min": 3,
+      "actual": 7,
+      "pass": true
+    },
+    {
+      "selector": "#institutionalInvestorsAmount > span[data-text]:not([class]), #institutionalInvestorsAmount > span[data-text][class=\"\"]",
+      "min": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "selector": "#institutionalInvestorsFutruesOI > span[data-text]:not([class]), #institutionalInvestorsFutruesOI > span[data-text][class=\"\"]",
+      "min": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "selector": "page:same-as-exchanges",
+      "min": 1,
+      "actual": 1,
+      "pass": true
+    }
+  ],
+  "stable_frames": 3,
+  "selector": "#institutionalInvestorsFutruesOI",
+  "title": "玩股網 WantGoo｜簡單投資，美好生活",
+  "file": "evidence.png",
+  "bytes": 416233,
+  "width": 1170,
+  "height": 1875,
+  "sha256": "c4032961af6a8e8d15b9b46a981bb5adbb9521d19fcb19d7082ae366d379d6f7"
+}

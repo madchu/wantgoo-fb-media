@@ -1,68 +1,68 @@
 {
   "schema": "wantgoo.fb_manifest.v1",
-  "generated_at": "2026-12-30T09:02:13.342Z",
+  "generated_at": "2026-12-30T09:12:30.510Z",
   "work_item_id": "fb_flow:2026-12-30:fast",
-  "draft_sha256": "dbecba38eb102e0a2e6700f9d61761136e8094e62ee663ccd8c527b4abc56a8f",
-  "captures": {},
-  "explorer": {},
-  "capture_failures": [
-    {
+  "draft_sha256": "2740c38aab00726e1563851fd101f61b083a5927f9f32df797e41607d7e08393",
+  "captures": {
+    "wantgoo.fast.report": {
+      "tool": "fb-pipeline/capture@2",
       "profile": "wantgoo.fast.report",
-      "code": "PAGE_NOT_CURRENT",
-      "message": "玩股速報 台指期 did not read: ",
-      "details": {
-        "checks": [
-          {
-            "selector": ".realtime-item .highcharts-series path",
-            "min": 3,
-            "actual": 7,
-            "pass": true
-          },
-          {
-            "selector": "#institutionalInvestorsAmount > span[data-text]:not([class]), #institutionalInvestorsAmount > span[data-text][class=\"\"]",
-            "min": 1,
-            "actual": 1,
-            "pass": true
-          },
-          {
-            "selector": "#institutionalInvestorsFutruesOI > span[data-text]:not([class]), #institutionalInvestorsFutruesOI > span[data-text][class=\"\"]",
-            "min": 1,
-            "actual": 1,
-            "pass": true
-          },
-          {
-            "selector": "page:same-as-exchanges",
-            "min": 1,
-            "actual": 0,
-            "pass": false
-          }
-        ],
-        "diagnostics": {
-          "bad_responses": [],
-          "failed_requests": [],
-          "console_errors": [],
-          "final_url": "https://www.wantgoo.com/newsletter/daily/fast",
-          "title": "玩股網 WantGoo｜簡單投資，美好生活"
+      "work_item_id": "fb_flow:2026-12-30:fast",
+      "url": "https://www.wantgoo.com/newsletter/daily/fast",
+      "final_url": "https://www.wantgoo.com/newsletter/daily/fast",
+      "http_status": 200,
+      "captured_at": "2026-12-30T09:12:27.794Z",
+      "data_as_of": "2026-12-30",
+      "extracted": {
+        "trade_date": "2026年12月30日(三)",
+        "taiex": "39075.91",
+        "inst": "三大法人合計賣超 -85.44 外資賣超 -164.41 投信買超 14.92 自營商買超 64.05",
+        "txf": "台指期外資空單增加 2,558 外資淨空單 -104,552 投信淨多單 100,671 自營商淨空單 -3,416"
+      },
+      "checks": [
+        {
+          "selector": ".realtime-item .highcharts-series path",
+          "min": 3,
+          "actual": 7,
+          "pass": true
         },
-        "failure_screenshot": "evidence.failure.png"
-      }
+        {
+          "selector": "#institutionalInvestorsAmount > span[data-text]:not([class]), #institutionalInvestorsAmount > span[data-text][class=\"\"]",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "#institutionalInvestorsFutruesOI > span[data-text]:not([class]), #institutionalInvestorsFutruesOI > span[data-text][class=\"\"]",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "page:same-as-exchanges",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        }
+      ],
+      "stable_frames": 3,
+      "selector": "#institutionalInvestorsFutruesOI",
+      "title": "玩股網 WantGoo｜簡單投資，美好生活",
+      "file": "evidence.png",
+      "bytes": 416233,
+      "width": 1170,
+      "height": 1875,
+      "sha256": "c4032961af6a8e8d15b9b46a981bb5adbb9521d19fcb19d7082ae366d379d6f7"
     }
-  ],
-  "decision": "BLOCKED",
-  "block_class": "BLOCKED_ASSET_POLICY",
-  "reasons": [
-    {
-      "code": "CAPTURE_FAILED",
-      "message": "wantgoo.fast.report: PAGE_NOT_CURRENT 玩股速報 台指期 did not read: "
-    },
-    {
-      "code": "TRUSTED_CAPTURE_MISSING",
-      "message": "no capture of wantgoo.fast.report from the executor in this run"
-    }
-  ],
-  "publish_target": null,
-  "approval_version": null,
-  "image_sha256": null,
+  },
+  "explorer": {},
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "e550fb739186a4f7108fe35acb42bc7285faa5f7d0f93220fa2abc9d15684a98",
+  "image_sha256": "c4032961af6a8e8d15b9b46a981bb5adbb9521d19fcb19d7082ae366d379d6f7",
   "effective_risk": "GREEN",
   "live_requirements": [],
   "classification": {
@@ -84,6 +84,6 @@
   "cta": {
     "required": true,
     "cta_mode": "direct_utm",
-    "record_sha256": "c6e4f29d6e24bb2c9e4d0bf840a0838a321b1d340850093c84655237d428c3ee"
+    "record_sha256": "6334f8236e5c2b22c12860c788352a601fb2006429215dd7f449728546e51ba1"
   }
 }
