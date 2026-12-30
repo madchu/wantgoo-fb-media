@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 493738584,
+    "uuid": "364782244967039062",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-30T17:19:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-30T17:12:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "玩股速報\n專注三分鐘 ‧ 掌握財富潮\n2026年12月30日(三) 盤後發佈\n\n欸，下班花 3 分鐘看一眼，把今天的台股走勢與外資動向一次帶走！\nhttps://www.wantgoo.com/newsletter/daily/fast?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261230_fast\n\n圖中為當日盤後公布的數字，之後可能更新。僅供參考，不構成投資建議。",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-10941103505766527752.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
