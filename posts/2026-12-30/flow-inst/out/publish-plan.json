@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_flow:2026-12-30:inst",
+  "blogId": "6948585",
+  "date": "2026-12-30T15:09:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/0183d4c9f1666dbf8251db41f7fec062fa6e8605/posts/2026-12-30/flow-inst/out/evidence.png\"],\"mediaAltText\":[\"三大法人買賣超圖卡，資料日期 2026/12/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-30T15:09:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"📅 12/30\\n三大法人買賣超\\n外資：賣超 164.41 億\\n投信：買超 14.92 億\\n自營商：買超 64.05 億\\n合計：賣超 85.44 億\\n\\n每天的三大法人買賣金額，在玩股網這一頁：\\nhttps://www.wantgoo.com/stock/institutional-investors/three-trade-for-trading-amount?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261230_inst\\n\\n資料來源：臺灣證券交易所，當日盤後公布的數字之後可能更新。僅供參考，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/0183d4c9f1666dbf8251db41f7fec062fa6e8605/posts/2026-12-30/flow-inst/out/evidence.png",
+  "image_sha256": "431a0ac6e9325d38da7ab5cc38358910d7a0bfc9f5a2dc53226f3c3c4b909ad0",
+  "plan_sha256": "a3a2685329358683e28685d939380038d7a3aed4f002abf6af57e0b0a84260a9",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-30T07:04:16.441Z"
+}
