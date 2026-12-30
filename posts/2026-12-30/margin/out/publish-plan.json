@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_margin:2026-12-30",
+  "blogId": "6948585",
+  "date": "2026-12-30T21:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/47be05fa996364660ed4555f57098ae076a40602/posts/2026-12-30/margin/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-30T21:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/30 上市融資餘額 4,202.69 億，較前一交易日增加 17.46 億；扣除 ETF 後為 3,903.25 億，增加 16.35 億。\\n融資維持率：全體上市 159.43%，上升 0.40 個百分點；扣除 ETF 為 149.19%，上升 0.61 個百分點。\\n加權指數收 39,075.91，漲 0.78%。\\n\\n每天的融資餘額與維持率，在玩股網這一頁：\\nhttps://www.wantgoo.com/stock/margin-trading/market-price/taiex?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_margin_20261230\\n\\n資料來源：玩股網資券進出行情，僅供參考，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/47be05fa996364660ed4555f57098ae076a40602/posts/2026-12-30/margin/out/evidence.png",
+  "image_sha256": "63438997f0c6032a9578fedb4f236ee57636c08277657b83f24e5dafeca1adef",
+  "plan_sha256": "cf0a5828831d6ec37eb42338a17d5bedf8c0e1e4c64431ef52d78e81bfec9900",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-30T12:50:05.678Z"
+}
