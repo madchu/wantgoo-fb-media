@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 493771542,
+    "uuid": "-9127726025105584746",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-30T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-30T17:37:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "12/30 下午一點整，大盤只漲了不到 3 點。沒想到十五分鐘後再看，漲幅已經超過 300 點，這一段是誰在推？\n文章把「整天誰貢獻最多」和「最後那一段誰在推」分開來算，答案可以不同。\n最後還教一個花一分鐘就能算的方法，下次指數漲、自己的股票卻沒動，可以拿來用 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/243?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post243",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-7930221830541710533.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
