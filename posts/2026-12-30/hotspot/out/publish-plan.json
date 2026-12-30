@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-30",
+  "blogId": "6948585",
+  "date": "2026-12-30T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/0b1bfe2afe587baca8fcb2eec0d0cb3560418aad/posts/2026-12-30/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-30T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"12/30 下午一點整，大盤只漲了不到 3 點。沒想到十五分鐘後再看，漲幅已經超過 300 點，這一段是誰在推？\\n文章把「整天誰貢獻最多」和「最後那一段誰在推」分開來算，答案可以不同。\\n最後還教一個花一分鐘就能算的方法，下次指數漲、自己的股票卻沒動，可以拿來用 👇\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/243?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post243\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/0b1bfe2afe587baca8fcb2eec0d0cb3560418aad/posts/2026-12-30/hotspot/out/evidence.png",
+  "image_sha256": "5516a4ecd369d02337109db25e37cdeb8ec9d1b61f5752c02e7ec4684cc8effc",
+  "plan_sha256": "e621793e80b3bda659a7966c696c0923a2de10fa13f447ae2ba243cd9deebc5e",
+  "claimed_at": "2026-12-30T09:37:46.481Z"
+}
