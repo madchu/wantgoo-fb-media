@@ -1,1 +1,4 @@
 {"at":"20:33:41","twse":"NOT_READY","exit":null,"data_as_of":null,"code":null,"message":null}
+{"at":"20:38:49","twse":"NOT_READY","exit":null,"data_as_of":null,"code":null,"message":null}
+{"at":"20:43:53","twse":"READY","exit":3,"data_as_of":null,"code":"CONTENT_MISSING","message":"margin card: the two pages list different days (12/30 vs 12/29) (rows read: 20 all, 20 excluding ETFs)"}
+{"at":"20:49:03","twse":"READY","exit":0,"data_as_of":"2026-12-30","code":null,"message":null}
