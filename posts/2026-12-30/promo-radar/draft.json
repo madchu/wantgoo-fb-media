@@ -1,0 +1,23 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_promo:2026-12-30:radar",
+  "lane": "fb_promo",
+  "test_only": false,
+  "scheduled_at": "2026-12-30T19:30:00+08:00",
+  "content_type": "PRODUCT_CLAIM",
+  "publication_risk": "YELLOW",
+  "evidence": [
+    {
+      "url": "https://www.wantgoo.com/stock/broker-radar/top-performers",
+      "role": "primary",
+      "data_as_of": "2026-12-30"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "wantgoo.radar.watch",
+    "params": {},
+    "selection_reason": "免費版 12/22 觀察股的真實截圖，呈現文中光寶科的分點、買超張數與買超比"
+  },
+  "text": "有一個券商分點，一天就買超光寶科 6,193 張。\n\n只看三大法人買賣超，你不會知道是哪一個分點買的。\n\n這是 12/22 的觀察股：光寶科（2301）。\n買的分點是統一，買超比 44.13%。\n\n三大法人的表，告訴你外資、投信、自營商各買賣多少。分點的資料，告訴你單子是從哪一家券商下的。兩張表看的是不同的事。\n\n所以下次看到一檔股票突然有人大買，多做一件事：查是哪個分點買的，把名字記下來，過幾天再看它一次。\n▸ 還在買：繼續追蹤\n▸ 停手了：先放著觀察\n▸ 開始賣：移出研究名單\n\n不想每天自己翻分點，主力券商雷達每個交易日盤後會幫你整理。它追蹤那些在飆股起漲前後反覆買超的分點，股票和分點直接列在同一列。\n\n它是研究名單，不是買賣訊號，每一檔還是要自己看過。\n\n免費版看得到的是大約一週前的一檔，同一天的名單上還有 29 檔；訂閱看的是每天盤後最新的完整名單。\n\n主力券商雷達：月訂 349 元，年訂 3,490 元，訂閱同時享有進階會員的完整權益。\n\n看方案與功能說明：\nhttps://www.wantgoo.com/event/broker-radar?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_promo_20261230_radar\n\n以上為歷史紀錄與功能說明，不構成投資建議。"
+}
