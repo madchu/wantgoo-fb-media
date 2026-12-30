@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_flow:2026-12-30:fast",
+  "blogId": "6948585",
+  "date": "2026-12-30T17:19:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/1339c88e885392715f86265e35678a10ac1957a4/posts/2026-12-30/flow-fast/out/evidence.png\"],\"mediaAltText\":[\"玩股速報頁截圖：大盤、三大法人買賣超與台指期法人未平倉，資料日期 2026/12/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-30T17:19:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"玩股速報\\n專注三分鐘 ‧ 掌握財富潮\\n2026年12月30日(三) 盤後發佈\\n\\n欸，下班花 3 分鐘看一眼，把今天的台股走勢與外資動向一次帶走！\\nhttps://www.wantgoo.com/newsletter/daily/fast?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261230_fast\\n\\n圖中為當日盤後公布的數字，之後可能更新。僅供參考，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/1339c88e885392715f86265e35678a10ac1957a4/posts/2026-12-30/flow-fast/out/evidence.png",
+  "image_sha256": "c4032961af6a8e8d15b9b46a981bb5adbb9521d19fcb19d7082ae366d379d6f7",
+  "plan_sha256": "fd74ae04be980e3a1e790ec8fdfc66d054ec41f0a23042766495559dc9a8663e",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-30T09:12:32.873Z"
+}
