@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 493598004,
+    "uuid": "-758663947344920494",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-30T15:25:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-30T15:05:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "📅 12/30\n台指期貨法人未平倉\n外資：空方 104,552 口\n　增減：▼ 2,558 口\n投信：多方 100,671 口\n　增減：▼ 640 口\n自營商：空方 3,416 口\n　增減：▲ 948 口\n\n每天的台指期貨法人未平倉，在玩股網這一頁：\nhttps://www.wantgoo.com/futures/institutional-investors/net-open-interest?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261230_txf\n\n資料來源：臺灣期貨交易所。僅供參考，不構成投資建議。",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-144501455142455756.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
