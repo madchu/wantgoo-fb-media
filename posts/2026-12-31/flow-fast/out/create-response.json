@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 495765084,
+    "uuid": "-2182077221159547911",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-31T17:00:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-31T16:53:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "玩股速報｜2026年12月31日(四)\n今天三大法人各買了哪些股票？外資買最多的是台新新光金，投信是元大金。\n你手上的有沒有在裡面？賣超名單和第 6～10 名在這一頁：\nhttps://www.wantgoo.com/newsletter/daily/fast?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261231_fast\n買超張數是當日盤後資料，不構成投資建議。",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-7491246973035534039.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}

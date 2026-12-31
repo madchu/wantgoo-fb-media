@@ -1,0 +1,16 @@
+{
+  "work_item_id": "fb_flow:2026-12-31:fast",
+  "read_at": "2026-12-31T08:53:51.300Z",
+  "matches": 1,
+  "status": "SCHEDULED",
+  "provider_status": "PENDING",
+  "provider_id": "metricool:495765084",
+  "public_url": null,
+  "checks": {
+    "text": true,
+    "time": true,
+    "media": true,
+    "permalink": null
+  },
+  "ok": true
+}
