@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2026-12-31",
+ "category": "投資觀念、互動與信任",
+ "objective": "帶動網站使用（ETF 歷年股利頁）",
+ "opening": "實用結論（看到年化配息率先確認是不是乘以四）",
+ "visual": "wantgoo.stock.technical.phone code=0056",
+ "learning": {
+  "version": "2026-W53",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以讀者常持有的 0056 為主角，改變讀者對年化配息率的解讀"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "結尾請讀者把最近四筆配息加起來自己算一次，換代號可查自己那一檔"
+   }
+  ]
+ }
+}
