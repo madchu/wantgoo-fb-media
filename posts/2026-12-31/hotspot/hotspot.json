@@ -1,0 +1,21 @@
+{
+  "schema": "wantgoo.fb_hotspot_source.v1",
+  "lane": "fb_hotspot",
+  "work_item_id": "fb_hotspot:2026-12-31",
+  "date": "2026-12-31",
+  "ledger": {
+    "ref": "origin/claude/wantgoo-backend-test-x6664m",
+    "path": "hotspot-shadow/ledger.jsonl",
+    "commit": "8454d89d224520805edda5938a35efa4c6698173",
+    "id": "hotspot_code_20261231_post"
+  },
+  "article": {
+    "url": "https://www.wantgoo.com/blog/8490/post/246",
+    "post": "246",
+    "published_at": null,
+    "anon_title": "台積電占近半漲點：台股2026年漲34%，6成上市股票下跌"
+  },
+  "final_url": "https://www.wantgoo.com/blog/8490/post/246?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post246",
+  "utm_campaign": "hotspot_blog",
+  "utm_content": "post246"
+}
