@@ -1,0 +1,10 @@
+{
+  "work_item_id": "fb_hotspot:2026-12-31",
+  "blogId": "6948585",
+  "date": "2026-12-31T18:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/e4982b2b922f7be76276b5a5faa1ac1fc0fb9e64/posts/2026-12-31/hotspot/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/31\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-31T18:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"大盤 2026 年漲了 34%，為什麼很多人比完，心情卻不太好？\\n超過六成的股票，這一年其實是跌的。文章把「照公司大小算」和「每一檔算一樣多」分開來看，告訴你差別在哪。\\n最後也整理了自己的成績該跟誰比才公平，還有算成績時最容易看錯的地方 👇\\n整理公開市場資料，僅供參考，不構成投資建議。\\nhttps://www.wantgoo.com/blog/8490/post/246?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post246\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/e4982b2b922f7be76276b5a5faa1ac1fc0fb9e64/posts/2026-12-31/hotspot/out/evidence.png",
+  "image_sha256": "40b61931c727e559e0d401f94687895aaa490ab2793495cad94d5888528917ad",
+  "plan_sha256": "925818fb944829ef389dd1d15ee06187148638ef663a93c50c4b3af17fcc3153",
+  "claimed_at": "2026-12-31T09:37:41.723Z"
+}
