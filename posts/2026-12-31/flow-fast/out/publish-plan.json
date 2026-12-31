@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_flow:2026-12-31:fast",
+  "blogId": "6948585",
+  "date": "2026-12-31T17:00:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/3853e7783b1b8153aeea4c00c8616749870ee871/posts/2026-12-31/flow-fast/out/evidence.png\"],\"mediaAltText\":[\"玩股速報頁截圖：外資、投信、自營商買超前 5 名，資料日期 2026/12/31\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-31T17:00:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"玩股速報｜2026年12月31日(四)\\n今天三大法人各買了哪些股票？外資買最多的是台新新光金，投信是元大金。\\n你手上的有沒有在裡面？賣超名單和第 6～10 名在這一頁：\\nhttps://www.wantgoo.com/newsletter/daily/fast?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261231_fast\\n買超張數是當日盤後資料，不構成投資建議。\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/3853e7783b1b8153aeea4c00c8616749870ee871/posts/2026-12-31/flow-fast/out/evidence.png",
+  "image_sha256": "b6ea79cacb63e2a5af96fc54a0b7288937fddf0017f5dfe3379a5095b5cdaae7",
+  "plan_sha256": "36ec625006bf25a742098d794722c6e9aca15085d6ba686ef9d889dcc496fc46",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-31T08:53:24.176Z"
+}
