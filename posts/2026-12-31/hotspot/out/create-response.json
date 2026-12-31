@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 495819349,
+    "uuid": "-614949114514749970",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-31T18:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-31T17:37:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "大盤 2026 年漲了 34%，為什麼很多人比完，心情卻不太好？\n超過六成的股票，這一年其實是跌的。文章把「照公司大小算」和「每一檔算一樣多」分開來看，告訴你差別在哪。\n最後也整理了自己的成績該跟誰比才公平，還有算成績時最容易看錯的地方 👇\n整理公開市場資料，僅供參考，不構成投資建議。\nhttps://www.wantgoo.com/blog/8490/post/246?utm_source=facebook&utm_medium=organic_social&utm_campaign=hotspot_blog&utm_content=post246",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-5444483352533163244.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
