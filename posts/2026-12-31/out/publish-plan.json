@@ -1,0 +1,11 @@
+{
+  "work_item_id": "fb_daily_growth:2026-12-31",
+  "blogId": "6948585",
+  "date": "2026-12-31T09:30:00+08:00",
+  "info": "{\"autoPublish\":true,\"draft\":false,\"descendants\":[],\"firstCommentText\":\"\",\"hasNotReadNotes\":false,\"media\":[\"https://raw.githubusercontent.com/madchu/wantgoo-fb-media/05d6ba927ea8557cd8139025b4e23f8664245fcb/posts/2026-12-31/out/evidence.png\"],\"mediaAltText\":[\"玩股網截圖，資料日期 2026/12/30\"],\"providers\":[{\"network\":\"facebook\"}],\"publicationDate\":{\"dateTime\":\"2026-12-31T09:30:00\",\"timezone\":\"Asia/Taipei\"},\"shortener\":false,\"smartLinkData\":{\"ids\":[]},\"text\":\"0056 新一季的配息快公布了。到時候看到「年化配息率」，先確認一件事：它是不是拿這一次的配息，直接乘以四。\\n\\n0056 一年配四次，乘以四等於假設接下來每一季都配得一樣多。可是它今年四次發的金額都不同，而且一次比一次高，十月那次還是改成季配以來最高的。只拿十月那次乘以四，算出來會比今年真正發的多出一大截。\\n\\n比較實在的算法，是把最近四次真的發出來的金額加起來，再除以現在的股價。12/30 收盤 45.76 元，兩種算法都除以這個價格，差別全在配息怎麼估。加總的結果也只是過去一年的紀錄，下一季配多少，還是要看公告。\\n\\n另外，配息率不是報酬率。十月配得最多，但到 12/30 收盤，股價還沒回到那次除息前的位置。\\n\\n0056 每一次的配息金額都在這一頁，把最近四筆加起來，自己算一次；手上是別檔 ETF，把網址裡的代號換掉就能查，記得先看它一年配幾次：\\nhttps://www.wantgoo.com/stock/etf/0056/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20261231\",\"facebookData\":{\"type\":\"POST\"}}",
+  "media_url": "https://raw.githubusercontent.com/madchu/wantgoo-fb-media/05d6ba927ea8557cd8139025b4e23f8664245fcb/posts/2026-12-31/out/evidence.png",
+  "image_sha256": "a50c8a19f12974fd8d8bb9c9195167c1b4baff83e9fb488e0955c4e6f52e2594",
+  "plan_sha256": "847ee1273b0245b3e1bade48ffbf1a8e68ea9343959a1a5c22b5398ecdf0f89f",
+  "cta_mode": "direct_utm",
+  "claimed_at": "2026-12-31T00:05:05.404Z"
+}
