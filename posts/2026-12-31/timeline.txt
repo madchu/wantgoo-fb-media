@@ -1,0 +1,7 @@
+08:01:45 start
+08:02:46 topic 候選 0056，預先擷取
+08:04:24 write 草稿
+08:04:31 gate 開始
+08:05:03 gate PASS；存證
+08:05:45 schedule 建立 metricool:495232554；readback exit=0
+08:05:45 end SCHEDULED
