@@ -1,0 +1,81 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2026-12-31T07:06:50.905Z",
+  "work_item_id": "fb_flow:2026-12-31:inst",
+  "draft_sha256": "035b1c576ccf90406e513898c6010c2f3578957dabdfc897d293e38b2a077df0",
+  "captures": {
+    "twse.inst.card": {
+      "tool": "fb-pipeline/capture@2",
+      "profile": "twse.inst.card",
+      "work_item_id": "fb_flow:2026-12-31:inst",
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&response=json",
+      "final_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&response=json",
+      "http_status": 200,
+      "captured_at": "2026-12-31T07:06:49.347Z",
+      "data_as_of": "2026-12-31",
+      "drawn_on": "blank",
+      "extracted": {
+        "kind": "inst",
+        "rows": "2026-12-31 -214.71 -18.74 19.31 -214.15 | 2026-12-30 -164.41 19.6 64.05 -80.76 | 2026-12-29 224.44 83.23 73.43 381.1 | 2026-12-28 17.06 23.44 -6.28 34.23 | 2026-12-24 253 -49.9 20.69 223.79 | 2026-12-23 104.37 -95.12 -58.75 -49.49 | 2026-12-22 -158.11 -20.6 0.12 -178.59 | 2026-12-21 505.59 41.8 97.82 645.21 | 2026-12-18 207.71 -10.82 17.81 214.7 | 2026-12-17 -96.22 195.12 56.94 155.84 | 2026-12-16 0.56 11.82 33.75 46.13 | 2026-12-15 -89.77 -198.7 5.33 -283.14 | 2026-12-14 249.07 -20.83 1.55 229.79 | 2026-12-11 -501.88 -97.16 -108.5 -707.54 | 2026-12-10 -82.98 18.43 -4.59 -69.14 | 2026-12-09 -357.31 21.49 -17.56 -353.37 | 2026-12-08 -249.46 -50.83 18.16 -282.13 | 2026-12-07 -107.07 -67.25 -32.46 -206.77 | 2026-12-04 -412.18 74.05 -49.21 -387.34 | 2026-12-03 343.77 92.32 72.3 508.39",
+        "official": "臺灣證券交易所 BFI82U"
+      },
+      "checks": [
+        {
+          "selector": "body",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "card:rows",
+          "min": 20,
+          "actual": 20,
+          "pass": true
+        }
+      ],
+      "stable_frames": 3,
+      "selector": "#fb-card",
+      "title": "",
+      "file": "evidence.png",
+      "bytes": 159523,
+      "width": 1600,
+      "height": 2000,
+      "sha256": "8f849d83471fc193f1006ee3e3774cebe28b0f6e36a3da3ac65ed906abdbed0d"
+    }
+  },
+  "explorer": {},
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "fc171d6c2fe223d4da5cd37ed0a44b62c92dc6beb03e32de255c38463881e943",
+  "image_sha256": "8f849d83471fc193f1006ee3e3774cebe28b0f6e36a3da3ac65ed906abdbed0d",
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": true,
+    "profiles": [],
+    "data_claims": [
+      "12/31",
+      "214.71 億",
+      "18.74 億",
+      "19.31 億",
+      "214.15 億"
+    ],
+    "first_party_links": [
+      "https://www.wantgoo.com/stock/institutional-investors/three-trade-for-trading-amount?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261231_inst"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "32594ce79b0d724d2c79cc7ab7496f03054f3dcf918e5cff251dd1abbe1e578c"
+  }
+}

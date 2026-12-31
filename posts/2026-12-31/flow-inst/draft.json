@@ -1,0 +1,23 @@
+{
+  "schema": "wantgoo.fb_post.v1",
+  "work_item_id": "fb_flow:2026-12-31:inst",
+  "lane": "fb_flow",
+  "test_only": false,
+  "scheduled_at": "2026-12-31T15:12:00+08:00",
+  "content_type": "MARKET_DATA",
+  "publication_risk": "GREEN",
+  "evidence": [
+    {
+      "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?type=day&response=json",
+      "role": "primary",
+      "data_as_of": "2026-12-31"
+    }
+  ],
+  "visual": {
+    "source": "FIRST_PARTY_SCREENSHOT",
+    "profile": "twse.inst.card",
+    "params": {},
+    "selection_reason": "每日法人籌碼圖卡（老闆 2026-12-27）"
+  },
+  "text": "📅 12/31\n三大法人買賣超\n外資：賣超 214.71 億\n投信：賣超 18.74 億\n自營商：買超 19.31 億\n合計：賣超 214.15 億\n\n每天的三大法人買賣金額，在玩股網這一頁：\nhttps://www.wantgoo.com/stock/institutional-investors/three-trade-for-trading-amount?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261231_inst\n\n資料來源：臺灣證券交易所，當日盤後公布的數字之後可能更新。僅供參考，不構成投資建議。"
+}
