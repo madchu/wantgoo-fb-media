@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 495651948,
+    "uuid": "8110626428978087025",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2026-12-31T15:12:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2026-12-31T15:07:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "📅 12/31\n三大法人買賣超\n外資：賣超 214.71 億\n投信：賣超 18.74 億\n自營商：買超 19.31 億\n合計：賣超 214.15 億\n\n每天的三大法人買賣金額，在玩股網這一頁：\nhttps://www.wantgoo.com/stock/institutional-investors/three-trade-for-trading-amount?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_flow_20261231_inst\n\n資料來源：臺灣證券交易所，當日盤後公布的數字之後可能更新。僅供參考，不構成投資建議。",
+    "media": [
+      "https://static.metricool.com/planner/202612/6948585-file-10008115470131379005.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
