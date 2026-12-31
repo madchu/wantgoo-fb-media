@@ -1,0 +1,50 @@
+{
+  "tool": "fb-pipeline/capture@2",
+  "profile": "wantgoo.fast.report",
+  "work_item_id": "fb_flow:2026-12-31:fast",
+  "url": "https://www.wantgoo.com/newsletter/daily/fast",
+  "final_url": "https://www.wantgoo.com/newsletter/daily/fast",
+  "http_status": 200,
+  "captured_at": "2026-12-31T08:53:20.538Z",
+  "data_as_of": "2026-12-31",
+  "extracted": {
+    "trade_date": "2026年12月31日(四)",
+    "foreign": "2887 台新新光金 53,389 | 2801 彰銀 40,817 | 2890 永豐金 40,758 | 2892 第一金 40,371 | 2886 兆豐金 37,931",
+    "trust": "2885 元大金 30,477 | 2303 聯電 25,430 | 2881 富邦金 21,551 | 9945 潤泰新 21,000 | 2883 凱基金 12,159",
+    "dealer": "00685L 群益臺灣加權正2 15,620 | 00403A 主動統一升級50 9,995 | 00405A 主動富邦台灣龍耀 7,897 | 00991A 主動復華未來50 7,461 | 00981A 主動統一台股增長 7,017"
+  },
+  "checks": [
+    {
+      "selector": "#foreignNetBuy > li .total",
+      "min": 5,
+      "actual": 10,
+      "pass": true
+    },
+    {
+      "selector": "#investmentTrustNetBuy > li .total",
+      "min": 5,
+      "actual": 10,
+      "pass": true
+    },
+    {
+      "selector": "#dealerNetBuy > li .total",
+      "min": 5,
+      "actual": 10,
+      "pass": true
+    },
+    {
+      "selector": "page:same-as-exchanges",
+      "min": 1,
+      "actual": 1,
+      "pass": true
+    }
+  ],
+  "stable_frames": 2,
+  "selector": "#swiper-5 .data-buy",
+  "title": "玩股網 WantGoo｜簡單投資，美好生活",
+  "file": "evidence.png",
+  "bytes": 320558,
+  "width": 1170,
+  "height": 1473,
+  "sha256": "b6ea79cacb63e2a5af96fc54a0b7288937fddf0017f5dfe3379a5095b5cdaae7"
+}
