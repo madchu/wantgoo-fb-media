@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2027-01-01",
+ "category": "市場數據、熱門話題",
+ "objective": "帶動網站使用（ETF 歷年股利頁）",
+ "opening": "實用結論（這次配息過年前領不到）",
+ "visual": "wantgoo.stock.technical.phone code=0056",
+ "learning": {
+  "version": "2026-W53",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以讀者常持有的 0056 配息入帳時間為題，直接影響過年用錢"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "請讀者對照除息日與發放日，換代號可查自己那一檔"
+   }
+  ]
+ }
+}

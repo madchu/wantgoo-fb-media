@@ -1,0 +1,97 @@
+{
+  "schema": "wantgoo.fb_manifest.v1",
+  "generated_at": "2027-01-01T00:04:08.667Z",
+  "work_item_id": "fb_daily_growth:2027-01-01",
+  "draft_sha256": "6e8d4d91f49c4a949d87332a253ce26c96786f8b77d998388bf5e74786bf0d53",
+  "captures": {
+    "wantgoo.stock.technical.phone": {
+      "tool": "fb-pipeline/capture@2",
+      "profile": "wantgoo.stock.technical.phone",
+      "params": {
+        "code": "0056"
+      },
+      "work_item_id": "fb_daily_growth:2027-01-01",
+      "url": "https://www.wantgoo.com/stock/0056/technical-chart",
+      "final_url": "https://www.wantgoo.com/stock/etf/0056/technical-chart",
+      "http_status": 200,
+      "captured_at": "2027-01-01T00:04:06.578Z",
+      "data_as_of": "2026-12-31",
+      "extracted": {
+        "quote": "2026-12-31 開盤 45.45 最高 45.54 最低 45.2 收盤 45.46 漲跌 ▼ -0.30 (-0.66%) 成交量 22,452",
+        "title": "元大高股息(0056) 技術分析"
+      },
+      "checks": [
+        {
+          "selector": "#technical-chart svg path",
+          "min": 50,
+          "actual": 244,
+          "pass": true
+        },
+        {
+          "selector": "#ohlc .tech-quote__time",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "h2.sect-title",
+          "min": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "selector": "series:close",
+          "min": ">= 2026-12-31 - 4d",
+          "actual": "2026-12-31",
+          "pass": true
+        },
+        {
+          "selector": "series:candlesticks",
+          "min": ">= 2026-12-31 - 4d",
+          "actual": "2026-12-31",
+          "pass": true
+        }
+      ],
+      "stable_frames": 3,
+      "selector": "#technical-chart",
+      "title": "元大高股息(0056) - 技術分析 - 台股 | 玩股網",
+      "file": "evidence.png",
+      "bytes": 198287,
+      "width": 1170,
+      "height": 1386,
+      "sha256": "b2142718664275042955a33f34fc8612d0a1eaf4b4eec708cba7b154e8b65c5f"
+    }
+  },
+  "explorer": {},
+  "capture_failures": [],
+  "decision": "PASS",
+  "block_class": null,
+  "reasons": [],
+  "publish_target": "LIVE",
+  "approval_version": "8eab1e30d58dd14cfa3db37054f2e86afc560edae4f07819745b3a36c2725690",
+  "image_sha256": "b2142718664275042955a33f34fc8612d0a1eaf4b4eec708cba7b154e8b65c5f",
+  "effective_risk": "GREEN",
+  "live_requirements": [],
+  "classification": {
+    "site_data": true,
+    "evidence_type": true,
+    "brand_mention": true,
+    "commercial": false,
+    "market_time": true,
+    "profiles": [],
+    "data_claims": [
+      "12/31",
+      "45.46 元"
+    ],
+    "first_party_links": [
+      "https://www.wantgoo.com/stock/etf/0056/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20270101"
+    ],
+    "unknown_link_hosts": [],
+    "risk_floor": "GREEN"
+  },
+  "cta": {
+    "required": true,
+    "cta_mode": "direct_utm",
+    "record_sha256": "d7ef51664bfd753549018f70ecbfec09ad3fd502d19a1a6703f018aabe19478e"
+  }
+}
