@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 497037930,
+    "uuid": "6628321401963103850",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2027-01-01T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2027-01-01T08:04:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "0056 這次的配息，過年前領不到。一月下旬除息，錢要到二月下旬才發放，那時農曆年假已經放完了。\n\n去年同一季不是這樣：一樣是一月下旬除息，錢在農曆年前最後一個交易日就發了。今年過年比較早，除息到發放又隔得比較久，兩件事加在一起，就變成年後才入帳。如果你照去年的印象，把這筆錢算進紅包或過年開銷，要先改一下。\n\n等錢的這段時間，帳上也容易看錯。除息當天，股價會先扣掉配息，錢卻還沒進來，所以過年期間打開庫存，看到的市值會少一塊，少的就是那筆還沒發的配息。12/31 收盤 45.46 元，是還沒除息的價格，過完年拿來比漲跌，記得把配息算回去。\n\n還有，昨天公告的金額只是預估，和上一季一樣高，確定的數字要等除息前的第二次公告。\n\n0056 過去每一次的除息日和發放日都在這一頁，兩個日期對一下，就知道平常要等多久；手上是別檔 ETF，把網址裡的代號換掉就能查：\nhttps://www.wantgoo.com/stock/etf/0056/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20270101",
+    "media": [
+      "https://static.metricool.com/planner/202701/6948585-file-537918593043744193.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
