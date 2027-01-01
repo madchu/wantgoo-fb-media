@@ -1,0 +1,8 @@
+08:01:43 0 start
+08:01:57 0 end
+08:03:18 2 topic selected; 3 pre-capture ok
+08:04:00 3b draft done; 4 gate start
+08:04:09 4 gate end
+08:04:33 5 claimed; 6 schedule start
+08:05:04 6 created 497037930; 7 readback
+08:05:13 8 notified, end SCHEDULED
