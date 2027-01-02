@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": 498600747,
+    "uuid": "-5304723128336430426",
+    "draft": false,
+    "autoPublish": true,
+    "publicationDate": {
+      "dateTime": "2027-01-02T09:30:00",
+      "timezone": "Asia/Taipei"
+    },
+    "creationDate": {
+      "dateTime": "2027-01-02T08:04:00",
+      "timezone": "Asia/Taipei"
+    },
+    "text": "00927 這一季預估的配息，比上一季少了一大截。不過把時間拉長來看，這個金額還是高過前年的任何一季，特別高的是去年下半年那兩次。\n\n配得少，也不等於你就少賺這麼多。配息是從基金淨值裡拿出來的，除息那天，股價會先扣掉同樣的金額。沒配出來的錢會留在基金裡，除息時股價也扣得比較少。\n\n對帳戶影響更大的是股價。12/31 收盤 29.47 元，和去年十月除息前一天相比，股價少掉的部分是那次配息的好幾倍，到現在也還沒填息。從那時候抱到現在的人，領到的那筆高配息，補不回股價的下滑。\n\n所以想知道這檔 ETF 有沒有幫你賺到錢，可以把持有期間領過的配息，加上現在的市值，再和當初投入的錢比。只看單季配息變多或變少，看不出答案。\n\n另外，這次公告的還是預估金額，實際配多少要看之後的正式公告。\n\n00927 每一次的配息金額、除息前股價和填息天數都在這一頁，把你持有期間的那幾筆加起來，自己算一次；手上是別檔 ETF，把網址裡的代號換掉就能查：\nhttps://www.wantgoo.com/stock/etf/00927/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20270102",
+    "media": [
+      "https://static.metricool.com/planner/202701/6948585-file-3829504357248921255.png"
+    ],
+    "providers": [
+      {
+        "network": "facebook",
+        "status": "PENDING",
+        "detailedStatus": "Pending"
+      }
+    ]
+  }
+}
