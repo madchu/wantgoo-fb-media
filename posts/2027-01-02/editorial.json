@@ -1,0 +1,23 @@
+{
+ "schema": "wantgoo.fb_editorial.v1",
+ "work_item_id": "fb_daily_growth:2027-01-02",
+ "category": "市場數據、熱門話題",
+ "objective": "帶動網站使用（ETF 歷年股利頁）",
+ "opening": "數字反差（比上一季少一大截，卻高過前年任何一季）",
+ "visual": "wantgoo.stock.technical.phone code=00927",
+ "learning": {
+  "version": "2026-W53",
+  "decisions": [
+   {
+    "id": "P1",
+    "adopted": true,
+    "reason": "以讀者持有的 00927 配息縮水為題，改變對帳上總報酬的解讀"
+   },
+   {
+    "id": "P2",
+    "adopted": true,
+    "reason": "請讀者把持有期間的配息加起來自己算，換代號可查自己那一檔"
+   }
+  ]
+ }
+}

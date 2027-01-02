@@ -1,0 +1,47 @@
+{
+ "schema": "wantgoo.fb_post.v1",
+ "work_item_id": "fb_daily_growth:2027-01-02",
+ "lane": "fb_daily_growth",
+ "test_only": false,
+ "scheduled_at": "2027-01-02T09:30:00+08:00",
+ "content_type": "MARKET_DATA",
+ "publication_risk": "GREEN",
+ "text": "00927 這一季預估的配息，比上一季少了一大截。不過把時間拉長來看，這個金額還是高過前年的任何一季，特別高的是去年下半年那兩次。\n\n配得少，也不等於你就少賺這麼多。配息是從基金淨值裡拿出來的，除息那天，股價會先扣掉同樣的金額。沒配出來的錢會留在基金裡，除息時股價也扣得比較少。\n\n對帳戶影響更大的是股價。12/31 收盤 29.47 元，和去年十月除息前一天相比，股價少掉的部分是那次配息的好幾倍，到現在也還沒填息。從那時候抱到現在的人，領到的那筆高配息，補不回股價的下滑。\n\n所以想知道這檔 ETF 有沒有幫你賺到錢，可以把持有期間領過的配息，加上現在的市值，再和當初投入的錢比。只看單季配息變多或變少，看不出答案。\n\n另外，這次公告的還是預估金額，實際配多少要看之後的正式公告。\n\n00927 每一次的配息金額、除息前股價和填息天數都在這一頁，把你持有期間的那幾筆加起來，自己算一次；手上是別檔 ETF，把網址裡的代號換掉就能查：\nhttps://www.wantgoo.com/stock/etf/00927/dividend-policy/ex-dividend?utm_source=facebook&utm_medium=organic_social&utm_campaign=fb_cta_direct&utm_content=fb_daily_growth_20270102",
+ "claims": [
+  {
+   "claim": "這一季預估配息比上一季少一大截",
+   "source": "https://tw.stock.yahoo.com/news/24%E8%90%AC%E8%82%A1%E6%B0%91%E5%93%AD%E4%BA%86-00927%E9%85%8D%E6%81%AF%E5%A4%A7%E7%B8%AE%E6%B0%B4-%E6%AF%8F%E5%96%AE%E4%BD%8D%E5%83%850-5%E5%85%83-%E6%83%B3%E9%A0%98%E6%81%AF%E6%9C%80%E6%99%9A%E9%80%99%E5%A4%A9%E4%B8%8A%E8%BB%8A-011000278.html",
+   "quote": "預估每受益權單位配發0.5元，較前次2元大減1.5元"
+  }
+ ],
+ "sources": [
+  "https://www.wantgoo.com/stock/etf/00927/technical-chart",
+  "https://www.wantgoo.com/stock/etf/00927/dividend-policy/ex-dividend",
+  "https://tw.stock.yahoo.com/news/24%E8%90%AC%E8%82%A1%E6%B0%91%E5%93%AD%E4%BA%86-00927%E9%85%8D%E6%81%AF%E5%A4%A7%E7%B8%AE%E6%B0%B4-%E6%AF%8F%E5%96%AE%E4%BD%8D%E5%83%850-5%E5%85%83-%E6%83%B3%E9%A0%98%E6%81%AF%E6%9C%80%E6%99%9A%E9%80%99%E5%A4%A9%E4%B8%8A%E8%BB%8A-011000278.html"
+ ],
+ "evidence": [
+  {
+   "url": "https://www.wantgoo.com/stock/etf/00927/technical-chart",
+   "role": "primary",
+   "data_as_of": "2026-12-31"
+  },
+  {
+   "url": "https://www.wantgoo.com/stock/etf/00927/dividend-policy/ex-dividend",
+   "role": "supporting",
+   "title": "群益半導體收益(00927)歷年股利政策及除權息一覽表"
+  },
+  {
+   "url": "https://tw.stock.yahoo.com/news/24%E8%90%AC%E8%82%A1%E6%B0%91%E5%93%AD%E4%BA%86-00927%E9%85%8D%E6%81%AF%E5%A4%A7%E7%B8%AE%E6%B0%B4-%E6%AF%8F%E5%96%AE%E4%BD%8D%E5%83%850-5%E5%85%83-%E6%83%B3%E9%A0%98%E6%81%AF%E6%9C%80%E6%99%9A%E9%80%99%E5%A4%A9%E4%B8%8A%E8%BB%8A-011000278.html",
+   "role": "supporting",
+   "title": "24萬股民哭了！00927配息大縮水「每單位僅0.5元」 想領息最晚這天上車"
+  }
+ ],
+ "visual": {
+  "source": "FIRST_PARTY_SCREENSHOT",
+  "profile": "wantgoo.stock.technical.phone",
+  "params": {
+   "code": "00927"
+  },
+  "selection_reason": "00927 手機版技術分析頁，顯示 12/31 收盤價與去年十月以來的股價走勢；文中價格只用這一列"
+ }
+}
